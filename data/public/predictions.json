@@ -1,2063 +1,12 @@
 {
- "generated_at": "2026-12-04T11:16:20.782728+00:00",
+ "generated_at": "2026-12-04T21:11:14.209939+00:00",
  "horizon_days": 21,
  "model_version": "dc-public-v1",
  "predictions": {
-  "N1-2627-telstar-v-groningen": {
-   "match_id": "N1-2627-telstar-v-groningen",
-   "record_id": "PUB-N1-2627-telstar-v-groningen#r30",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "N1",
-    "season": "2627",
-    "home": "Telstar",
-    "away": "Groningen",
-    "kickoff_utc": "2026-12-04T19:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 267 Eredivisie matches (2025-26): Brier 0.572 against 0.647 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "A",
-      "label": "Groningen win",
-      "p": 0.399,
-      "fair_odds": "≈6/4"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Telstar win",
-       "p": 0.373,
-       "fair_odds": "≈13/8"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.228,
-       "fair_odds": "≈100/30"
-      },
-      {
-       "key": "A",
-       "label": "Groningen win",
-       "p": 0.399,
-       "fair_odds": "≈6/4"
-      }
-     ],
-     "method": "Eredivisie Dixon-Coles fitted on Eredivisie results only",
-     "training_matches": 1033,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-06",
-        "opponent": "Cambuur",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-11",
-        "opponent": "ADO Den Haag",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Feyenoord",
-        "gf": 3,
-        "ga": 4,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-01",
-        "opponent": "FC Utrecht",
-        "gf": 4,
-        "ga": 2,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "PEC Zwolle",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-08-23",
-        "opponent": "PSV",
-        "gf": 1,
-        "ga": 5,
-        "res": "L"
-       },
-       {
-        "date": "2026-09-12",
-        "opponent": "Go Ahead Eagles",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-11",
-        "opponent": "Excelsior",
-        "gf": 5,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-25",
-        "opponent": "NEC Nijmegen",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-08",
-        "opponent": "AZ Alkmaar",
-        "gf": 3,
-        "ga": 4,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 24,
-      "away": 40
-     },
-     "league_p": [
-      0.4327,
-      0.2488,
-      0.3185
-     ],
-     "pooled_matches": {
-      "home": 37,
-      "away": 36
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Eredivisie backtest (295 matches, 2025-26): Brier 0.229 against 0.232 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.6287,
-      "fair_odds": "≈4/7",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.8517,
-        "fair_odds": "≈1/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.1483,
-        "fair_odds": "≈6/1"
-       },
-       "model_p": 0.8422,
-       "league_p": 0.8558
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.6287,
-        "fair_odds": "≈4/7"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.3713,
-        "fair_odds": "≈7/4"
-       },
-       "model_p": 0.6432,
-       "league_p": 0.6225
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.4175,
-        "fair_odds": "≈11/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.5825,
-        "fair_odds": "≈8/11"
-       },
-       "model_p": 0.4225,
-       "league_p": 0.4153
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 3.25,
-      "expected_goals": [
-       1.63,
-       1.69
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.6 goals for Telstar and 1.7 for Groningen.",
-      "Eredivisie matches average 3.25 goals; 62% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Eredivisie rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Eredivisie backtest (295 matches, 2025-26): Brier 0.232 against 0.233 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.619,
-      "fair_odds": "≈8/13"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.619,
-       "fair_odds": "≈8/13"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.381,
-       "fair_odds": "≈13/8"
-      }
-     ],
-     "model_p": 0.6538,
-     "league_p": 0.6041,
-     "explanation": [
-      "Both teams scored in 60% of Eredivisie matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Eredivisie rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "goals",
-     "key": "over",
-     "line": 2.5,
-     "label": "Over 2.5",
-     "p": 0.6287,
-     "credible_p": 0.6283,
-     "n": 295,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 295 Eredivisie backtest matches",
-     "lower_bound": 0.582
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "BL1-2627-bayern-munich-v-paderborn": {
-   "match_id": "BL1-2627-bayern-munich-v-paderborn",
-   "record_id": "PUB-BL1-2627-bayern-munich-v-paderborn#r30",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "BL1",
-    "season": "2627",
-    "home": "Bayern Munich",
-    "away": "Paderborn",
-    "kickoff_utc": "2026-12-04T19:30:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-05T14:30:00Z",
-      "to": "2026-12-05T00:00:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     },
-     {
-      "from": "2026-12-05T00:00:00Z",
-      "to": "2026-12-04T19:30:00Z",
-      "seen_at": "2026-11-05T21:13:49.781151+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 287 Bundesliga matches (2025-26): Brier 0.571 against 0.649 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Bayern Munich win",
-      "p": 0.817,
-      "fair_odds": "≈2/9"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Bayern Munich win",
-       "p": 0.817,
-       "fair_odds": "≈2/9"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.1156,
-       "fair_odds": "≈15/2"
-      },
-      {
-       "key": "A",
-       "label": "Paderborn win",
-       "p": 0.0674,
-       "fair_odds": "≈14/1"
-      }
-     ],
-     "method": "Bundesliga Dixon-Coles fitted on Bundesliga results only",
-     "training_matches": 1017,
-     "form": {
-      "home": [
-       {
-        "date": "2026-08-28",
-        "opponent": "Stuttgart",
-        "gf": 5,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-09-18",
-        "opponent": "Union Berlin",
-        "gf": 7,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "RB Leipzig",
-        "gf": 6,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Dortmund",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-20",
-        "opponent": "FC Koln",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-08-29",
-        "opponent": "Mainz",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-09-12",
-        "opponent": "Dortmund",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Werder Bremen",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "M'gladbach",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Leverkusen",
-        "gf": 0,
-        "ga": 4,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 56,
-      "away": 5
-     },
-     "league_p": [
-      0.4267,
-      0.2517,
-      0.3215
-     ],
-     "pooled_matches": {
-      "home": 37,
-      "away": 11
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.230 against 0.232 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.6759,
-      "fair_odds": "≈1/2",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.8577,
-        "fair_odds": "≈1/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.1423,
-        "fair_odds": "≈6/1"
-       },
-       "model_p": 0.9248,
-       "league_p": 0.8289
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.6759,
-        "fair_odds": "≈1/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.3241,
-        "fair_odds": "≈2/1"
-       },
-       "model_p": 0.7893,
-       "league_p": 0.6273
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.4834,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.5166,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": 0.604,
-       "league_p": 0.4317
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 3.22,
-      "expected_goals": [
-       3.27,
-       0.93
-      ]
-     },
-     "explanation": [
-      "The score model expects about 3.3 goals for Bayern Munich and 0.9 for Paderborn.",
-      "Bundesliga matches average 3.22 goals; 63% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Bundesliga rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.239 against 0.237 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5954,
-      "fair_odds": "≈4/6"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5954,
-       "fair_odds": "≈4/6"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4046,
-       "fair_odds": "≈6/4"
-      }
-     ],
-     "model_p": 0.5851,
-     "league_p": 0.5998,
-     "explanation": [
-      "Both teams scored in 60% of Bundesliga matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Bundesliga rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "H",
-     "label": "Bayern Munich win",
-     "p": 0.817,
-     "credible_p": 0.7916,
-     "n": 287,
-     "status": "provisional",
-     "strength": "moderate",
-     "basis": "Bundesliga model, 287 backtest matches (2025-26)",
-     "lower_bound": 0.7522
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "SA-2627-bologna-v-roma": {
-   "match_id": "SA-2627-bologna-v-roma",
-   "record_id": "PUB-SA-2627-bologna-v-roma#r30",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "SA",
-    "season": "2627",
-    "home": "Bologna",
-    "away": "Roma",
-    "kickoff_utc": "2026-12-04T19:45:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-06T14:00:00Z",
-      "to": "2026-12-04T19:45:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 350 Serie A matches (2025-26): Brier 0.589 against 0.658 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "A",
-      "label": "Roma win",
-      "p": 0.5149,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Bologna win",
-       "p": 0.2332,
-       "fair_odds": "≈100/30"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.2518,
-       "fair_odds": "≈3/1"
-      },
-      {
-       "key": "A",
-       "label": "Roma win",
-       "p": 0.5149,
-       "fair_odds": "≈10/11"
-      }
-     ],
-     "method": "Serie A Dixon-Coles fitted on Serie A results only",
-     "training_matches": 1270,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-06",
-        "opponent": "Sassuolo",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-09-19",
-        "opponent": "Torino",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Inter",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Monza",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Udinese",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-14",
-        "opponent": "Torino",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-11",
-        "opponent": "Como",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Napoli",
-        "gf": 3,
-        "ga": 3,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Udinese",
-        "gf": 5,
-        "ga": 2,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Parma",
-        "gf": 5,
-        "ga": 1,
-        "res": "W"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 63,
-      "away": 63
-     },
-     "league_p": [
-      0.4094,
-      0.2693,
-      0.3213
-     ],
-     "pooled_matches": {
-      "home": 42,
-      "away": 42
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.249 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.511,
-      "fair_odds": "≈Evens",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7391,
-        "fair_odds": "≈4/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2609,
-        "fair_odds": "≈11/4"
-       },
-       "model_p": 0.7386,
-       "league_p": 0.7394
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.489,
-        "fair_odds": "≈Evens"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.511,
-        "fair_odds": "≈Evens"
-       },
-       "model_p": 0.4871,
-       "league_p": 0.4898
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2592,
-        "fair_odds": "≈11/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7408,
-        "fair_odds": "≈4/11"
-       },
-       "model_p": 0.2688,
-       "league_p": 0.2551
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.59,
-      "expected_goals": [
-       1.0,
-       1.62
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.0 goals for Bologna and 1.6 for Roma.",
-      "Serie A matches average 2.59 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.504,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.504,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.496,
-       "fair_odds": "≈Evens"
-      }
-     ],
-     "model_p": 0.5098,
-     "league_p": 0.5016,
-     "explanation": [
-      "Both teams scored in 50% of Serie A matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "btts",
-     "key": "yes",
-     "label": "Yes",
-     "p": 0.504,
-     "credible_p": 0.5039,
-     "n": 380,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 380 Serie A backtest matches",
-     "lower_bound": 0.4617
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "FL1-2627-toulouse-v-paris-sg": {
-   "match_id": "FL1-2627-toulouse-v-paris-sg",
-   "record_id": "PUB-FL1-2627-toulouse-v-paris-sg#r30",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "FL1",
-    "season": "2627",
-    "home": "Toulouse",
-    "away": "Paris SG",
-    "kickoff_utc": "2026-12-04T19:45:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-05T14:00:00Z",
-      "to": "2026-12-04T19:45:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 275 Ligue 1 matches (2025-26): Brier 0.599 against 0.645 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "A",
-      "label": "Paris SG win",
-      "p": 0.5789,
-      "fair_odds": "≈8/11"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Toulouse win",
-       "p": 0.1937,
-       "fair_odds": "≈4/1"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.2274,
-       "fair_odds": "≈100/30"
-      },
-      {
-       "key": "A",
-       "label": "Paris SG win",
-       "p": 0.5789,
-       "fair_odds": "≈8/11"
-      }
-     ],
-     "method": "Ligue 1 Dixon-Coles fitted on Ligue 1 results only",
-     "training_matches": 1026,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-03",
-        "opponent": "Lille",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-09-19",
-        "opponent": "Le Havre",
-        "gf": 3,
-        "ga": 2,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-25",
-        "opponent": "Troyes",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-06",
-        "opponent": "Strasbourg",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-29",
-        "opponent": "Rennes",
-        "gf": 3,
-        "ga": 2,
-        "res": "W"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-13",
-        "opponent": "Brest",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-09-20",
-        "opponent": "Marseille",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Strasbourg",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-30",
-        "opponent": "Le Havre",
-        "gf": 5,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Nice",
-        "gf": 3,
-        "ga": 2,
-        "res": "W"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 57,
-      "away": 58
-     },
-     "league_p": [
-      0.4415,
-      0.2349,
-      0.3236
-     ],
-     "pooled_matches": {
-      "home": 36,
-      "away": 36
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Ligue 1 backtest (306 matches, 2025-26): Brier 0.248 against 0.250 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.5475,
-      "fair_odds": "≈5/6",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7794,
-        "fair_odds": "≈2/7"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2206,
-        "fair_odds": "≈7/2"
-       },
-       "model_p": 0.7968,
-       "league_p": 0.7719
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.5475,
-        "fair_odds": "≈5/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.4525,
-        "fair_odds": "≈6/5"
-       },
-       "model_p": 0.5649,
-       "league_p": 0.54
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.3309,
-        "fair_odds": "≈2/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.6691,
-        "fair_odds": "≈1/2"
-       },
-       "model_p": 0.341,
-       "league_p": 0.3265
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.85,
-      "expected_goals": [
-       1.03,
-       1.92
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.0 goals for Toulouse and 1.9 for Paris SG.",
-      "Ligue 1 matches average 2.85 goals; 54% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Ligue 1 rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Ligue 1 backtest (306 matches, 2025-26): Brier 0.251 against 0.252 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5468,
-      "fair_odds": "≈5/6"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5468,
-       "fair_odds": "≈5/6"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4532,
-       "fair_odds": "≈6/5"
-      }
-     ],
-     "model_p": 0.5515,
-     "league_p": 0.5448,
-     "explanation": [
-      "Both teams scored in 54% of Ligue 1 matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Ligue 1 rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "A",
-     "label": "Paris SG win",
-     "p": 0.5789,
-     "credible_p": 0.5616,
-     "n": 275,
-     "status": "provisional",
-     "strength": "moderate",
-     "basis": "Ligue 1 model, 275 backtest matches (2025-26)",
-     "lower_bound": 0.5124
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "PD-2627-alaves-v-espanyol": {
-   "match_id": "PD-2627-alaves-v-espanyol",
-   "record_id": "PUB-PD-2627-alaves-v-espanyol#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "PD",
-    "season": "2627",
-    "home": "Alaves",
-    "away": "Espanyol",
-    "kickoff_utc": "2026-12-04T20:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-06T14:00:00Z",
-      "to": "2026-12-06T00:00:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     },
-     {
-      "from": "2026-12-06T00:00:00Z",
-      "to": "2026-12-04T20:00:00Z",
-      "seen_at": "2026-11-15T23:09:59.246931+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 353 La Liga matches (2025-26): Brier 0.580 against 0.628 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Alaves win",
-      "p": 0.4358,
-      "fair_odds": "≈5/4"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Alaves win",
-       "p": 0.4358,
-       "fair_odds": "≈5/4"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.2989,
-       "fair_odds": "≈9/4"
-      },
-      {
-       "key": "A",
-       "label": "Espanyol win",
-       "p": 0.2654,
-       "fair_odds": "≈11/4"
-      }
-     ],
-     "method": "La Liga Dixon-Coles fitted on La Liga results only",
-     "training_matches": 1281,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-06",
-        "opponent": "Osasuna",
-        "gf": 5,
-        "ga": 2,
-        "res": "W"
-       },
-       {
-        "date": "2026-09-15",
-        "opponent": "Valencia",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-10",
-        "opponent": "Atletico Madrid",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-23",
-        "opponent": "Malaga",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Deportivo La Coruna",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-15",
-        "opponent": "Rayo Vallecano",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-09",
-        "opponent": "Malaga",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Racing Santander",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-30",
-        "opponent": "Villarreal",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-20",
-        "opponent": "Athletic Club",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 64,
-      "away": 45
-     },
-     "league_p": [
-      0.4528,
-      0.2592,
-      0.2881
-     ],
-     "pooled_matches": {
-      "home": 42,
-      "away": 42
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.247 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5459,
-      "fair_odds": "≈5/6",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7117,
-        "fair_odds": "≈2/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2883,
-        "fair_odds": "≈5/2"
-       },
-       "model_p": 0.6402,
-       "league_p": 0.7424
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4541,
-        "fair_odds": "≈6/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5459,
-        "fair_odds": "≈5/6"
-       },
-       "model_p": 0.3663,
-       "league_p": 0.4918
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2365,
-        "fair_odds": "≈100/30"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7635,
-        "fair_odds": "≈3/10"
-       },
-       "model_p": 0.1726,
-       "league_p": 0.2639
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.68,
-      "expected_goals": [
-       1.25,
-       0.91
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.2 goals for Alaves and 0.9 for Espanyol.",
-      "La Liga matches average 2.68 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5064,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5064,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4936,
-       "fair_odds": "≈Evens"
-      }
-     ],
-     "model_p": 0.4311,
-     "league_p": 0.5386,
-     "explanation": [
-      "Both teams scored in 54% of La Liga matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "goals",
-     "key": "under",
-     "line": 2.5,
-     "label": "Under 2.5",
-     "p": 0.5459,
-     "credible_p": 0.544,
-     "n": 380,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 380 La Liga backtest matches",
-     "lower_bound": 0.502
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "ELC-2627-sheffield-united-v-west-ham": {
-   "match_id": "ELC-2627-sheffield-united-v-west-ham",
-   "record_id": "PUB-ELC-2627-sheffield-united-v-west-ham#r30",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "ELC",
-    "season": "2627",
-    "home": "Sheffield United",
-    "away": "West Ham",
-    "kickoff_utc": "2026-12-04T20:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 503 Championship matches (2025-26): Brier 0.639 against 0.655 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Sheffield United win",
-      "p": 0.4058,
-      "fair_odds": "≈6/4"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Sheffield United win",
-       "p": 0.4058,
-       "fair_odds": "≈6/4"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.2273,
-       "fair_odds": "≈100/30"
-      },
-      {
-       "key": "A",
-       "label": "West Ham win",
-       "p": 0.3669,
-       "fair_odds": "≈7/4"
-      }
-     ],
-     "method": "Championship Dixon-Coles fitted on Championship results only",
-     "training_matches": 1887,
-     "form": {
-      "home": [
-       {
-        "date": "2026-10-10",
-        "opponent": "Lincoln",
-        "gf": 3,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Derby",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-30",
-        "opponent": "Wrexham",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Watford",
-        "gf": 4,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-24",
-        "opponent": "Southampton",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-10-14",
-        "opponent": "Lincoln",
-        "gf": 6,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Swansea",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-04",
-        "opponent": "Cardiff",
-        "gf": 3,
-        "ga": 3,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Blackburn",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-24",
-        "opponent": "Portsmouth",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 57,
-      "away": 9
-     },
-     "league_p": [
-      0.4393,
-      0.2613,
-      0.2994
-     ],
-     "pooled_matches": {
-      "home": 52,
-      "away": 18
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (557 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.5545,
-      "fair_odds": "≈4/5",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7791,
-        "fair_odds": "≈2/7"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2209,
-        "fair_odds": "≈7/2"
-       },
-       "model_p": 0.867,
-       "league_p": 0.7414
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.5545,
-        "fair_odds": "≈4/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.4455,
-        "fair_odds": "≈5/4"
-       },
-       "model_p": 0.6799,
-       "league_p": 0.5008
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.3214,
-        "fair_odds": "≈2/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.6786,
-        "fair_odds": "≈1/2"
-       },
-       "model_p": 0.4642,
-       "league_p": 0.2602
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.6,
-      "expected_goals": [
-       1.8,
-       1.7
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.8 goals for Sheffield United and 1.7 for West Ham.",
-      "Championship matches average 2.60 goals; 50% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Championship rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (557 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.581,
-      "fair_odds": "≈8/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.581,
-       "fair_odds": "≈8/11"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.419,
-       "fair_odds": "≈11/8"
-      }
-     ],
-     "model_p": 0.6853,
-     "league_p": 0.5363,
-     "explanation": [
-      "Both teams scored in 54% of Championship matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Championship rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "btts",
-     "key": "yes",
-     "label": "Yes",
-     "p": 0.581,
-     "credible_p": 0.5795,
-     "n": 557,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 557 Championship backtest matches",
-     "lower_bound": 0.5451
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "P1-2627-sporting-cp-v-maritimo": {
-   "match_id": "P1-2627-sporting-cp-v-maritimo",
-   "record_id": "PUB-P1-2627-sporting-cp-v-maritimo#r30",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "P1",
-    "season": "2627",
-    "home": "Sporting CP",
-    "away": "Maritimo",
-    "kickoff_utc": "2026-12-04T20:15:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-06T15:00:00Z",
-      "to": "2026-12-04T20:15:00Z",
-      "seen_at": "2026-11-08T06:40:44.055440+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 268 Primeira Liga matches (2025-26): Brier 0.533 against 0.643 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Sporting CP win",
-      "p": 0.9352,
-      "fair_odds": "≈1/14"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Sporting CP win",
-       "p": 0.9352,
-       "fair_odds": "≈1/14"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.0425,
-       "fair_odds": "≈25/1"
-      },
-      {
-       "key": "A",
-       "label": "Maritimo win",
-       "p": 0.0223,
-       "fair_odds": "≈40/1"
-      }
-     ],
-     "method": "Primeira Liga Dixon-Coles fitted on Primeira Liga results only",
-     "training_matches": 1006,
-     "form": {
-      "home": [
-       {
-        "date": "2026-08-22",
-        "opponent": "Alverca",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-09-05",
-        "opponent": "Nacional",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-09-19",
-        "opponent": "Arouca",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-25",
-        "opponent": "Academico Viseu",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Moreirense",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-08-16",
-        "opponent": "Famalicao",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-08-29",
-        "opponent": "Arouca",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-09-14",
-        "opponent": "Moreirense",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-09-19",
-        "opponent": "Gil Vicente",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-23",
-        "opponent": "Vitoria Guimaraes",
-        "gf": 0,
-        "ga": 5,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 57,
-      "away": 5
-     },
-     "league_p": [
-      0.4314,
-      0.2376,
-      0.331
-     ],
-     "pooled_matches": {
-      "home": 37,
-      "away": 11
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.241 against 0.246 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.6312,
-      "fair_odds": "≈4/7",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.8139,
-        "fair_odds": "≈2/9"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.1861,
-        "fair_odds": "≈9/2"
-       },
-       "model_p": 0.9457,
-       "league_p": 0.7575
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.6312,
-        "fair_odds": "≈4/7"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.3688,
-        "fair_odds": "≈7/4"
-       },
-       "model_p": 0.8493,
-       "league_p": 0.5378
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.4229,
-        "fair_odds": "≈11/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.5771,
-        "fair_odds": "≈8/11"
-       },
-       "model_p": 0.6928,
-       "league_p": 0.3072
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.75,
-      "expected_goals": [
-       4.12,
-       0.6
-      ]
-     },
-     "explanation": [
-      "The score model expects about 4.1 goals for Sporting CP and 0.6 for Maritimo.",
-      "Primeira Liga matches average 2.75 goals; 54% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Primeira Liga rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.248 against 0.250 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "no",
-      "label": "No",
-      "p": 0.5129,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.4871,
-       "fair_odds": "≈11/10"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.5129,
-       "fair_odds": "≈10/11"
-      }
-     ],
-     "model_p": 0.4384,
-     "league_p": 0.508,
-     "explanation": [
-      "Both teams scored in 51% of Primeira Liga matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Primeira Liga rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "H",
-     "label": "Sporting CP win",
-     "p": 0.9352,
-     "credible_p": 0.9002,
-     "n": 268,
-     "status": "provisional",
-     "strength": "moderate",
-     "basis": "Primeira Liga model, 268 backtest matches (2025-26)",
-     "lower_bound": 0.8701
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
   "ELC-2627-bolton-v-blackburn": {
    "match_id": "ELC-2627-bolton-v-blackburn",
-   "record_id": "PUB-ELC-2627-bolton-v-blackburn#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-bolton-v-blackburn#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -2343,8 +292,8 @@
   },
   "ELC-2627-bristol-city-v-swansea": {
    "match_id": "ELC-2627-bristol-city-v-swansea",
-   "record_id": "PUB-ELC-2627-bristol-city-v-swansea#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-bristol-city-v-swansea#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -2630,8 +579,8 @@
   },
   "PL-2627-chelsea-v-liverpool": {
    "match_id": "PL-2627-chelsea-v-liverpool",
-   "record_id": "PUB-PL-2627-chelsea-v-liverpool#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-chelsea-v-liverpool#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -2917,8 +866,8 @@
   },
   "ELC-2627-middlesbrough-v-derby": {
    "match_id": "ELC-2627-middlesbrough-v-derby",
-   "record_id": "PUB-ELC-2627-middlesbrough-v-derby#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-middlesbrough-v-derby#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -3204,8 +1153,8 @@
   },
   "ELC-2627-watford-v-millwall": {
    "match_id": "ELC-2627-watford-v-millwall",
-   "record_id": "PUB-ELC-2627-watford-v-millwall#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-watford-v-millwall#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -3498,8 +1447,8 @@
   },
   "PD-2627-racing-santander-v-deportivo-la-coruna": {
    "match_id": "PD-2627-racing-santander-v-deportivo-la-coruna",
-   "record_id": "PUB-PD-2627-racing-santander-v-deportivo-la-coruna#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-racing-santander-v-deportivo-la-coruna#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -3796,8 +1745,8 @@
   },
   "SA-2627-monza-v-como": {
    "match_id": "SA-2627-monza-v-como",
-   "record_id": "PUB-SA-2627-monza-v-como#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-monza-v-como#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -4089,8 +2038,8 @@
   },
   "BL1-2627-augsburg-v-koln": {
    "match_id": "BL1-2627-augsburg-v-koln",
-   "record_id": "PUB-BL1-2627-augsburg-v-koln#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-augsburg-v-koln#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -4388,8 +2337,8 @@
   },
   "BL1-2627-freiburg-v-hoffenheim": {
    "match_id": "BL1-2627-freiburg-v-hoffenheim",
-   "record_id": "PUB-BL1-2627-freiburg-v-hoffenheim#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-freiburg-v-hoffenheim#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -4687,8 +2636,8 @@
   },
   "BL1-2627-leverkusen-v-mgladbach": {
    "match_id": "BL1-2627-leverkusen-v-mgladbach",
-   "record_id": "PUB-BL1-2627-leverkusen-v-mgladbach#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-leverkusen-v-mgladbach#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -4985,8 +2934,8 @@
   },
   "BL1-2627-rb-leipzig-v-mainz": {
    "match_id": "BL1-2627-rb-leipzig-v-mainz",
-   "record_id": "PUB-BL1-2627-rb-leipzig-v-mainz#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-rb-leipzig-v-mainz#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -5284,8 +3233,8 @@
   },
   "BL1-2627-union-berlin-v-hamburg": {
    "match_id": "BL1-2627-union-berlin-v-hamburg",
-   "record_id": "PUB-BL1-2627-union-berlin-v-hamburg#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-union-berlin-v-hamburg#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -5583,8 +3532,8 @@
   },
   "PL-2627-aston-villa-v-crystal-palace": {
    "match_id": "PL-2627-aston-villa-v-crystal-palace",
-   "record_id": "PUB-PL-2627-aston-villa-v-crystal-palace#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-aston-villa-v-crystal-palace#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -5871,8 +3820,8 @@
   },
   "PL-2627-bournemouth-v-hull": {
    "match_id": "PL-2627-bournemouth-v-hull",
-   "record_id": "PUB-PL-2627-bournemouth-v-hull#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-bournemouth-v-hull#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -6158,8 +4107,8 @@
   },
   "ELC-2627-cardiff-v-lincoln": {
    "match_id": "ELC-2627-cardiff-v-lincoln",
-   "record_id": "PUB-ELC-2627-cardiff-v-lincoln#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-cardiff-v-lincoln#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -6445,8 +4394,8 @@
   },
   "ELC-2627-charlton-v-birmingham": {
    "match_id": "ELC-2627-charlton-v-birmingham",
-   "record_id": "PUB-ELC-2627-charlton-v-birmingham#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-charlton-v-birmingham#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -6733,8 +4682,8 @@
   },
   "PL-2627-leeds-v-ipswich": {
    "match_id": "PL-2627-leeds-v-ipswich",
-   "record_id": "PUB-PL-2627-leeds-v-ipswich#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-leeds-v-ipswich#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -7020,8 +4969,8 @@
   },
   "PL-2627-man-united-v-coventry": {
    "match_id": "PL-2627-man-united-v-coventry",
-   "record_id": "PUB-PL-2627-man-united-v-coventry#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-man-united-v-coventry#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -7308,8 +5257,8 @@
   },
   "ELC-2627-norwich-v-wrexham": {
    "match_id": "ELC-2627-norwich-v-wrexham",
-   "record_id": "PUB-ELC-2627-norwich-v-wrexham#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-norwich-v-wrexham#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -7595,8 +5544,8 @@
   },
   "ELC-2627-portsmouth-v-west-brom": {
    "match_id": "ELC-2627-portsmouth-v-west-brom",
-   "record_id": "PUB-ELC-2627-portsmouth-v-west-brom#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-portsmouth-v-west-brom#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -7883,8 +5832,8 @@
   },
   "ELC-2627-stoke-v-qpr": {
    "match_id": "ELC-2627-stoke-v-qpr",
-   "record_id": "PUB-ELC-2627-stoke-v-qpr#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-stoke-v-qpr#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -8170,8 +6119,8 @@
   },
   "ELC-2627-wolves-v-southampton": {
    "match_id": "ELC-2627-wolves-v-southampton",
-   "record_id": "PUB-ELC-2627-wolves-v-southampton#r29",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-wolves-v-southampton#r30",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -8457,8 +6406,8 @@
   },
   "PD-2627-rayo-vallecano-v-levante": {
    "match_id": "PD-2627-rayo-vallecano-v-levante",
-   "record_id": "PUB-PD-2627-rayo-vallecano-v-levante#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-rayo-vallecano-v-levante#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -8755,8 +6704,8 @@
   },
   "P1-2627-nacional-v-benfica": {
    "match_id": "P1-2627-nacional-v-benfica",
-   "record_id": "PUB-P1-2627-nacional-v-benfica#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-nacional-v-benfica#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -9048,8 +6997,8 @@
   },
   "N1-2627-willem-ii-v-feyenoord": {
    "match_id": "N1-2627-willem-ii-v-feyenoord",
-   "record_id": "PUB-N1-2627-willem-ii-v-feyenoord#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-willem-ii-v-feyenoord#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -9335,8 +7284,8 @@
   },
   "FL1-2627-lille-v-auxerre": {
    "match_id": "FL1-2627-lille-v-auxerre",
-   "record_id": "PUB-FL1-2627-lille-v-auxerre#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-lille-v-auxerre#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -9628,8 +7577,8 @@
   },
   "SA-2627-frosinone-v-inter": {
    "match_id": "SA-2627-frosinone-v-inter",
-   "record_id": "PUB-SA-2627-frosinone-v-inter#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-frosinone-v-inter#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -9921,8 +7870,8 @@
   },
   "BL1-2627-eintracht-frankfurt-v-werder-bremen": {
    "match_id": "BL1-2627-eintracht-frankfurt-v-werder-bremen",
-   "record_id": "PUB-BL1-2627-eintracht-frankfurt-v-werder-bremen#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-eintracht-frankfurt-v-werder-bremen#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -10220,8 +8169,8 @@
   },
   "PL-2627-nottm-forest-v-brighton": {
    "match_id": "PL-2627-nottm-forest-v-brighton",
-   "record_id": "PUB-PL-2627-nottm-forest-v-brighton#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-nottm-forest-v-brighton#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -10507,8 +8456,8 @@
   },
   "PD-2627-villarreal-v-real-sociedad": {
    "match_id": "PD-2627-villarreal-v-real-sociedad",
-   "record_id": "PUB-PD-2627-villarreal-v-real-sociedad#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-villarreal-v-real-sociedad#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -10805,8 +8754,8 @@
   },
   "N1-2627-sparta-rotterdam-v-nec-nijmegen": {
    "match_id": "N1-2627-sparta-rotterdam-v-nec-nijmegen",
-   "record_id": "PUB-N1-2627-sparta-rotterdam-v-nec-nijmegen#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-sparta-rotterdam-v-nec-nijmegen#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -11093,8 +9042,8 @@
   },
   "P1-2627-santa-clara-v-porto": {
    "match_id": "P1-2627-santa-clara-v-porto",
-   "record_id": "PUB-P1-2627-santa-clara-v-porto#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-santa-clara-v-porto#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -11386,8 +9335,8 @@
   },
   "N1-2627-az-alkmaar-v-psv": {
    "match_id": "N1-2627-az-alkmaar-v-psv",
-   "record_id": "PUB-N1-2627-az-alkmaar-v-psv#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-az-alkmaar-v-psv#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -11674,8 +9623,8 @@
   },
   "FL1-2627-lens-v-le-havre": {
    "match_id": "FL1-2627-lens-v-le-havre",
-   "record_id": "PUB-FL1-2627-lens-v-le-havre#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-lens-v-le-havre#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -11967,8 +9916,8 @@
   },
   "FL1-2627-monaco-v-angers": {
    "match_id": "FL1-2627-monaco-v-angers",
-   "record_id": "PUB-FL1-2627-monaco-v-angers#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-monaco-v-angers#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -12260,8 +10209,8 @@
   },
   "SA-2627-napoli-v-lecce": {
    "match_id": "SA-2627-napoli-v-lecce",
-   "record_id": "PUB-SA-2627-napoli-v-lecce#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-napoli-v-lecce#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -12553,8 +10502,8 @@
   },
   "FL1-2627-paris-v-le-mans": {
    "match_id": "FL1-2627-paris-v-le-mans",
-   "record_id": "PUB-FL1-2627-paris-v-le-mans#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-paris-v-le-mans#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -12847,8 +10796,8 @@
   },
   "FL1-2627-strasbourg-v-lorient": {
    "match_id": "FL1-2627-strasbourg-v-lorient",
-   "record_id": "PUB-FL1-2627-strasbourg-v-lorient#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-strasbourg-v-lorient#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -13140,8 +11089,8 @@
   },
   "PD-2627-barcelona-v-celta-vigo": {
    "match_id": "PD-2627-barcelona-v-celta-vigo",
-   "record_id": "PUB-PD-2627-barcelona-v-celta-vigo#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-barcelona-v-celta-vigo#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -13438,8 +11387,8 @@
   },
   "PL-2627-brentford-v-man-city": {
    "match_id": "PL-2627-brentford-v-man-city",
-   "record_id": "PUB-PL-2627-brentford-v-man-city#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-brentford-v-man-city#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -13725,8 +11674,8 @@
   },
   "N1-2627-fortuna-sittard-v-pec-zwolle": {
    "match_id": "N1-2627-fortuna-sittard-v-pec-zwolle",
-   "record_id": "PUB-N1-2627-fortuna-sittard-v-pec-zwolle#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-fortuna-sittard-v-pec-zwolle#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -14013,8 +11962,8 @@
   },
   "P1-2627-sc-braga-v-arouca": {
    "match_id": "P1-2627-sc-braga-v-arouca",
-   "record_id": "PUB-P1-2627-sc-braga-v-arouca#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-sc-braga-v-arouca#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -14306,8 +12255,8 @@
   },
   "N1-2627-heerenveen-v-cambuur": {
    "match_id": "N1-2627-heerenveen-v-cambuur",
-   "record_id": "PUB-N1-2627-heerenveen-v-cambuur#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-heerenveen-v-cambuur#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -14594,8 +12543,8 @@
   },
   "SA-2627-genoa-v-torino": {
    "match_id": "SA-2627-genoa-v-torino",
-   "record_id": "PUB-SA-2627-genoa-v-torino#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-genoa-v-torino#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -14887,8 +12836,8 @@
   },
   "ELC-2627-burnley-v-preston": {
    "match_id": "ELC-2627-burnley-v-preston",
-   "record_id": "PUB-ELC-2627-burnley-v-preston#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-burnley-v-preston#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -15174,8 +13123,8 @@
   },
   "PD-2627-osasuna-v-elche": {
    "match_id": "PD-2627-osasuna-v-elche",
-   "record_id": "PUB-PD-2627-osasuna-v-elche#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-osasuna-v-elche#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -15472,8 +13421,8 @@
   },
   "N1-2627-ajax-v-utrecht": {
    "match_id": "N1-2627-ajax-v-utrecht",
-   "record_id": "PUB-N1-2627-ajax-v-utrecht#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-ajax-v-utrecht#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -15760,8 +13709,8 @@
   },
   "N1-2627-go-ahead-eagles-v-twente": {
    "match_id": "N1-2627-go-ahead-eagles-v-twente",
-   "record_id": "PUB-N1-2627-go-ahead-eagles-v-twente#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-go-ahead-eagles-v-twente#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -16048,8 +13997,8 @@
   },
   "PL-2627-everton-v-fulham": {
    "match_id": "PL-2627-everton-v-fulham",
-   "record_id": "PUB-PL-2627-everton-v-fulham#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-everton-v-fulham#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -16335,8 +14284,8 @@
   },
   "SA-2627-lazio-v-atalanta": {
    "match_id": "SA-2627-lazio-v-atalanta",
-   "record_id": "PUB-SA-2627-lazio-v-atalanta#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-lazio-v-atalanta#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -16622,8 +14571,8 @@
   },
   "PL-2627-newcastle-v-sunderland": {
    "match_id": "PL-2627-newcastle-v-sunderland",
-   "record_id": "PUB-PL-2627-newcastle-v-sunderland#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-newcastle-v-sunderland#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -16909,8 +14858,8 @@
   },
   "FL1-2627-troyes-v-lyon": {
    "match_id": "FL1-2627-troyes-v-lyon",
-   "record_id": "PUB-FL1-2627-troyes-v-lyon#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-troyes-v-lyon#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -17202,8 +15151,8 @@
   },
   "BL1-2627-schalke-04-v-dortmund": {
    "match_id": "BL1-2627-schalke-04-v-dortmund",
-   "record_id": "PUB-BL1-2627-schalke-04-v-dortmund#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-schalke-04-v-dortmund#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -17500,8 +15449,8 @@
   },
   "PD-2627-athletic-club-v-real-madrid": {
    "match_id": "PD-2627-athletic-club-v-real-madrid",
-   "record_id": "PUB-PD-2627-athletic-club-v-real-madrid#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-athletic-club-v-real-madrid#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -17798,8 +15747,8 @@
   },
   "P1-2627-estrela-amadora-v-gil-vicente": {
    "match_id": "P1-2627-estrela-amadora-v-gil-vicente",
-   "record_id": "PUB-P1-2627-estrela-amadora-v-gil-vicente#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-estrela-amadora-v-gil-vicente#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -18092,8 +16041,8 @@
   },
   "P1-2627-rio-ave-v-casa-pia": {
    "match_id": "P1-2627-rio-ave-v-casa-pia",
-   "record_id": "PUB-P1-2627-rio-ave-v-casa-pia#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-rio-ave-v-casa-pia#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -18386,8 +16335,8 @@
   },
   "N1-2627-ado-den-haag-v-excelsior": {
    "match_id": "N1-2627-ado-den-haag-v-excelsior",
-   "record_id": "PUB-N1-2627-ado-den-haag-v-excelsior#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-ado-den-haag-v-excelsior#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -18674,8 +16623,8 @@
   },
   "FL1-2627-rennes-v-brest": {
    "match_id": "FL1-2627-rennes-v-brest",
-   "record_id": "PUB-FL1-2627-rennes-v-brest#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-rennes-v-brest#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -18967,8 +16916,8 @@
   },
   "BL1-2627-elversberg-v-stuttgart": {
    "match_id": "BL1-2627-elversberg-v-stuttgart",
-   "record_id": "PUB-BL1-2627-elversberg-v-stuttgart#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-elversberg-v-stuttgart#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -19266,8 +17215,8 @@
   },
   "PL-2627-tottenham-v-arsenal": {
    "match_id": "PL-2627-tottenham-v-arsenal",
-   "record_id": "PUB-PL-2627-tottenham-v-arsenal#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-tottenham-v-arsenal#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -19553,8 +17502,8 @@
   },
   "SA-2627-juventus-v-udinese": {
    "match_id": "SA-2627-juventus-v-udinese",
-   "record_id": "PUB-SA-2627-juventus-v-udinese#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-juventus-v-udinese#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -19846,8 +17795,8 @@
   },
   "PD-2627-getafe-v-valencia": {
    "match_id": "PD-2627-getafe-v-valencia",
-   "record_id": "PUB-PD-2627-getafe-v-valencia#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-getafe-v-valencia#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -20145,8 +18094,8 @@
   },
   "P1-2627-estoril-v-vitoria-guimaraes": {
    "match_id": "P1-2627-estoril-v-vitoria-guimaraes",
-   "record_id": "PUB-P1-2627-estoril-v-vitoria-guimaraes#r26",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-estoril-v-vitoria-guimaraes#r27",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -20439,8 +18388,8 @@
   },
   "SA-2627-ac-milan-v-parma": {
    "match_id": "SA-2627-ac-milan-v-parma",
-   "record_id": "PUB-SA-2627-ac-milan-v-parma#r26",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-ac-milan-v-parma#r27",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -20732,8 +18681,8 @@
   },
   "FL1-2627-marseille-v-nice": {
    "match_id": "FL1-2627-marseille-v-nice",
-   "record_id": "PUB-FL1-2627-marseille-v-nice#r26",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-marseille-v-nice#r27",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -21026,8 +18975,8 @@
   },
   "PD-2627-atletico-madrid-v-real-betis": {
    "match_id": "PD-2627-atletico-madrid-v-real-betis",
-   "record_id": "PUB-PD-2627-atletico-madrid-v-real-betis#r28",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-atletico-madrid-v-real-betis#r29",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -21324,8 +19273,8 @@
   },
   "P1-2627-famalicao-v-academico-viseu": {
    "match_id": "P1-2627-famalicao-v-academico-viseu",
-   "record_id": "PUB-P1-2627-famalicao-v-academico-viseu#r26",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-famalicao-v-academico-viseu#r27",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -21617,8 +19566,8 @@
   },
   "SA-2627-venezia-v-sassuolo": {
    "match_id": "SA-2627-venezia-v-sassuolo",
-   "record_id": "PUB-SA-2627-venezia-v-sassuolo#r26",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-venezia-v-sassuolo#r27",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -21910,8 +19859,8 @@
   },
   "SA-2627-fiorentina-v-cagliari": {
    "match_id": "SA-2627-fiorentina-v-cagliari",
-   "record_id": "PUB-SA-2627-fiorentina-v-cagliari#r25",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-fiorentina-v-cagliari#r26",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -22203,8 +20152,8 @@
   },
   "PD-2627-sevilla-v-malaga": {
    "match_id": "PD-2627-sevilla-v-malaga",
-   "record_id": "PUB-PD-2627-sevilla-v-malaga#r27",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-sevilla-v-malaga#r28",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -22501,8 +20450,8 @@
   },
   "P1-2627-alverca-v-moreirense": {
    "match_id": "P1-2627-alverca-v-moreirense",
-   "record_id": "PUB-P1-2627-alverca-v-moreirense#r25",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-alverca-v-moreirense#r26",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -22795,8 +20744,8 @@
   },
   "CL-2627-viking-v-feyenoord": {
    "match_id": "CL-2627-viking-v-feyenoord",
-   "record_id": "PUB-CL-2627-viking-v-feyenoord#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-viking-v-feyenoord#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -23077,8 +21026,8 @@
   },
   "CL-2627-villarreal-v-sabah": {
    "match_id": "CL-2627-villarreal-v-sabah",
-   "record_id": "PUB-CL-2627-villarreal-v-sabah#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-villarreal-v-sabah#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -23366,8 +21315,8 @@
   },
   "ELC-2627-blackburn-v-norwich": {
    "match_id": "ELC-2627-blackburn-v-norwich",
-   "record_id": "PUB-ELC-2627-blackburn-v-norwich#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-blackburn-v-norwich#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -23653,8 +21602,8 @@
   },
   "ELC-2627-millwall-v-sheffield-united": {
    "match_id": "ELC-2627-millwall-v-sheffield-united",
-   "record_id": "PUB-ELC-2627-millwall-v-sheffield-united#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-millwall-v-sheffield-united#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -23940,8 +21889,8 @@
   },
   "ELC-2627-qpr-v-wolves": {
    "match_id": "ELC-2627-qpr-v-wolves",
-   "record_id": "PUB-ELC-2627-qpr-v-wolves#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-qpr-v-wolves#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -24227,8 +22176,8 @@
   },
   "ELC-2627-swansea-v-bolton": {
    "match_id": "ELC-2627-swansea-v-bolton",
-   "record_id": "PUB-ELC-2627-swansea-v-bolton#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-swansea-v-bolton#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -24514,8 +22463,8 @@
   },
   "ELC-2627-west-brom-v-cardiff": {
    "match_id": "ELC-2627-west-brom-v-cardiff",
-   "record_id": "PUB-ELC-2627-west-brom-v-cardiff#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-west-brom-v-cardiff#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -24801,8 +22750,8 @@
   },
   "ELC-2627-wrexham-v-charlton": {
    "match_id": "ELC-2627-wrexham-v-charlton",
-   "record_id": "PUB-ELC-2627-wrexham-v-charlton#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-wrexham-v-charlton#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -25088,8 +23037,8 @@
   },
   "CL-2627-aek-athens-v-galatasaray": {
    "match_id": "CL-2627-aek-athens-v-galatasaray",
-   "record_id": "PUB-CL-2627-aek-athens-v-galatasaray#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-aek-athens-v-galatasaray#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -25377,8 +23326,8 @@
   },
   "CL-2627-aston-villa-v-paris-sg": {
    "match_id": "CL-2627-aston-villa-v-paris-sg",
-   "record_id": "PUB-CL-2627-aston-villa-v-paris-sg#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-aston-villa-v-paris-sg#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -25666,8 +23615,8 @@
   },
   "CL-2627-barcelona-v-man-city": {
    "match_id": "CL-2627-barcelona-v-man-city",
-   "record_id": "PUB-CL-2627-barcelona-v-man-city#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-barcelona-v-man-city#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -25954,8 +23903,8 @@
   },
   "CL-2627-bayern-munich-v-slavia-prague": {
    "match_id": "CL-2627-bayern-munich-v-slavia-prague",
-   "record_id": "PUB-CL-2627-bayern-munich-v-slavia-prague#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-bayern-munich-v-slavia-prague#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -26241,8 +24190,8 @@
   },
   "ELC-2627-birmingham-v-watford": {
    "match_id": "ELC-2627-birmingham-v-watford",
-   "record_id": "PUB-ELC-2627-birmingham-v-watford#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-birmingham-v-watford#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -26534,8 +24483,8 @@
   },
   "CL-2627-man-united-v-rb-leipzig": {
    "match_id": "CL-2627-man-united-v-rb-leipzig",
-   "record_id": "PUB-CL-2627-man-united-v-rb-leipzig#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-man-united-v-rb-leipzig#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -26823,8 +24772,8 @@
   },
   "CL-2627-napoli-v-club-brugge": {
    "match_id": "CL-2627-napoli-v-club-brugge",
-   "record_id": "PUB-CL-2627-napoli-v-club-brugge#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-napoli-v-club-brugge#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -27111,8 +25060,8 @@
   },
   "CL-2627-roma-v-sporting-cp": {
    "match_id": "CL-2627-roma-v-sporting-cp",
-   "record_id": "PUB-CL-2627-roma-v-sporting-cp#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-roma-v-sporting-cp#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -27400,8 +25349,8 @@
   },
   "ELC-2627-west-ham-v-middlesbrough": {
    "match_id": "ELC-2627-west-ham-v-middlesbrough",
-   "record_id": "PUB-ELC-2627-west-ham-v-middlesbrough#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-west-ham-v-middlesbrough#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -27693,8 +25642,8 @@
   },
   "CL-2627-real-betis-v-como": {
    "match_id": "CL-2627-real-betis-v-como",
-   "record_id": "PUB-CL-2627-real-betis-v-como#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-real-betis-v-como#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -27961,8 +25910,8 @@
   },
   "CL-2627-slovan-bratislava-v-shakhtar-donetsk": {
    "match_id": "CL-2627-slovan-bratislava-v-shakhtar-donetsk",
-   "record_id": "PUB-CL-2627-slovan-bratislava-v-shakhtar-donetsk#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-slovan-bratislava-v-shakhtar-donetsk#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -28250,8 +26199,8 @@
   },
   "PD-2627-rayo-vallecano-v-athletic-club": {
    "match_id": "PD-2627-rayo-vallecano-v-athletic-club",
-   "record_id": "PUB-PD-2627-rayo-vallecano-v-athletic-club#r15",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-rayo-vallecano-v-athletic-club#r16",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -28544,8 +26493,8 @@
   },
   "ELC-2627-derby-v-bristol-city": {
    "match_id": "ELC-2627-derby-v-bristol-city",
-   "record_id": "PUB-ELC-2627-derby-v-bristol-city#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-derby-v-bristol-city#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -28831,8 +26780,8 @@
   },
   "ELC-2627-lincoln-v-stoke": {
    "match_id": "ELC-2627-lincoln-v-stoke",
-   "record_id": "PUB-ELC-2627-lincoln-v-stoke#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-lincoln-v-stoke#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -29119,8 +27068,8 @@
   },
   "ELC-2627-preston-v-portsmouth": {
    "match_id": "ELC-2627-preston-v-portsmouth",
-   "record_id": "PUB-ELC-2627-preston-v-portsmouth#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-preston-v-portsmouth#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -29406,8 +27355,8 @@
   },
   "CL-2627-arsenal-v-real-madrid": {
    "match_id": "CL-2627-arsenal-v-real-madrid",
-   "record_id": "PUB-CL-2627-arsenal-v-real-madrid#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-arsenal-v-real-madrid#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -29693,8 +27642,8 @@
   },
   "CL-2627-dortmund-v-inter": {
    "match_id": "CL-2627-dortmund-v-inter",
-   "record_id": "PUB-CL-2627-dortmund-v-inter#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-dortmund-v-inter#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -29981,8 +27930,8 @@
   },
   "CL-2627-lask-v-fenerbahce": {
    "match_id": "CL-2627-lask-v-fenerbahce",
-   "record_id": "PUB-CL-2627-lask-v-fenerbahce#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-lask-v-fenerbahce#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -30270,8 +28219,8 @@
   },
   "CL-2627-lens-v-bodo-glimt": {
    "match_id": "CL-2627-lens-v-bodo-glimt",
-   "record_id": "PUB-CL-2627-lens-v-bodo-glimt#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-lens-v-bodo-glimt#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -30559,8 +28508,8 @@
   },
   "CL-2627-liverpool-v-porto": {
    "match_id": "CL-2627-liverpool-v-porto",
-   "record_id": "PUB-CL-2627-liverpool-v-porto#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-liverpool-v-porto#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -30848,8 +28797,8 @@
   },
   "CL-2627-psv-v-atletico-madrid": {
    "match_id": "CL-2627-psv-v-atletico-madrid",
-   "record_id": "PUB-CL-2627-psv-v-atletico-madrid#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-psv-v-atletico-madrid#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -31136,8 +29085,8 @@
   },
   "ELC-2627-southampton-v-burnley": {
    "match_id": "ELC-2627-southampton-v-burnley",
-   "record_id": "PUB-ELC-2627-southampton-v-burnley#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-southampton-v-burnley#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -31423,8 +29372,8 @@
   },
   "CL-2627-stuttgart-v-lille": {
    "match_id": "CL-2627-stuttgart-v-lille",
-   "record_id": "PUB-CL-2627-stuttgart-v-lille#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-CL-2627-stuttgart-v-lille#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "CL",
@@ -31712,8 +29661,8 @@
   },
   "ECL-2627-kairat-v-universitatea-craiova": {
    "match_id": "ECL-2627-kairat-v-universitatea-craiova",
-   "record_id": "PUB-ECL-2627-kairat-v-universitatea-craiova#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-kairat-v-universitatea-craiova#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -32000,8 +29949,8 @@
   },
   "EL-2627-az-alkmaar-v-sk-puntigamer-sturm-graz": {
    "match_id": "EL-2627-az-alkmaar-v-sk-puntigamer-sturm-graz",
-   "record_id": "PUB-EL-2627-az-alkmaar-v-sk-puntigamer-sturm-graz#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-az-alkmaar-v-sk-puntigamer-sturm-graz#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -32267,8 +30216,8 @@
   },
   "EL-2627-anderlecht-v-hoffenheim": {
    "match_id": "EL-2627-anderlecht-v-hoffenheim",
-   "record_id": "PUB-EL-2627-anderlecht-v-hoffenheim#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-anderlecht-v-hoffenheim#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -32555,8 +30504,8 @@
   },
   "EL-2627-ararat-armenia-v-nec-nijmegen": {
    "match_id": "EL-2627-ararat-armenia-v-nec-nijmegen",
-   "record_id": "PUB-EL-2627-ararat-armenia-v-nec-nijmegen#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-ararat-armenia-v-nec-nijmegen#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -32822,8 +30771,8 @@
   },
   "ECL-2627-brann-v-sc-braga": {
    "match_id": "ECL-2627-brann-v-sc-braga",
-   "record_id": "PUB-ECL-2627-brann-v-sc-braga#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-brann-v-sc-braga#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -33110,8 +31059,8 @@
   },
   "ECL-2627-copenhagen-v-lugano": {
    "match_id": "ECL-2627-copenhagen-v-lugano",
-   "record_id": "PUB-ECL-2627-copenhagen-v-lugano#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-copenhagen-v-lugano#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -33398,8 +31347,8 @@
   },
   "ECL-2627-freiburg-v-panathinaikos": {
    "match_id": "ECL-2627-freiburg-v-panathinaikos",
-   "record_id": "PUB-ECL-2627-freiburg-v-panathinaikos#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-freiburg-v-panathinaikos#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -33686,8 +31635,8 @@
   },
   "ECL-2627-getafe-v-inter-escaldes": {
    "match_id": "ECL-2627-getafe-v-inter-escaldes",
-   "record_id": "PUB-ECL-2627-getafe-v-inter-escaldes#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-getafe-v-inter-escaldes#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -33953,8 +31902,8 @@
   },
   "EL-2627-hapoel-beer-sheva-v-juventus": {
    "match_id": "EL-2627-hapoel-beer-sheva-v-juventus",
-   "record_id": "PUB-EL-2627-hapoel-beer-sheva-v-juventus#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-hapoel-beer-sheva-v-juventus#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -34241,8 +32190,8 @@
   },
   "ECL-2627-iberia-1999-v-red-star-belgrade": {
    "match_id": "ECL-2627-iberia-1999-v-red-star-belgrade",
-   "record_id": "PUB-ECL-2627-iberia-1999-v-red-star-belgrade#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-iberia-1999-v-red-star-belgrade#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -34529,8 +32478,8 @@
   },
   "EL-2627-jagiellonia-v-crystal-palace": {
    "match_id": "EL-2627-jagiellonia-v-crystal-palace",
-   "record_id": "PUB-EL-2627-jagiellonia-v-crystal-palace#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-jagiellonia-v-crystal-palace#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -34803,8 +32752,8 @@
   },
   "ECL-2627-kups-v-cska-sofia": {
    "match_id": "ECL-2627-kups-v-cska-sofia",
-   "record_id": "PUB-ECL-2627-kups-v-cska-sofia#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-kups-v-cska-sofia#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -35091,8 +33040,8 @@
   },
   "ECL-2627-lincoln-red-imps-v-midtjylland": {
    "match_id": "ECL-2627-lincoln-red-imps-v-midtjylland",
-   "record_id": "PUB-ECL-2627-lincoln-red-imps-v-midtjylland#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-lincoln-red-imps-v-midtjylland#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -35379,8 +33328,8 @@
   },
   "EL-2627-marseille-v-celta-vigo": {
    "match_id": "EL-2627-marseille-v-celta-vigo",
-   "record_id": "PUB-EL-2627-marseille-v-celta-vigo#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-marseille-v-celta-vigo#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -35646,8 +33595,8 @@
   },
   "EL-2627-omonia-nicosia-v-celtic": {
    "match_id": "EL-2627-omonia-nicosia-v-celtic",
-   "record_id": "PUB-EL-2627-omonia-nicosia-v-celtic#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-omonia-nicosia-v-celtic#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -35934,8 +33883,8 @@
   },
   "EL-2627-rennes-v-dinamo-zagreb": {
    "match_id": "EL-2627-rennes-v-dinamo-zagreb",
-   "record_id": "PUB-EL-2627-rennes-v-dinamo-zagreb#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-rennes-v-dinamo-zagreb#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -36222,8 +34171,8 @@
   },
   "ECL-2627-riga-v-atalanta": {
    "match_id": "ECL-2627-riga-v-atalanta",
-   "record_id": "PUB-ECL-2627-riga-v-atalanta#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-riga-v-atalanta#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -36510,8 +34459,8 @@
   },
   "ECL-2627-trabzonspor-v-jablonec": {
    "match_id": "ECL-2627-trabzonspor-v-jablonec",
-   "record_id": "PUB-ECL-2627-trabzonspor-v-jablonec#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-trabzonspor-v-jablonec#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -36798,8 +34747,8 @@
   },
   "EL-2627-ac-milan-v-sunderland": {
    "match_id": "EL-2627-ac-milan-v-sunderland",
-   "record_id": "PUB-EL-2627-ac-milan-v-sunderland#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-ac-milan-v-sunderland#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -37065,8 +35014,8 @@
   },
   "ECL-2627-agf-v-twente": {
    "match_id": "ECL-2627-agf-v-twente",
-   "record_id": "PUB-ECL-2627-agf-v-twente#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-agf-v-twente#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -37332,8 +35281,8 @@
   },
   "EL-2627-benfica-v-ofi-crete": {
    "match_id": "EL-2627-benfica-v-ofi-crete",
-   "record_id": "PUB-EL-2627-benfica-v-ofi-crete#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-benfica-v-ofi-crete#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -37599,8 +35548,8 @@
   },
   "EL-2627-bournemouth-v-viktoria-plzen": {
    "match_id": "EL-2627-bournemouth-v-viktoria-plzen",
-   "record_id": "PUB-EL-2627-bournemouth-v-viktoria-plzen#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-bournemouth-v-viktoria-plzen#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -37866,8 +35815,8 @@
   },
   "ECL-2627-brighton-v-monaco": {
    "match_id": "ECL-2627-brighton-v-monaco",
-   "record_id": "PUB-ECL-2627-brighton-v-monaco#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-brighton-v-monaco#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -38154,8 +36103,8 @@
   },
   "EL-2627-celje-v-olympiacos": {
    "match_id": "EL-2627-celje-v-olympiacos",
-   "record_id": "PUB-EL-2627-celje-v-olympiacos#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-celje-v-olympiacos#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -38442,8 +36391,8 @@
   },
   "ECL-2627-egnatia-v-kauno-zalgiris": {
    "match_id": "ECL-2627-egnatia-v-kauno-zalgiris",
-   "record_id": "PUB-ECL-2627-egnatia-v-kauno-zalgiris#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-egnatia-v-kauno-zalgiris#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -38730,8 +36679,8 @@
   },
   "ECL-2627-hajduk-split-v-nordsjaelland": {
    "match_id": "ECL-2627-hajduk-split-v-nordsjaelland",
-   "record_id": "PUB-ECL-2627-hajduk-split-v-nordsjaelland#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-hajduk-split-v-nordsjaelland#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -39018,8 +36967,8 @@
   },
   "ECL-2627-hearts-v-borac-banja-luka": {
    "match_id": "ECL-2627-hearts-v-borac-banja-luka",
-   "record_id": "PUB-ECL-2627-hearts-v-borac-banja-luka#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-hearts-v-borac-banja-luka#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -39306,8 +37255,8 @@
   },
   "EL-2627-lech-poznan-v-ferencvaros": {
    "match_id": "EL-2627-lech-poznan-v-ferencvaros",
-   "record_id": "PUB-EL-2627-lech-poznan-v-ferencvaros#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-lech-poznan-v-ferencvaros#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -39594,8 +37543,8 @@
   },
   "EL-2627-leverkusen-v-besiktas": {
    "match_id": "EL-2627-leverkusen-v-besiktas",
-   "record_id": "PUB-EL-2627-leverkusen-v-besiktas#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-leverkusen-v-besiktas#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -39882,8 +37831,8 @@
   },
   "EL-2627-levski-sofia-v-lillestrom": {
    "match_id": "EL-2627-levski-sofia-v-lillestrom",
-   "record_id": "PUB-EL-2627-levski-sofia-v-lillestrom#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-levski-sofia-v-lillestrom#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -40149,8 +38098,8 @@
   },
   "EL-2627-lyon-v-union-saint-gilloise": {
    "match_id": "EL-2627-lyon-v-union-saint-gilloise",
-   "record_id": "PUB-EL-2627-lyon-v-union-saint-gilloise#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-lyon-v-union-saint-gilloise#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -40437,8 +38386,8 @@
   },
   "ECL-2627-mjallby-v-pafos": {
    "match_id": "ECL-2627-mjallby-v-pafos",
-   "record_id": "PUB-ECL-2627-mjallby-v-pafos#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-mjallby-v-pafos#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -40704,8 +38653,8 @@
   },
   "EL-2627-rb-salzburg-v-sparta-prague": {
    "match_id": "EL-2627-rb-salzburg-v-sparta-prague",
-   "record_id": "PUB-EL-2627-rb-salzburg-v-sparta-prague#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-rb-salzburg-v-sparta-prague#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -40992,8 +38941,8 @@
   },
   "EL-2627-real-sociedad-v-torreense": {
    "match_id": "EL-2627-real-sociedad-v-torreense",
-   "record_id": "PUB-EL-2627-real-sociedad-v-torreense#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-EL-2627-real-sociedad-v-torreense#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "EL",
@@ -41259,8 +39208,8 @@
   },
   "ECL-2627-sint-truiden-v-ajax": {
    "match_id": "ECL-2627-sint-truiden-v-ajax",
-   "record_id": "PUB-ECL-2627-sint-truiden-v-ajax#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-sint-truiden-v-ajax#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -41526,8 +39475,8 @@
   },
   "ECL-2627-thun-v-gent": {
    "match_id": "ECL-2627-thun-v-gent",
-   "record_id": "PUB-ECL-2627-thun-v-gent#r24",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-thun-v-gent#r25",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -41793,8 +39742,8 @@
   },
   "BL1-2627-hamburg-v-schalke-04": {
    "match_id": "BL1-2627-hamburg-v-schalke-04",
-   "record_id": "PUB-BL1-2627-hamburg-v-schalke-04#r23",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-hamburg-v-schalke-04#r24",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -42091,8 +40040,8 @@
   },
   "FL1-2627-auxerre-v-toulouse": {
    "match_id": "FL1-2627-auxerre-v-toulouse",
-   "record_id": "PUB-FL1-2627-auxerre-v-toulouse#r23",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-auxerre-v-toulouse#r24",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -42384,8 +40333,8 @@
   },
   "SA-2627-udinese-v-frosinone": {
    "match_id": "SA-2627-udinese-v-frosinone",
-   "record_id": "PUB-SA-2627-udinese-v-frosinone#r23",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-udinese-v-frosinone#r24",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -42677,8 +40626,8 @@
   },
   "ELC-2627-bolton-v-wrexham": {
    "match_id": "ELC-2627-bolton-v-wrexham",
-   "record_id": "PUB-ELC-2627-bolton-v-wrexham#r23",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-bolton-v-wrexham#r24",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -42964,8 +40913,8 @@
   },
   "PD-2627-elche-v-sevilla": {
    "match_id": "PD-2627-elche-v-sevilla",
-   "record_id": "PUB-PD-2627-elche-v-sevilla#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-elche-v-sevilla#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -43262,8 +41211,8 @@
   },
   "P1-2627-academico-viseu-v-arouca": {
    "match_id": "P1-2627-academico-viseu-v-arouca",
-   "record_id": "PUB-P1-2627-academico-viseu-v-arouca#r23",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-academico-viseu-v-arouca#r24",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -43556,8 +41505,8 @@
   },
   "ELC-2627-preston-v-middlesbrough": {
    "match_id": "ELC-2627-preston-v-middlesbrough",
-   "record_id": "PUB-ELC-2627-preston-v-middlesbrough#r22",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-preston-v-middlesbrough#r23",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -43843,8 +41792,8 @@
   },
   "ELC-2627-qpr-v-watford": {
    "match_id": "ELC-2627-qpr-v-watford",
-   "record_id": "PUB-ELC-2627-qpr-v-watford#r22",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-qpr-v-watford#r23",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -44130,8 +42079,8 @@
   },
   "ELC-2627-stoke-v-west-brom": {
    "match_id": "ELC-2627-stoke-v-west-brom",
-   "record_id": "PUB-ELC-2627-stoke-v-west-brom#r22",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-stoke-v-west-brom#r23",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -44418,8 +42367,8 @@
   },
   "PD-2627-levante-v-alaves": {
    "match_id": "PD-2627-levante-v-alaves",
-   "record_id": "PUB-PD-2627-levante-v-alaves#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-levante-v-alaves#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -44716,8 +42665,8 @@
   },
   "SA-2627-cagliari-v-venezia": {
    "match_id": "SA-2627-cagliari-v-venezia",
-   "record_id": "PUB-SA-2627-cagliari-v-venezia#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-cagliari-v-venezia#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -45009,8 +42958,8 @@
   },
   "BL1-2627-dortmund-v-augsburg": {
    "match_id": "BL1-2627-dortmund-v-augsburg",
-   "record_id": "PUB-BL1-2627-dortmund-v-augsburg#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-dortmund-v-augsburg#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -45307,8 +43256,8 @@
   },
   "BL1-2627-koln-v-rb-leipzig": {
    "match_id": "BL1-2627-koln-v-rb-leipzig",
-   "record_id": "PUB-BL1-2627-koln-v-rb-leipzig#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-koln-v-rb-leipzig#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -45606,8 +43555,8 @@
   },
   "BL1-2627-paderborn-v-elversberg": {
    "match_id": "BL1-2627-paderborn-v-elversberg",
-   "record_id": "PUB-BL1-2627-paderborn-v-elversberg#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-paderborn-v-elversberg#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -45905,8 +43854,8 @@
   },
   "BL1-2627-stuttgart-v-union-berlin": {
    "match_id": "BL1-2627-stuttgart-v-union-berlin",
-   "record_id": "PUB-BL1-2627-stuttgart-v-union-berlin#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-stuttgart-v-union-berlin#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -46203,8 +44152,8 @@
   },
   "ELC-2627-blackburn-v-derby": {
    "match_id": "ELC-2627-blackburn-v-derby",
-   "record_id": "PUB-ELC-2627-blackburn-v-derby#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-blackburn-v-derby#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -46491,8 +44440,8 @@
   },
   "ELC-2627-cardiff-v-southampton": {
    "match_id": "ELC-2627-cardiff-v-southampton",
-   "record_id": "PUB-ELC-2627-cardiff-v-southampton#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-cardiff-v-southampton#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -46778,8 +44727,8 @@
   },
   "ELC-2627-charlton-v-swansea": {
    "match_id": "ELC-2627-charlton-v-swansea",
-   "record_id": "PUB-ELC-2627-charlton-v-swansea#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-charlton-v-swansea#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -47066,8 +45015,8 @@
   },
   "PL-2627-fulham-v-brentford": {
    "match_id": "PL-2627-fulham-v-brentford",
-   "record_id": "PUB-PL-2627-fulham-v-brentford#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-fulham-v-brentford#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -47353,8 +45302,8 @@
   },
   "PL-2627-ipswich-v-newcastle": {
    "match_id": "PL-2627-ipswich-v-newcastle",
-   "record_id": "PUB-PL-2627-ipswich-v-newcastle#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-ipswich-v-newcastle#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -47641,8 +45590,8 @@
   },
   "PL-2627-liverpool-v-leeds": {
    "match_id": "PL-2627-liverpool-v-leeds",
-   "record_id": "PUB-PL-2627-liverpool-v-leeds#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-liverpool-v-leeds#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -47928,8 +45877,8 @@
   },
   "ELC-2627-portsmouth-v-birmingham": {
    "match_id": "ELC-2627-portsmouth-v-birmingham",
-   "record_id": "PUB-ELC-2627-portsmouth-v-birmingham#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-portsmouth-v-birmingham#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -48215,8 +46164,8 @@
   },
   "ELC-2627-sheffield-united-v-burnley": {
    "match_id": "ELC-2627-sheffield-united-v-burnley",
-   "record_id": "PUB-ELC-2627-sheffield-united-v-burnley#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-sheffield-united-v-burnley#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -48502,8 +46451,8 @@
   },
   "ELC-2627-west-ham-v-bristol-city": {
    "match_id": "ELC-2627-west-ham-v-bristol-city",
-   "record_id": "PUB-ELC-2627-west-ham-v-bristol-city#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-west-ham-v-bristol-city#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -48789,8 +46738,8 @@
   },
   "ELC-2627-wolves-v-millwall": {
    "match_id": "ELC-2627-wolves-v-millwall",
-   "record_id": "PUB-ELC-2627-wolves-v-millwall#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-wolves-v-millwall#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -49076,8 +47025,8 @@
   },
   "PD-2627-villarreal-v-rayo-vallecano": {
    "match_id": "PD-2627-villarreal-v-rayo-vallecano",
-   "record_id": "PUB-PD-2627-villarreal-v-rayo-vallecano#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-villarreal-v-rayo-vallecano#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -49374,8 +47323,8 @@
   },
   "P1-2627-estoril-v-santa-clara": {
    "match_id": "P1-2627-estoril-v-santa-clara",
-   "record_id": "PUB-P1-2627-estoril-v-santa-clara#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-estoril-v-santa-clara#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -49668,8 +47617,8 @@
   },
   "N1-2627-utrecht-v-fortuna-sittard": {
    "match_id": "N1-2627-utrecht-v-fortuna-sittard",
-   "record_id": "PUB-N1-2627-utrecht-v-fortuna-sittard#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-utrecht-v-fortuna-sittard#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -49956,8 +47905,8 @@
   },
   "FL1-2627-paris-sg-v-paris": {
    "match_id": "FL1-2627-paris-sg-v-paris",
-   "record_id": "PUB-FL1-2627-paris-sg-v-paris#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-paris-sg-v-paris#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -50249,8 +48198,8 @@
   },
   "SA-2627-lecce-v-sassuolo": {
    "match_id": "SA-2627-lecce-v-sassuolo",
-   "record_id": "PUB-SA-2627-lecce-v-sassuolo#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-lecce-v-sassuolo#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -50542,8 +48491,8 @@
   },
   "BL1-2627-mgladbach-v-eintracht-frankfurt": {
    "match_id": "BL1-2627-mgladbach-v-eintracht-frankfurt",
-   "record_id": "PUB-BL1-2627-mgladbach-v-eintracht-frankfurt#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-mgladbach-v-eintracht-frankfurt#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -50841,8 +48790,8 @@
   },
   "PD-2627-malaga-v-barcelona": {
    "match_id": "PD-2627-malaga-v-barcelona",
-   "record_id": "PUB-PD-2627-malaga-v-barcelona#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-malaga-v-barcelona#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -51139,8 +49088,8 @@
   },
   "PL-2627-man-city-v-chelsea": {
    "match_id": "PL-2627-man-city-v-chelsea",
-   "record_id": "PUB-PL-2627-man-city-v-chelsea#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-man-city-v-chelsea#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -51426,8 +49375,8 @@
   },
   "N1-2627-heerenveen-v-go-ahead-eagles": {
    "match_id": "N1-2627-heerenveen-v-go-ahead-eagles",
-   "record_id": "PUB-N1-2627-heerenveen-v-go-ahead-eagles#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-heerenveen-v-go-ahead-eagles#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -51714,8 +49663,8 @@
   },
   "P1-2627-maritimo-v-rio-ave": {
    "match_id": "P1-2627-maritimo-v-rio-ave",
-   "record_id": "PUB-P1-2627-maritimo-v-rio-ave#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-maritimo-v-rio-ave#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -52008,8 +49957,8 @@
   },
   "FL1-2627-angers-v-strasbourg": {
    "match_id": "FL1-2627-angers-v-strasbourg",
-   "record_id": "PUB-FL1-2627-angers-v-strasbourg#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-angers-v-strasbourg#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -52301,8 +50250,8 @@
   },
   "FL1-2627-brest-v-troyes": {
    "match_id": "FL1-2627-brest-v-troyes",
-   "record_id": "PUB-FL1-2627-brest-v-troyes#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-brest-v-troyes#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -52594,8 +50543,8 @@
   },
   "SA-2627-como-v-bologna": {
    "match_id": "SA-2627-como-v-bologna",
-   "record_id": "PUB-SA-2627-como-v-bologna#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-como-v-bologna#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -52887,8 +50836,8 @@
   },
   "FL1-2627-le-havre-v-le-mans": {
    "match_id": "FL1-2627-le-havre-v-le-mans",
-   "record_id": "PUB-FL1-2627-le-havre-v-le-mans#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-le-havre-v-le-mans#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -53180,8 +51129,8 @@
   },
   "FL1-2627-nice-v-lens": {
    "match_id": "FL1-2627-nice-v-lens",
-   "record_id": "PUB-FL1-2627-nice-v-lens#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-nice-v-lens#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -53473,8 +51422,8 @@
   },
   "N1-2627-pec-zwolle-v-excelsior": {
    "match_id": "N1-2627-pec-zwolle-v-excelsior",
-   "record_id": "PUB-N1-2627-pec-zwolle-v-excelsior#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-pec-zwolle-v-excelsior#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -53761,8 +51710,8 @@
   },
   "PD-2627-real-betis-v-racing-santander": {
    "match_id": "PD-2627-real-betis-v-racing-santander",
-   "record_id": "PUB-PD-2627-real-betis-v-racing-santander#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-real-betis-v-racing-santander#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -54059,8 +52008,8 @@
   },
   "P1-2627-gil-vicente-v-sporting-cp": {
    "match_id": "P1-2627-gil-vicente-v-sporting-cp",
-   "record_id": "PUB-P1-2627-gil-vicente-v-sporting-cp#r21",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-gil-vicente-v-sporting-cp#r22",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -54352,8 +52301,8 @@
   },
   "N1-2627-psv-v-telstar": {
    "match_id": "N1-2627-psv-v-telstar",
-   "record_id": "PUB-N1-2627-psv-v-telstar#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-psv-v-telstar#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -54639,8 +52588,8 @@
   },
   "SA-2627-lazio-v-roma": {
    "match_id": "SA-2627-lazio-v-roma",
-   "record_id": "PUB-SA-2627-lazio-v-roma#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-lazio-v-roma#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -54932,8 +52881,8 @@
   },
   "PD-2627-atletico-madrid-v-valencia": {
    "match_id": "PD-2627-atletico-madrid-v-valencia",
-   "record_id": "PUB-PD-2627-atletico-madrid-v-valencia#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-atletico-madrid-v-valencia#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -55230,8 +53179,8 @@
   },
   "N1-2627-groningen-v-feyenoord": {
    "match_id": "N1-2627-groningen-v-feyenoord",
-   "record_id": "PUB-N1-2627-groningen-v-feyenoord#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-groningen-v-feyenoord#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -55518,8 +53467,8 @@
   },
   "N1-2627-willem-ii-v-ado-den-haag": {
    "match_id": "N1-2627-willem-ii-v-ado-den-haag",
-   "record_id": "PUB-N1-2627-willem-ii-v-ado-den-haag#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-willem-ii-v-ado-den-haag#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -55806,8 +53755,8 @@
   },
   "PL-2627-arsenal-v-bournemouth": {
    "match_id": "PL-2627-arsenal-v-bournemouth",
-   "record_id": "PUB-PL-2627-arsenal-v-bournemouth#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-arsenal-v-bournemouth#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -56093,8 +54042,8 @@
   },
   "PL-2627-brighton-v-everton": {
    "match_id": "PL-2627-brighton-v-everton",
-   "record_id": "PUB-PL-2627-brighton-v-everton#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-brighton-v-everton#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -56380,8 +54329,8 @@
   },
   "SA-2627-inter-v-torino": {
    "match_id": "SA-2627-inter-v-torino",
-   "record_id": "PUB-SA-2627-inter-v-torino#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-inter-v-torino#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -56667,8 +54616,8 @@
   },
   "ELC-2627-lincoln-v-norwich": {
    "match_id": "ELC-2627-lincoln-v-norwich",
-   "record_id": "PUB-ELC-2627-lincoln-v-norwich#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-lincoln-v-norwich#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -56960,8 +54909,8 @@
   },
   "FL1-2627-lorient-v-lille": {
    "match_id": "FL1-2627-lorient-v-lille",
-   "record_id": "PUB-FL1-2627-lorient-v-lille#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-lorient-v-lille#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -57254,8 +55203,8 @@
   },
   "PL-2627-sunderland-v-nottm-forest": {
    "match_id": "PL-2627-sunderland-v-nottm-forest",
-   "record_id": "PUB-PL-2627-sunderland-v-nottm-forest#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-sunderland-v-nottm-forest#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -57541,8 +55490,8 @@
   },
   "BL1-2627-mainz-v-freiburg": {
    "match_id": "BL1-2627-mainz-v-freiburg",
-   "record_id": "PUB-BL1-2627-mainz-v-freiburg#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-mainz-v-freiburg#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -57840,8 +55789,8 @@
   },
   "PD-2627-deportivo-la-coruna-v-athletic-club": {
    "match_id": "PD-2627-deportivo-la-coruna-v-athletic-club",
-   "record_id": "PUB-PD-2627-deportivo-la-coruna-v-athletic-club#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-deportivo-la-coruna-v-athletic-club#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -58138,8 +56087,8 @@
   },
   "P1-2627-casa-pia-v-nacional": {
    "match_id": "P1-2627-casa-pia-v-nacional",
-   "record_id": "PUB-P1-2627-casa-pia-v-nacional#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-casa-pia-v-nacional#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -58431,8 +56380,8 @@
   },
   "P1-2627-moreirense-v-famalicao": {
    "match_id": "P1-2627-moreirense-v-famalicao",
-   "record_id": "PUB-P1-2627-moreirense-v-famalicao#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-moreirense-v-famalicao#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -58724,8 +56673,8 @@
   },
   "N1-2627-az-alkmaar-v-nec-nijmegen": {
    "match_id": "N1-2627-az-alkmaar-v-nec-nijmegen",
-   "record_id": "PUB-N1-2627-az-alkmaar-v-nec-nijmegen#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-az-alkmaar-v-nec-nijmegen#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -59012,8 +56961,8 @@
   },
   "FL1-2627-rennes-v-monaco": {
    "match_id": "FL1-2627-rennes-v-monaco",
-   "record_id": "PUB-FL1-2627-rennes-v-monaco#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-rennes-v-monaco#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -59305,8 +57254,8 @@
   },
   "PL-2627-coventry-v-aston-villa": {
    "match_id": "PL-2627-coventry-v-aston-villa",
-   "record_id": "PUB-PL-2627-coventry-v-aston-villa#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-coventry-v-aston-villa#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -59592,8 +57541,8 @@
   },
   "BL1-2627-hoffenheim-v-bayern-munich": {
    "match_id": "BL1-2627-hoffenheim-v-bayern-munich",
-   "record_id": "PUB-BL1-2627-hoffenheim-v-bayern-munich#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-hoffenheim-v-bayern-munich#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -59890,8 +57839,8 @@
   },
   "SA-2627-parma-v-fiorentina": {
    "match_id": "SA-2627-parma-v-fiorentina",
-   "record_id": "PUB-SA-2627-parma-v-fiorentina#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-parma-v-fiorentina#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -60183,8 +58132,8 @@
   },
   "PD-2627-real-sociedad-v-getafe": {
    "match_id": "PD-2627-real-sociedad-v-getafe",
-   "record_id": "PUB-PD-2627-real-sociedad-v-getafe#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-real-sociedad-v-getafe#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -60482,8 +58431,8 @@
   },
   "P1-2627-vitoria-guimaraes-v-alverca": {
    "match_id": "P1-2627-vitoria-guimaraes-v-alverca",
-   "record_id": "PUB-P1-2627-vitoria-guimaraes-v-alverca#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-vitoria-guimaraes-v-alverca#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -60776,8 +58725,8 @@
   },
   "BL1-2627-werder-bremen-v-leverkusen": {
    "match_id": "BL1-2627-werder-bremen-v-leverkusen",
-   "record_id": "PUB-BL1-2627-werder-bremen-v-leverkusen#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-werder-bremen-v-leverkusen#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -61075,8 +59024,8 @@
   },
   "N1-2627-ajax-v-cambuur": {
    "match_id": "N1-2627-ajax-v-cambuur",
-   "record_id": "PUB-N1-2627-ajax-v-cambuur#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-ajax-v-cambuur#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -61363,8 +59312,8 @@
   },
   "PL-2627-crystal-palace-v-man-united": {
    "match_id": "PL-2627-crystal-palace-v-man-united",
-   "record_id": "PUB-PL-2627-crystal-palace-v-man-united#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-crystal-palace-v-man-united#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -61650,8 +59599,8 @@
   },
   "FL1-2627-lyon-v-marseille": {
    "match_id": "FL1-2627-lyon-v-marseille",
-   "record_id": "PUB-FL1-2627-lyon-v-marseille#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-FL1-2627-lyon-v-marseille#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "FL1",
@@ -61937,8 +59886,8 @@
   },
   "SA-2627-napoli-v-ac-milan": {
    "match_id": "SA-2627-napoli-v-ac-milan",
-   "record_id": "PUB-SA-2627-napoli-v-ac-milan#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-napoli-v-ac-milan#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -62230,8 +60179,8 @@
   },
   "PD-2627-real-madrid-v-osasuna": {
    "match_id": "PD-2627-real-madrid-v-osasuna",
-   "record_id": "PUB-PD-2627-real-madrid-v-osasuna#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-real-madrid-v-osasuna#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -62528,8 +60477,8 @@
   },
   "P1-2627-porto-v-estrela-amadora": {
    "match_id": "P1-2627-porto-v-estrela-amadora",
-   "record_id": "PUB-P1-2627-porto-v-estrela-amadora#r19",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-porto-v-estrela-amadora#r20",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -62821,8 +60770,8 @@
   },
   "SA-2627-atalanta-v-genoa": {
    "match_id": "SA-2627-atalanta-v-genoa",
-   "record_id": "PUB-SA-2627-atalanta-v-genoa#r18",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-atalanta-v-genoa#r19",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -63114,8 +61063,8 @@
   },
   "SA-2627-juventus-v-monza": {
    "match_id": "SA-2627-juventus-v-monza",
-   "record_id": "PUB-SA-2627-juventus-v-monza#r18",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-juventus-v-monza#r19",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -63407,8 +61356,8 @@
   },
   "PD-2627-espanyol-v-celta-vigo": {
    "match_id": "PD-2627-espanyol-v-celta-vigo",
-   "record_id": "PUB-PD-2627-espanyol-v-celta-vigo#r20",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-espanyol-v-celta-vigo#r21",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -63706,8 +61655,8 @@
   },
   "PL-2627-hull-v-tottenham": {
    "match_id": "PL-2627-hull-v-tottenham",
-   "record_id": "PUB-PL-2627-hull-v-tottenham#r18",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-hull-v-tottenham#r19",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -63993,8 +61942,8 @@
   },
   "P1-2627-benfica-v-sc-braga": {
    "match_id": "P1-2627-benfica-v-sc-braga",
-   "record_id": "PUB-P1-2627-benfica-v-sc-braga#r18",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-benfica-v-sc-braga#r19",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -64286,8 +62235,8 @@
   },
   "ECL-2627-ajax-v-getafe": {
    "match_id": "ECL-2627-ajax-v-getafe",
-   "record_id": "PUB-ECL-2627-ajax-v-getafe#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-ajax-v-getafe#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -64553,8 +62502,8 @@
   },
   "ECL-2627-atalanta-v-mjallby": {
    "match_id": "ECL-2627-atalanta-v-mjallby",
-   "record_id": "PUB-ECL-2627-atalanta-v-mjallby#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-atalanta-v-mjallby#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -64820,8 +62769,8 @@
   },
   "ECL-2627-borac-banja-luka-v-riga": {
    "match_id": "ECL-2627-borac-banja-luka-v-riga",
-   "record_id": "PUB-ECL-2627-borac-banja-luka-v-riga#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-borac-banja-luka-v-riga#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -65108,8 +63057,8 @@
   },
   "ECL-2627-cska-sofia-v-thun": {
    "match_id": "ECL-2627-cska-sofia-v-thun",
-   "record_id": "PUB-ECL-2627-cska-sofia-v-thun#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-cska-sofia-v-thun#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -65375,8 +63324,8 @@
   },
   "ECL-2627-twente-v-kairat": {
    "match_id": "ECL-2627-twente-v-kairat",
-   "record_id": "PUB-ECL-2627-twente-v-kairat#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-twente-v-kairat#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -65663,8 +63612,8 @@
   },
   "ECL-2627-gent-v-brann": {
    "match_id": "ECL-2627-gent-v-brann",
-   "record_id": "PUB-ECL-2627-gent-v-brann#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-gent-v-brann#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -65951,8 +63900,8 @@
   },
   "ECL-2627-inter-escaldes-v-agf": {
    "match_id": "ECL-2627-inter-escaldes-v-agf",
-   "record_id": "PUB-ECL-2627-inter-escaldes-v-agf#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-inter-escaldes-v-agf#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -66218,8 +64167,8 @@
   },
   "ECL-2627-jablonec-v-iberia-1999": {
    "match_id": "ECL-2627-jablonec-v-iberia-1999",
-   "record_id": "PUB-ECL-2627-jablonec-v-iberia-1999#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-jablonec-v-iberia-1999#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -66506,8 +64455,8 @@
   },
   "ECL-2627-kauno-zalgiris-v-freiburg": {
    "match_id": "ECL-2627-kauno-zalgiris-v-freiburg",
-   "record_id": "PUB-ECL-2627-kauno-zalgiris-v-freiburg#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-kauno-zalgiris-v-freiburg#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -66794,8 +64743,8 @@
   },
   "ECL-2627-lugano-v-sint-truiden": {
    "match_id": "ECL-2627-lugano-v-sint-truiden",
-   "record_id": "PUB-ECL-2627-lugano-v-sint-truiden#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-lugano-v-sint-truiden#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -67061,8 +65010,8 @@
   },
   "ECL-2627-midtjylland-v-hajduk-split": {
    "match_id": "ECL-2627-midtjylland-v-hajduk-split",
-   "record_id": "PUB-ECL-2627-midtjylland-v-hajduk-split#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-midtjylland-v-hajduk-split#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -67349,8 +65298,8 @@
   },
   "ECL-2627-monaco-v-lincoln-red-imps": {
    "match_id": "ECL-2627-monaco-v-lincoln-red-imps",
-   "record_id": "PUB-ECL-2627-monaco-v-lincoln-red-imps#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-monaco-v-lincoln-red-imps#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -67637,8 +65586,8 @@
   },
   "ECL-2627-nordsjaelland-v-kups": {
    "match_id": "ECL-2627-nordsjaelland-v-kups",
-   "record_id": "PUB-ECL-2627-nordsjaelland-v-kups#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-nordsjaelland-v-kups#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -67925,8 +65874,8 @@
   },
   "ECL-2627-pafos-v-hearts": {
    "match_id": "ECL-2627-pafos-v-hearts",
-   "record_id": "PUB-ECL-2627-pafos-v-hearts#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-pafos-v-hearts#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -68213,8 +66162,8 @@
   },
   "ECL-2627-panathinaikos-v-brighton": {
    "match_id": "ECL-2627-panathinaikos-v-brighton",
-   "record_id": "PUB-ECL-2627-panathinaikos-v-brighton#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-panathinaikos-v-brighton#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -68501,8 +66450,8 @@
   },
   "ECL-2627-red-star-belgrade-v-trabzonspor": {
    "match_id": "ECL-2627-red-star-belgrade-v-trabzonspor",
-   "record_id": "PUB-ECL-2627-red-star-belgrade-v-trabzonspor#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-red-star-belgrade-v-trabzonspor#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -68789,8 +66738,8 @@
   },
   "ECL-2627-sc-braga-v-egnatia": {
    "match_id": "ECL-2627-sc-braga-v-egnatia",
-   "record_id": "PUB-ECL-2627-sc-braga-v-egnatia#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-sc-braga-v-egnatia#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -69077,8 +67026,8 @@
   },
   "ECL-2627-universitatea-craiova-v-copenhagen": {
    "match_id": "ECL-2627-universitatea-craiova-v-copenhagen",
-   "record_id": "PUB-ECL-2627-universitatea-craiova-v-copenhagen#r12",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ECL-2627-universitatea-craiova-v-copenhagen#r13",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ECL",
@@ -69365,8 +67314,8 @@
   },
   "SA-2627-frosinone-v-lazio": {
    "match_id": "SA-2627-frosinone-v-lazio",
-   "record_id": "PUB-SA-2627-frosinone-v-lazio#r10",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-frosinone-v-lazio#r11",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -69658,8 +67607,8 @@
   },
   "N1-2627-telstar-v-willem-ii": {
    "match_id": "N1-2627-telstar-v-willem-ii",
-   "record_id": "PUB-N1-2627-telstar-v-willem-ii#r10",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-telstar-v-willem-ii#r11",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -69945,8 +67894,8 @@
   },
   "BL1-2627-bayern-munich-v-werder-bremen": {
    "match_id": "BL1-2627-bayern-munich-v-werder-bremen",
-   "record_id": "PUB-BL1-2627-bayern-munich-v-werder-bremen#r10",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-bayern-munich-v-werder-bremen#r11",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -70243,8 +68192,8 @@
   },
   "SA-2627-lecce-v-inter": {
    "match_id": "SA-2627-lecce-v-inter",
-   "record_id": "PUB-SA-2627-lecce-v-inter#r10",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-lecce-v-inter#r11",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -70536,8 +68485,8 @@
   },
   "ELC-2627-west-brom-v-sheffield-united": {
    "match_id": "ELC-2627-west-brom-v-sheffield-united",
-   "record_id": "PUB-ELC-2627-west-brom-v-sheffield-united#r10",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-west-brom-v-sheffield-united#r11",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -70823,8 +68772,8 @@
   },
   "ELC-2627-birmingham-v-west-ham": {
    "match_id": "ELC-2627-birmingham-v-west-ham",
-   "record_id": "PUB-ELC-2627-birmingham-v-west-ham#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-birmingham-v-west-ham#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -71110,8 +69059,8 @@
   },
   "PL-2627-brentford-v-newcastle": {
    "match_id": "PL-2627-brentford-v-newcastle",
-   "record_id": "PUB-PL-2627-brentford-v-newcastle#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-brentford-v-newcastle#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -71397,8 +69346,8 @@
   },
   "ELC-2627-bristol-city-v-cardiff": {
    "match_id": "ELC-2627-bristol-city-v-cardiff",
-   "record_id": "PUB-ELC-2627-bristol-city-v-cardiff#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-bristol-city-v-cardiff#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -71684,8 +69633,8 @@
   },
   "ELC-2627-millwall-v-charlton": {
    "match_id": "ELC-2627-millwall-v-charlton",
-   "record_id": "PUB-ELC-2627-millwall-v-charlton#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-millwall-v-charlton#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -71972,8 +69921,8 @@
   },
   "ELC-2627-swansea-v-preston": {
    "match_id": "ELC-2627-swansea-v-preston",
-   "record_id": "PUB-ELC-2627-swansea-v-preston#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-swansea-v-preston#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -72259,8 +70208,8 @@
   },
   "ELC-2627-watford-v-bolton": {
    "match_id": "ELC-2627-watford-v-bolton",
-   "record_id": "PUB-ELC-2627-watford-v-bolton#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-watford-v-bolton#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -72546,8 +70495,8 @@
   },
   "PD-2627-sevilla-v-racing-santander": {
    "match_id": "PD-2627-sevilla-v-racing-santander",
-   "record_id": "PUB-PD-2627-sevilla-v-racing-santander#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-sevilla-v-racing-santander#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -72844,8 +70793,8 @@
   },
   "SA-2627-sassuolo-v-parma": {
    "match_id": "SA-2627-sassuolo-v-parma",
-   "record_id": "PUB-SA-2627-sassuolo-v-parma#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-sassuolo-v-parma#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -73137,8 +71086,8 @@
   },
   "BL1-2627-augsburg-v-paderborn": {
    "match_id": "BL1-2627-augsburg-v-paderborn",
-   "record_id": "PUB-BL1-2627-augsburg-v-paderborn#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-augsburg-v-paderborn#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -73436,8 +71385,8 @@
   },
   "BL1-2627-elversberg-v-hamburg": {
    "match_id": "BL1-2627-elversberg-v-hamburg",
-   "record_id": "PUB-BL1-2627-elversberg-v-hamburg#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-elversberg-v-hamburg#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -73735,8 +71684,8 @@
   },
   "BL1-2627-leverkusen-v-eintracht-frankfurt": {
    "match_id": "BL1-2627-leverkusen-v-eintracht-frankfurt",
-   "record_id": "PUB-BL1-2627-leverkusen-v-eintracht-frankfurt#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-leverkusen-v-eintracht-frankfurt#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -74034,8 +71983,8 @@
   },
   "BL1-2627-mainz-v-koln": {
    "match_id": "BL1-2627-mainz-v-koln",
-   "record_id": "PUB-BL1-2627-mainz-v-koln#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-mainz-v-koln#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -74333,8 +72282,8 @@
   },
   "PL-2627-bournemouth-v-coventry": {
    "match_id": "PL-2627-bournemouth-v-coventry",
-   "record_id": "PUB-PL-2627-bournemouth-v-coventry#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-bournemouth-v-coventry#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -74620,8 +72569,8 @@
   },
   "ELC-2627-burnley-v-stoke": {
    "match_id": "ELC-2627-burnley-v-stoke",
-   "record_id": "PUB-ELC-2627-burnley-v-stoke#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-burnley-v-stoke#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -74907,8 +72856,8 @@
   },
   "ELC-2627-derby-v-lincoln": {
    "match_id": "ELC-2627-derby-v-lincoln",
-   "record_id": "PUB-ELC-2627-derby-v-lincoln#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-derby-v-lincoln#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -75194,8 +73143,8 @@
   },
   "PL-2627-leeds-v-fulham": {
    "match_id": "PL-2627-leeds-v-fulham",
-   "record_id": "PUB-PL-2627-leeds-v-fulham#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-leeds-v-fulham#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -75481,8 +73430,8 @@
   },
   "PL-2627-man-city-v-hull": {
    "match_id": "PL-2627-man-city-v-hull",
-   "record_id": "PUB-PL-2627-man-city-v-hull#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-man-city-v-hull#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -75768,8 +73717,8 @@
   },
   "ELC-2627-middlesbrough-v-portsmouth": {
    "match_id": "ELC-2627-middlesbrough-v-portsmouth",
-   "record_id": "PUB-ELC-2627-middlesbrough-v-portsmouth#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-middlesbrough-v-portsmouth#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -76055,8 +74004,8 @@
   },
   "ELC-2627-norwich-v-wolves": {
    "match_id": "ELC-2627-norwich-v-wolves",
-   "record_id": "PUB-ELC-2627-norwich-v-wolves#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-norwich-v-wolves#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -76342,8 +74291,8 @@
   },
   "ELC-2627-southampton-v-blackburn": {
    "match_id": "ELC-2627-southampton-v-blackburn",
-   "record_id": "PUB-ELC-2627-southampton-v-blackburn#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-southampton-v-blackburn#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -76629,8 +74578,8 @@
   },
   "ELC-2627-wrexham-v-qpr": {
    "match_id": "ELC-2627-wrexham-v-qpr",
-   "record_id": "PUB-ELC-2627-wrexham-v-qpr#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-ELC-2627-wrexham-v-qpr#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "ELC",
@@ -76916,8 +74865,8 @@
   },
   "PD-2627-valencia-v-espanyol": {
    "match_id": "PD-2627-valencia-v-espanyol",
-   "record_id": "PUB-PD-2627-valencia-v-espanyol#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-valencia-v-espanyol#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -77215,8 +75164,8 @@
   },
   "N1-2627-excelsior-v-az-alkmaar": {
    "match_id": "N1-2627-excelsior-v-az-alkmaar",
-   "record_id": "PUB-N1-2627-excelsior-v-az-alkmaar#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-excelsior-v-az-alkmaar#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -77503,8 +75452,8 @@
   },
   "SA-2627-ac-milan-v-como": {
    "match_id": "SA-2627-ac-milan-v-como",
-   "record_id": "PUB-SA-2627-ac-milan-v-como#r8",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-ac-milan-v-como#r9",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -77796,8 +75745,8 @@
   },
   "PL-2627-liverpool-v-tottenham": {
    "match_id": "PL-2627-liverpool-v-tottenham",
-   "record_id": "PUB-PL-2627-liverpool-v-tottenham#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-liverpool-v-tottenham#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -78083,8 +76032,8 @@
   },
   "PD-2627-osasuna-v-villarreal": {
    "match_id": "PD-2627-osasuna-v-villarreal",
-   "record_id": "PUB-PD-2627-osasuna-v-villarreal#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-osasuna-v-villarreal#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -78381,8 +76330,8 @@
   },
   "BL1-2627-rb-leipzig-v-dortmund": {
    "match_id": "BL1-2627-rb-leipzig-v-dortmund",
-   "record_id": "PUB-BL1-2627-rb-leipzig-v-dortmund#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-rb-leipzig-v-dortmund#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -78680,8 +76629,8 @@
   },
   "N1-2627-fortuna-sittard-v-sparta-rotterdam": {
    "match_id": "N1-2627-fortuna-sittard-v-sparta-rotterdam",
-   "record_id": "PUB-N1-2627-fortuna-sittard-v-sparta-rotterdam#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-fortuna-sittard-v-sparta-rotterdam#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -78968,8 +76917,8 @@
   },
   "P1-2627-alverca-v-gil-vicente": {
    "match_id": "P1-2627-alverca-v-gil-vicente",
-   "record_id": "PUB-P1-2627-alverca-v-gil-vicente#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-alverca-v-gil-vicente#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -79266,8 +77215,8 @@
   },
   "SA-2627-roma-v-juventus": {
    "match_id": "SA-2627-roma-v-juventus",
-   "record_id": "PUB-SA-2627-roma-v-juventus#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-roma-v-juventus#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -79559,8 +77508,8 @@
   },
   "PD-2627-barcelona-v-real-sociedad": {
    "match_id": "PD-2627-barcelona-v-real-sociedad",
-   "record_id": "PUB-PD-2627-barcelona-v-real-sociedad#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-barcelona-v-real-sociedad#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -79857,8 +77806,8 @@
   },
   "N1-2627-utrecht-v-heerenveen": {
    "match_id": "N1-2627-utrecht-v-heerenveen",
-   "record_id": "PUB-N1-2627-utrecht-v-heerenveen#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-utrecht-v-heerenveen#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -80145,8 +78094,8 @@
   },
   "P1-2627-arouca-v-casa-pia": {
    "match_id": "P1-2627-arouca-v-casa-pia",
-   "record_id": "PUB-P1-2627-arouca-v-casa-pia#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-arouca-v-casa-pia#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -80441,304 +78390,10 @@
     "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
    }
   },
-  "PD-2627-getafe-v-levante": {
-   "match_id": "PD-2627-getafe-v-levante",
-   "record_id": "PUB-PD-2627-getafe-v-levante#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "PD",
-    "season": "2627",
-    "home": "Getafe",
-    "away": "Levante",
-    "kickoff_utc": "2026-12-20T00:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-20T14:00:00Z",
-      "to": "2026-12-20T00:00:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 353 La Liga matches (2025-26): Brier 0.580 against 0.628 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Getafe win",
-      "p": 0.3815,
-      "fair_odds": "≈13/8"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Getafe win",
-       "p": 0.3815,
-       "fair_odds": "≈13/8"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.3171,
-       "fair_odds": "≈9/4"
-      },
-      {
-       "key": "A",
-       "label": "Levante win",
-       "p": 0.3015,
-       "fair_odds": "≈9/4"
-      }
-     ],
-     "method": "La Liga Dixon-Coles fitted on La Liga results only",
-     "training_matches": 1281,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-13",
-        "opponent": "Deportivo La Coruna",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-09-20",
-        "opponent": "Malaga",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-19",
-        "opponent": "Rayo Vallecano",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-01",
-        "opponent": "Sevilla",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Atletico Madrid",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-06",
-        "opponent": "Malaga",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-09-20",
-        "opponent": "Villarreal",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-16",
-        "opponent": "Deportivo La Coruna",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-25",
-        "opponent": "Real Sociedad",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-08",
-        "opponent": "Celta Vigo",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 64,
-      "away": 26
-     },
-     "league_p": [
-      0.4528,
-      0.2592,
-      0.2881
-     ],
-     "pooled_matches": {
-      "home": 42,
-      "away": 42
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.247 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5585,
-      "fair_odds": "≈4/5",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.6996,
-        "fair_odds": "≈4/9"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.3004,
-        "fair_odds": "≈9/4"
-       },
-       "model_p": 0.5998,
-       "league_p": 0.7424
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4415,
-        "fair_odds": "≈5/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5585,
-        "fair_odds": "≈4/5"
-       },
-       "model_p": 0.3241,
-       "league_p": 0.4918
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2277,
-        "fair_odds": "≈100/30"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7723,
-        "fair_odds": "≈3/10"
-       },
-       "model_p": 0.1434,
-       "league_p": 0.2639
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.68,
-      "expected_goals": [
-       1.08,
-       0.92
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.1 goals for Getafe and 0.9 for Levante.",
-      "La Liga matches average 2.68 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "no",
-      "label": "No",
-      "p": 0.502,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.498,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.502,
-       "fair_odds": "≈Evens"
-      }
-     ],
-     "model_p": 0.4031,
-     "league_p": 0.5386,
-     "explanation": [
-      "Both teams scored in 54% of La Liga matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "goals",
-     "key": "under",
-     "line": 2.5,
-     "label": "Under 2.5",
-     "p": 0.5585,
-     "credible_p": 0.556,
-     "n": 380,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 380 La Liga backtest matches",
-     "lower_bound": 0.5141
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
   "N1-2627-nec-nijmegen-v-ado-den-haag": {
    "match_id": "N1-2627-nec-nijmegen-v-ado-den-haag",
-   "record_id": "PUB-N1-2627-nec-nijmegen-v-ado-den-haag#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-nec-nijmegen-v-ado-den-haag#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -81025,8 +78680,8 @@
   },
   "SA-2627-fiorentina-v-bologna": {
    "match_id": "SA-2627-fiorentina-v-bologna",
-   "record_id": "PUB-SA-2627-fiorentina-v-bologna#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-fiorentina-v-bologna#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -81318,8 +78973,8 @@
   },
   "PD-2627-rayo-vallecano-v-malaga": {
    "match_id": "PD-2627-rayo-vallecano-v-malaga",
-   "record_id": "PUB-PD-2627-rayo-vallecano-v-malaga#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-rayo-vallecano-v-malaga#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -81616,8 +79271,8 @@
   },
   "N1-2627-cambuur-v-groningen": {
    "match_id": "N1-2627-cambuur-v-groningen",
-   "record_id": "PUB-N1-2627-cambuur-v-groningen#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-cambuur-v-groningen#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -81904,8 +79559,8 @@
   },
   "N1-2627-feyenoord-v-twente": {
    "match_id": "N1-2627-feyenoord-v-twente",
-   "record_id": "PUB-N1-2627-feyenoord-v-twente#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-feyenoord-v-twente#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -82192,8 +79847,8 @@
   },
   "PL-2627-brighton-v-ipswich": {
    "match_id": "PL-2627-brighton-v-ipswich",
-   "record_id": "PUB-PL-2627-brighton-v-ipswich#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-brighton-v-ipswich#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -82479,8 +80134,8 @@
   },
   "PL-2627-nottm-forest-v-everton": {
    "match_id": "PL-2627-nottm-forest-v-everton",
-   "record_id": "PUB-PL-2627-nottm-forest-v-everton#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-nottm-forest-v-everton#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -82772,8 +80427,8 @@
   },
   "PL-2627-sunderland-v-crystal-palace": {
    "match_id": "PL-2627-sunderland-v-crystal-palace",
-   "record_id": "PUB-PL-2627-sunderland-v-crystal-palace#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-sunderland-v-crystal-palace#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -83059,8 +80714,8 @@
   },
   "SA-2627-torino-v-cagliari": {
    "match_id": "SA-2627-torino-v-cagliari",
-   "record_id": "PUB-SA-2627-torino-v-cagliari#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-torino-v-cagliari#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -83346,8 +81001,8 @@
   },
   "SA-2627-venezia-v-monza": {
    "match_id": "SA-2627-venezia-v-monza",
-   "record_id": "PUB-SA-2627-venezia-v-monza#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-venezia-v-monza#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -83633,8 +81288,8 @@
   },
   "BL1-2627-freiburg-v-stuttgart": {
    "match_id": "BL1-2627-freiburg-v-stuttgart",
-   "record_id": "PUB-BL1-2627-freiburg-v-stuttgart#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-freiburg-v-stuttgart#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -83932,8 +81587,8 @@
   },
   "PD-2627-celta-vigo-v-atletico-madrid": {
    "match_id": "PD-2627-celta-vigo-v-atletico-madrid",
-   "record_id": "PUB-PD-2627-celta-vigo-v-atletico-madrid#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-celta-vigo-v-atletico-madrid#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -84230,8 +81885,8 @@
   },
   "P1-2627-nacional-v-moreirense": {
    "match_id": "P1-2627-nacional-v-moreirense",
-   "record_id": "PUB-P1-2627-nacional-v-moreirense#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-nacional-v-moreirense#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -84528,8 +82183,8 @@
   },
   "N1-2627-go-ahead-eagles-v-ajax": {
    "match_id": "N1-2627-go-ahead-eagles-v-ajax",
-   "record_id": "PUB-N1-2627-go-ahead-eagles-v-ajax#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-go-ahead-eagles-v-ajax#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -84816,8 +82471,8 @@
   },
   "PL-2627-arsenal-v-man-united": {
    "match_id": "PL-2627-arsenal-v-man-united",
-   "record_id": "PUB-PL-2627-arsenal-v-man-united#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-arsenal-v-man-united#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -85103,8 +82758,8 @@
   },
   "BL1-2627-union-berlin-v-hoffenheim": {
    "match_id": "BL1-2627-union-berlin-v-hoffenheim",
-   "record_id": "PUB-BL1-2627-union-berlin-v-hoffenheim#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-union-berlin-v-hoffenheim#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -85402,8 +83057,8 @@
   },
   "SA-2627-genoa-v-udinese": {
    "match_id": "SA-2627-genoa-v-udinese",
-   "record_id": "PUB-SA-2627-genoa-v-udinese#r5",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-genoa-v-udinese#r6",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -85695,8 +83350,8 @@
   },
   "PD-2627-alaves-v-elche": {
    "match_id": "PD-2627-alaves-v-elche",
-   "record_id": "PUB-PD-2627-alaves-v-elche#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-alaves-v-elche#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -85991,10 +83646,309 @@
     "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
    }
   },
+  "PD-2627-getafe-v-levante": {
+   "match_id": "PD-2627-getafe-v-levante",
+   "record_id": "PUB-PD-2627-getafe-v-levante#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "PD",
+    "season": "2627",
+    "home": "Getafe",
+    "away": "Levante",
+    "kickoff_utc": "2026-12-20T17:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2026-12-20T14:00:00Z",
+      "to": "2026-12-20T00:00:00Z",
+      "seen_at": "2026-10-26T17:03:38.162299+00:00"
+     },
+     {
+      "from": "2026-12-20T00:00:00Z",
+      "to": "2026-12-20T17:30:00Z",
+      "seen_at": "2026-12-04T21:11:14.209939+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 353 La Liga matches (2025-26): Brier 0.580 against 0.628 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Getafe win",
+      "p": 0.3815,
+      "fair_odds": "≈13/8"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Getafe win",
+       "p": 0.3815,
+       "fair_odds": "≈13/8"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.3171,
+       "fair_odds": "≈9/4"
+      },
+      {
+       "key": "A",
+       "label": "Levante win",
+       "p": 0.3015,
+       "fair_odds": "≈9/4"
+      }
+     ],
+     "method": "La Liga Dixon-Coles fitted on La Liga results only",
+     "training_matches": 1281,
+     "form": {
+      "home": [
+       {
+        "date": "2026-09-13",
+        "opponent": "Deportivo La Coruna",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-09-20",
+        "opponent": "Malaga",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-19",
+        "opponent": "Rayo Vallecano",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-01",
+        "opponent": "Sevilla",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-22",
+        "opponent": "Atletico Madrid",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-09-06",
+        "opponent": "Malaga",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-09-20",
+        "opponent": "Villarreal",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-16",
+        "opponent": "Deportivo La Coruna",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-25",
+        "opponent": "Real Sociedad",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Celta Vigo",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 64,
+      "away": 26
+     },
+     "league_p": [
+      0.4528,
+      0.2592,
+      0.2881
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     },
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.247 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 2.5",
+      "p": 0.5585,
+      "fair_odds": "≈4/5",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.6996,
+        "fair_odds": "≈4/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.3004,
+        "fair_odds": "≈9/4"
+       },
+       "model_p": 0.5998,
+       "league_p": 0.7424
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.4415,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.5585,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.3241,
+       "league_p": 0.4918
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2277,
+        "fair_odds": "≈100/30"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7723,
+        "fair_odds": "≈3/10"
+       },
+       "model_p": 0.1434,
+       "league_p": 0.2639
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.68,
+      "expected_goals": [
+       1.08,
+       0.92
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.1 goals for Getafe and 0.9 for Levante.",
+      "La Liga matches average 2.68 goals; 49% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% La Liga rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "no",
+      "label": "No",
+      "p": 0.502,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.498,
+       "fair_odds": "≈Evens"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.502,
+       "fair_odds": "≈Evens"
+      }
+     ],
+     "model_p": 0.4031,
+     "league_p": 0.5386,
+     "explanation": [
+      "Both teams scored in 54% of La Liga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% La Liga rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "goals",
+     "key": "under",
+     "line": 2.5,
+     "label": "Under 2.5",
+     "p": 0.5585,
+     "credible_p": 0.556,
+     "n": 380,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 380 La Liga backtest matches",
+     "lower_bound": 0.5141
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
   "P1-2627-estrela-amadora-v-maritimo": {
    "match_id": "P1-2627-estrela-amadora-v-maritimo",
-   "record_id": "PUB-P1-2627-estrela-amadora-v-maritimo#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-estrela-amadora-v-maritimo#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -86291,8 +84245,8 @@
   },
   "BL1-2627-schalke-04-v-mgladbach": {
    "match_id": "BL1-2627-schalke-04-v-mgladbach",
-   "record_id": "PUB-BL1-2627-schalke-04-v-mgladbach#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-BL1-2627-schalke-04-v-mgladbach#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "BL1",
@@ -86590,8 +84544,8 @@
   },
   "N1-2627-psv-v-pec-zwolle": {
    "match_id": "N1-2627-psv-v-pec-zwolle",
-   "record_id": "PUB-N1-2627-psv-v-pec-zwolle#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-N1-2627-psv-v-pec-zwolle#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "N1",
@@ -86877,8 +84831,8 @@
   },
   "SA-2627-atalanta-v-napoli": {
    "match_id": "SA-2627-atalanta-v-napoli",
-   "record_id": "PUB-SA-2627-atalanta-v-napoli#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-SA-2627-atalanta-v-napoli#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "SA",
@@ -87170,8 +85124,8 @@
   },
   "PD-2627-deportivo-la-coruna-v-real-madrid": {
    "match_id": "PD-2627-deportivo-la-coruna-v-real-madrid",
-   "record_id": "PUB-PD-2627-deportivo-la-coruna-v-real-madrid#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-deportivo-la-coruna-v-real-madrid#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -87468,8 +85422,8 @@
   },
   "P1-2627-santa-clara-v-vitoria-guimaraes": {
    "match_id": "P1-2627-santa-clara-v-vitoria-guimaraes",
-   "record_id": "PUB-P1-2627-santa-clara-v-vitoria-guimaraes#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-santa-clara-v-vitoria-guimaraes#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -87766,8 +85720,8 @@
   },
   "P1-2627-rio-ave-v-benfica": {
    "match_id": "P1-2627-rio-ave-v-benfica",
-   "record_id": "PUB-P1-2627-rio-ave-v-benfica#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-rio-ave-v-benfica#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -88064,8 +86018,8 @@
   },
   "PD-2627-athletic-club-v-real-betis": {
    "match_id": "PD-2627-athletic-club-v-real-betis",
-   "record_id": "PUB-PD-2627-athletic-club-v-real-betis#r7",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PD-2627-athletic-club-v-real-betis#r8",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PD",
@@ -88362,8 +86316,8 @@
   },
   "PL-2627-chelsea-v-aston-villa": {
    "match_id": "PL-2627-chelsea-v-aston-villa",
-   "record_id": "PUB-PL-2627-chelsea-v-aston-villa#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-PL-2627-chelsea-v-aston-villa#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "PL",
@@ -88649,8 +86603,8 @@
   },
   "P1-2627-famalicao-v-porto": {
    "match_id": "P1-2627-famalicao-v-porto",
-   "record_id": "PUB-P1-2627-famalicao-v-porto#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-famalicao-v-porto#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -88947,8 +86901,8 @@
   },
   "P1-2627-sc-braga-v-academico-viseu": {
    "match_id": "P1-2627-sc-braga-v-academico-viseu",
-   "record_id": "PUB-P1-2627-sc-braga-v-academico-viseu#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-sc-braga-v-academico-viseu#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
@@ -89246,8 +87200,8 @@
   },
   "P1-2627-sporting-cp-v-estoril": {
    "match_id": "P1-2627-sporting-cp-v-estoril",
-   "record_id": "PUB-P1-2627-sporting-cp-v-estoril#r4",
-   "published_at": "2026-12-04T11:16:20.782728+00:00",
+   "record_id": "PUB-P1-2627-sporting-cp-v-estoril#r5",
+   "published_at": "2026-12-04T21:11:14.209939+00:00",
    "derivation": "public-derived",
    "fixture": {
     "competition": "P1",
