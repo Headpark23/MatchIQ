@@ -1,579 +1,8 @@
 {
- "generated_at": "2026-12-08T05:31:27.128281+00:00",
+ "generated_at": "2026-12-08T19:02:18.102598+00:00",
  "horizon_days": 21,
  "model_version": "dc-public-v1",
  "predictions": {
-  "CL-2627-viking-v-feyenoord": {
-   "match_id": "CL-2627-viking-v-feyenoord",
-   "record_id": "PUB-CL-2627-viking-v-feyenoord#r31",
-   "published_at": "2026-12-08T05:31:27.128281+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "CL",
-    "season": "2627",
-    "home": "Viking",
-    "away": "Feyenoord",
-    "kickoff_utc": "2026-12-08T17:45:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 172 Champions League main-draw matches (2024-25): Brier 0.537 against 0.604 for the European average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Viking win",
-      "p": 0.5152,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Viking win",
-       "p": 0.5152,
-       "fair_odds": "≈10/11"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.1978,
-       "fair_odds": "≈4/1"
-      },
-      {
-       "key": "A",
-       "label": "Feyenoord win",
-       "p": 0.287,
-       "fair_odds": "≈5/2"
-      }
-     ],
-     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 50% model, 50% European average, because one club has only 5 recent matches",
-     "training_matches": 3031,
-     "form": {
-      "home": [
-       {
-        "date": "2025-07-24",
-        "opponent": "Koper",
-        "gf": 7,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2025-08-07",
-        "opponent": "Istanbul Basaksehir",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-13",
-        "opponent": "Bayern Munich",
-        "gf": 3,
-        "ga": 3,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-04",
-        "opponent": "Sabah",
-        "gf": 4,
-        "ga": 1,
-        "res": "W"
-       }
-      ],
-      "away": [
-       {
-        "date": "2025-02-18",
-        "opponent": "AC Milan",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2025-03-11",
-        "opponent": "Inter",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2025-08-12",
-        "opponent": "Fenerbahce",
-        "gf": 2,
-        "ga": 5,
-        "res": "L"
-       },
-       {
-        "date": "2026-09-09",
-        "opponent": "Barcelona",
-        "gf": 1,
-        "ga": 5,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-21",
-        "opponent": "Real Betis",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 4,
-      "away": 25
-     },
-     "league_p": [
-      0.4817,
-      0.2072,
-      0.3111
-     ],
-     "pooled_matches": {
-      "home": 5,
-      "away": 5
-     },
-     "model_weight": 0.5,
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "European backtest (189 matches, 2024-25): Brier 0.235 against 0.241 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.6167,
-      "fair_odds": "≈8/13",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.812,
-        "fair_odds": "≈2/9"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.188,
-        "fair_odds": "≈9/2"
-       },
-       "model_p": 0.907,
-       "league_p": 0.7714
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.6167,
-        "fair_odds": "≈8/13"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.3833,
-        "fair_odds": "≈13/8"
-       },
-       "model_p": 0.7647,
-       "league_p": 0.5533
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.4069,
-        "fair_odds": "≈6/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.5931,
-        "fair_odds": "≈4/6"
-       },
-       "model_p": 0.5702,
-       "league_p": 0.3369
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.92,
-      "expected_goals": [
-       2.39,
-       1.63
-      ]
-     },
-     "explanation": [
-      "The score model expects about 2.4 goals for Viking and 1.6 for Feyenoord.",
-      "European matches average 2.92 goals; 55% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% European rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "European backtest (189 matches, 2024-25): Brier 0.246 against 0.250 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5783,
-      "fair_odds": "≈8/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5783,
-       "fair_odds": "≈8/11"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4217,
-       "fair_odds": "≈11/8"
-      }
-     ],
-     "model_p": 0.7276,
-     "league_p": 0.5144,
-     "explanation": [
-      "Both teams scored in 51% of European matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% European rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "goals",
-     "key": "over",
-     "line": 2.5,
-     "label": "Over 2.5",
-     "p": 0.6167,
-     "credible_p": 0.6106,
-     "n": 189,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 189 Champions League backtest matches",
-     "lower_bound": 0.5523
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "CL-2627-villarreal-v-sabah": {
-   "match_id": "CL-2627-villarreal-v-sabah",
-   "record_id": "PUB-CL-2627-villarreal-v-sabah#r31",
-   "published_at": "2026-12-08T05:31:27.128281+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "CL",
-    "season": "2627",
-    "home": "Villarreal",
-    "away": "Sabah",
-    "kickoff_utc": "2026-12-08T17:45:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 172 Champions League main-draw matches (2024-25): Brier 0.537 against 0.604 for the European average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Villarreal win",
-      "p": 0.5718,
-      "fair_odds": "≈8/11"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Villarreal win",
-       "p": 0.5718,
-       "fair_odds": "≈8/11"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.1891,
-       "fair_odds": "≈9/2"
-      },
-      {
-       "key": "A",
-       "label": "Sabah win",
-       "p": 0.2391,
-       "fair_odds": "≈100/30"
-      }
-     ],
-     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 50% model, 50% European average, because one club has only 5 recent matches",
-     "training_matches": 3031,
-     "form": {
-      "home": [
-       {
-        "date": "2025-10-21",
-        "opponent": "Man City",
-        "gf": 0,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2025-12-10",
-        "opponent": "Copenhagen",
-        "gf": 2,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-01-20",
-        "opponent": "Ajax",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-13",
-        "opponent": "Napoli",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-03",
-        "opponent": "Paris SG",
-        "gf": 0,
-        "ga": 6,
-        "res": "L"
-       }
-      ],
-      "away": [
-       {
-        "date": "2025-07-17",
-        "opponent": "Celje",
-        "gf": 3,
-        "ga": 2,
-        "res": "W"
-       },
-       {
-        "date": "2025-07-24",
-        "opponent": "Cs Petrocub",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2025-08-07",
-        "opponent": "Levski Sofia",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-09-10",
-        "opponent": "Man United",
-        "gf": 0,
-        "ga": 4,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-04",
-        "opponent": "Viking",
-        "gf": 1,
-        "ga": 4,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 20,
-      "away": 7
-     },
-     "league_p": [
-      0.4817,
-      0.2072,
-      0.3111
-     ],
-     "pooled_matches": {
-      "home": 10,
-      "away": 5
-     },
-     "model_weight": 0.5,
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "European backtest (189 matches, 2024-25): Brier 0.235 against 0.241 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.6006,
-      "fair_odds": "≈4/6",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.8036,
-        "fair_odds": "≈1/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.1964,
-        "fair_odds": "≈4/1"
-       },
-       "model_p": 0.8789,
-       "league_p": 0.7714
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.6006,
-        "fair_odds": "≈4/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.3994,
-        "fair_odds": "≈6/4"
-       },
-       "model_p": 0.7112,
-       "league_p": 0.5533
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.3863,
-        "fair_odds": "≈13/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.6137,
-        "fair_odds": "≈8/13"
-       },
-       "model_p": 0.5016,
-       "league_p": 0.3369
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.92,
-      "expected_goals": [
-       2.49,
-       1.19
-      ]
-     },
-     "explanation": [
-      "The score model expects about 2.5 goals for Villarreal and 1.2 for Sabah.",
-      "European matches average 2.92 goals; 55% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% European rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "European backtest (189 matches, 2024-25): Brier 0.246 against 0.250 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5503,
-      "fair_odds": "≈5/6"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5503,
-       "fair_odds": "≈5/6"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4497,
-       "fair_odds": "≈6/5"
-      }
-     ],
-     "model_p": 0.6343,
-     "league_p": 0.5144,
-     "explanation": [
-      "Both teams scored in 51% of European matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% European rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "goals",
-     "key": "over",
-     "line": 2.5,
-     "label": "Over 2.5",
-     "p": 0.6006,
-     "credible_p": 0.5961,
-     "n": 189,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 189 Champions League backtest matches",
-     "lower_bound": 0.5374
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
   "ELC-2627-blackburn-v-norwich": {
    "match_id": "ELC-2627-blackburn-v-norwich",
    "record_id": "PUB-ELC-2627-blackburn-v-norwich#r31",
@@ -74265,6 +73694,592 @@
      "strength": "moderate",
      "basis": "Primeira Liga model, 280 backtest matches (2025-26)",
      "lower_bound": 0.7296
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "ELC-2627-wrexham-v-blackburn": {
+   "match_id": "ELC-2627-wrexham-v-blackburn",
+   "record_id": "PUB-ELC-2627-wrexham-v-blackburn#r1",
+   "published_at": "2026-12-08T19:02:18.102598+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "ELC",
+    "season": "2627",
+    "home": "Wrexham",
+    "away": "Blackburn",
+    "kickoff_utc": "2026-12-29T18:00:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 543 Championship matches (2025-26): Brier 0.644 against 0.657 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Wrexham win",
+      "p": 0.4884,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Wrexham win",
+       "p": 0.4884,
+       "fair_odds": "≈Evens"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2672,
+       "fair_odds": "≈11/4"
+      },
+      {
+       "key": "A",
+       "label": "Blackburn win",
+       "p": 0.2443,
+       "fair_odds": "≈3/1"
+      }
+     ],
+     "method": "Championship Dixon-Coles fitted on Championship results only",
+     "training_matches": 1899,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-13",
+        "opponent": "West Brom",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-17",
+        "opponent": "Preston",
+        "gf": 4,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-04",
+        "opponent": "Middlesbrough",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-07",
+        "opponent": "Wolves",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Portsmouth",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-17",
+        "opponent": "West Brom",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Swansea",
+        "gf": 0,
+        "ga": 4,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-22",
+        "opponent": "Burnley",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-25",
+        "opponent": "Watford",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Bolton",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 32,
+      "away": 79
+     },
+     "league_p": [
+      0.4392,
+      0.2617,
+      0.2991
+     ],
+     "pooled_matches": {
+      "home": 52,
+      "away": 53
+     },
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Championship backtest (557 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 2.5",
+      "p": 0.5129,
+      "fair_odds": "≈10/11",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7345,
+        "fair_odds": "≈4/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2655,
+        "fair_odds": "≈11/4"
+       },
+       "model_p": 0.7158,
+       "league_p": 0.7425
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.4871,
+        "fair_odds": "≈11/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.5129,
+        "fair_odds": "≈10/11"
+       },
+       "model_p": 0.4552,
+       "league_p": 0.5008
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2549,
+        "fair_odds": "≈3/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7451,
+        "fair_odds": "≈1/3"
+       },
+       "model_p": 0.2416,
+       "league_p": 0.2607
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.61,
+      "expected_goals": [
+       1.51,
+       0.99
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.5 goals for Wrexham and 1.0 for Blackburn.",
+      "Championship matches average 2.61 goals; 50% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Championship rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Championship backtest (557 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5246,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5246,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4754,
+       "fair_odds": "≈11/10"
+      }
+     ],
+     "model_p": 0.4929,
+     "league_p": 0.5382,
+     "explanation": [
+      "Both teams scored in 54% of Championship matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Championship rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "btts",
+     "key": "yes",
+     "label": "Yes",
+     "p": 0.5246,
+     "credible_p": 0.5251,
+     "n": 557,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 557 Championship backtest matches",
+     "lower_bound": 0.4903
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "P1-2627-casa-pia-v-famalicao": {
+   "match_id": "P1-2627-casa-pia-v-famalicao",
+   "record_id": "PUB-P1-2627-casa-pia-v-famalicao#r1",
+   "published_at": "2026-12-08T19:02:18.102598+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "P1",
+    "season": "2627",
+    "home": "Casa Pia",
+    "away": "Famalicao",
+    "kickoff_utc": "2026-12-29T18:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2026-12-27T15:00:00Z",
+      "to": "2026-12-27T00:00:00Z",
+      "seen_at": "2026-11-08T06:40:44.055440+00:00"
+     },
+     {
+      "from": "2026-12-27T00:00:00Z",
+      "to": "2026-12-29T18:45:00Z",
+      "seen_at": "2026-11-28T08:25:02.270549+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 280 Primeira Liga matches (2025-26): Brier 0.532 against 0.643 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Famalicao win",
+      "p": 0.5104,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Casa Pia win",
+       "p": 0.2584,
+       "fair_odds": "≈11/4"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2313,
+       "fair_odds": "≈100/30"
+      },
+      {
+       "key": "A",
+       "label": "Famalicao win",
+       "p": 0.5104,
+       "fair_odds": "≈Evens"
+      }
+     ],
+     "method": "Primeira Liga Dixon-Coles fitted on Primeira Liga results only",
+     "training_matches": 1015,
+     "form": {
+      "home": [
+       {
+        "date": "2026-08-30",
+        "opponent": "Moreirense",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-12",
+        "opponent": "FC Porto",
+        "gf": 1,
+        "ga": 4,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-10",
+        "opponent": "Santa Clara",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-30",
+        "opponent": "Sporting CP",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-30",
+        "opponent": "SC Braga",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-09-05",
+        "opponent": "Estrela Amadora",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-09-19",
+        "opponent": "Nacional",
+        "gf": 4,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-25",
+        "opponent": "Rio Ave",
+        "gf": 4,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-01",
+        "opponent": "SC Braga",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-30",
+        "opponent": "Benfica",
+        "gf": 0,
+        "ga": 4,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 55,
+      "away": 56
+     },
+     "league_p": [
+      0.4325,
+      0.2384,
+      0.3291
+     ],
+     "pooled_matches": {
+      "home": 33,
+      "away": 35
+     },
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.243 against 0.246 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.506,
+      "fair_odds": "≈Evens",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7318,
+        "fair_odds": "≈4/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2682,
+        "fair_odds": "≈11/4"
+       },
+       "model_p": 0.6714,
+       "league_p": 0.7576
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.506,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.494,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.4268,
+       "league_p": 0.5399
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2835,
+        "fair_odds": "≈5/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7165,
+        "fair_odds": "≈2/5"
+       },
+       "model_p": 0.2185,
+       "league_p": 0.3113
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.76,
+      "expected_goals": [
+       0.93,
+       1.46
+      ]
+     },
+     "explanation": [
+      "The score model expects about 0.9 goals for Casa Pia and 1.5 for Famalicao.",
+      "Primeira Liga matches average 2.76 goals; 54% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Primeira Liga rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.249 against 0.250 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "no",
+      "label": "No",
+      "p": 0.5093,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.4907,
+       "fair_odds": "≈Evens"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.5093,
+       "fair_odds": "≈Evens"
+      }
+     ],
+     "model_p": 0.4473,
+     "league_p": 0.5094,
+     "explanation": [
+      "Both teams scored in 51% of Primeira Liga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Primeira Liga rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "goals",
+     "key": "over",
+     "line": 2.5,
+     "label": "Over 2.5",
+     "p": 0.506,
+     "credible_p": 0.5082,
+     "n": 287,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 287 Primeira Liga backtest matches",
+     "lower_bound": 0.4597
     },
     "best_value": {
      "decision": "no_bet",
