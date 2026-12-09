@@ -1,2676 +1,7 @@
 {
- "generated_at": "2026-12-09T05:01:38.190296+00:00",
+ "generated_at": "2026-12-09T21:40:54.873538+00:00",
  "horizon_days": 21,
  "predictions": {
-  "PD-2627-rayo-vallecano-v-athletic-club": {
-   "match_id": "PD-2627-rayo-vallecano-v-athletic-club",
-   "record_id": "PD-2627-rayo-vallecano-v-athletic-club#r13",
-   "published_at": "2026-12-08T05:31:27.128281+00:00",
-   "fixture": {
-    "competition": "PD",
-    "season": "2627",
-    "home": "Rayo Vallecano",
-    "away": "Athletic Club",
-    "kickoff_utc": "2026-12-09T19:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-10-10T12:00:00Z",
-      "to": "2026-12-09T19:00:00Z",
-      "seen_at": "2026-10-31T13:00:38.935154+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 353 La Liga matches (2025-26): Brier 0.580 against 0.628 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Rayo Vallecano win",
-      "p": 0.352,
-      "fair_odds": "≈15/8"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Rayo Vallecano win",
-       "p": 0.352,
-       "fair_odds": "≈15/8"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.3061,
-       "fair_odds": "≈9/4"
-      },
-      {
-       "key": "A",
-       "label": "Athletic Club win",
-       "p": 0.3419,
-       "fair_odds": "≈15/8"
-      }
-     ],
-     "method": "La Liga Dixon-Coles fitted on La Liga results only",
-     "training_matches": 1291,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-15",
-        "opponent": "Espanyol",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Elche",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Celta Vigo",
-        "gf": 3,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Valencia",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-12-05",
-        "opponent": "Levante",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-08-30",
-        "opponent": "Celta Vigo",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Valencia",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-21",
-        "opponent": "Levante",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Osasuna",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "Malaga",
-        "gf": 4,
-        "ga": 3,
-        "res": "W"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 64,
-      "away": 63
-     },
-     "league_p": [
-      0.4531,
-      0.2587,
-      0.2881
-     ],
-     "pooled_matches": {
-      "home": 41,
-      "away": 41
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.247 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5451,
-      "fair_odds": "≈5/6",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7124,
-        "fair_odds": "≈2/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2876,
-        "fair_odds": "≈5/2"
-       },
-       "model_p": 0.6379,
-       "league_p": 0.7444
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4549,
-        "fair_odds": "≈6/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5451,
-        "fair_odds": "≈5/6"
-       },
-       "model_p": 0.3633,
-       "league_p": 0.4942
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2371,
-        "fair_odds": "≈100/30"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7629,
-        "fair_odds": "≈3/10"
-       },
-       "model_p": 0.1705,
-       "league_p": 0.2657
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.7,
-      "expected_goals": [
-       1.08,
-       1.06
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.1 goals for Rayo Vallecano and 1.1 for Athletic Club.",
-      "La Liga matches average 2.70 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5101,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5101,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4899,
-       "fair_odds": "≈Evens"
-      }
-     ],
-     "model_p": 0.4387,
-     "league_p": 0.5407,
-     "explanation": [
-      "Both teams scored in 54% of La Liga matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.248 against 0.250 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 9.5",
-      "p": 0.5377,
-      "fair_odds": "≈5/6",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.6539,
-        "fair_odds": "≈8/15"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.3461,
-        "fair_odds": "≈15/8"
-       },
-       "model_p": 0.7936,
-       "league_p": 0.594
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.5377,
-        "fair_odds": "≈5/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.4623,
-        "fair_odds": "≈6/5"
-       },
-       "model_p": 0.6911,
-       "league_p": 0.4719
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.4278,
-        "fair_odds": "≈11/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.5722,
-        "fair_odds": "≈8/11"
-       },
-       "model_p": 0.5754,
-       "league_p": 0.3645
-      }
-     ],
-     "inputs": {
-      "venue_expected": 11.3,
-      "league_mean": 9.54,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 11.3 (last 10 Rayo Vallecano home games, last 10 Athletic Club away games).",
-      "La Liga average: 9.5 per match; 47% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% La Liga rate",
-     "frozen_reference": {
-      "model_version": "v0.9-frozen-poisson",
-      "over_9_5": 0.6911,
-      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
-     }
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.235 against 0.238 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 3.5",
-      "p": 0.6193,
-      "fair_odds": "≈8/13",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.7924,
-        "fair_odds": "≈1/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.2076,
-        "fair_odds": "≈4/1"
-       },
-       "model_p": 0.7619,
-       "league_p": 0.8055
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.6193,
-        "fair_odds": "≈8/13"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.3807,
-        "fair_odds": "≈13/8"
-       },
-       "model_p": 0.5665,
-       "league_p": 0.642
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.4417,
-        "fair_odds": "≈5/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.5583,
-        "fair_odds": "≈4/5"
-       },
-       "model_p": 0.3712,
-       "league_p": 0.4719
-      }
-     ],
-     "inputs": {
-      "venue_expected": 4.0,
-      "league_mean": 4.54,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 4.0 (last 10 Rayo Vallecano home games, last 10 Athletic Club away games).",
-      "La Liga average: 4.5 per match; 64% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% La Liga rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.249 against 0.253 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 8.5",
-      "p": 0.5226,
-      "fair_odds": "≈10/11",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.6555,
-        "fair_odds": "≈8/15"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.3445,
-        "fair_odds": "≈15/8"
-       },
-       "model_p": 0.7365,
-       "league_p": 0.6208
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.5226,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.4774,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.6143,
-       "league_p": 0.4833
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.3994,
-        "fair_odds": "≈6/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.6006,
-        "fair_odds": "≈4/6"
-       },
-       "model_p": 0.4847,
-       "league_p": 0.3629
-      }
-     ],
-     "inputs": {
-      "venue_expected": 9.55,
-      "league_mean": 8.55,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 9.6 (last 10 Rayo Vallecano home games, last 10 Athletic Club away games).",
-      "La Liga average: 8.6 per match; 48% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% La Liga rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "cards",
-     "key": "over",
-     "line": 3.5,
-     "label": "Over 3.5",
-     "p": 0.6193,
-     "credible_p": 0.6204,
-     "n": 380,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 380 La Liga backtest matches",
-     "lower_bound": 0.5794
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "ELC-2627-derby-v-bristol-city": {
-   "match_id": "ELC-2627-derby-v-bristol-city",
-   "record_id": "ELC-2627-derby-v-bristol-city#r15",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
-   "fixture": {
-    "competition": "ELC",
-    "season": "2627",
-    "home": "Derby",
-    "away": "Bristol City",
-    "kickoff_utc": "2026-12-09T19:45:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 498 Championship matches (2025-26): Brier 0.638 against 0.655 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Derby win",
-      "p": 0.4108,
-      "fair_odds": "≈11/8"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Derby win",
-       "p": 0.4108,
-       "fair_odds": "≈11/8"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.2775,
-       "fair_odds": "≈5/2"
-      },
-      {
-       "key": "A",
-       "label": "Bristol City win",
-       "p": 0.3117,
-       "fair_odds": "≈9/4"
-      }
-     ],
-     "method": "Championship Dixon-Coles fitted on Championship results only",
-     "training_matches": 1892,
-     "form": {
-      "home": [
-       {
-        "date": "2026-10-10",
-        "opponent": "Wrexham",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Stoke",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-03",
-        "opponent": "Norwich",
-        "gf": 0,
-        "ga": 4,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-06",
-        "opponent": "Bolton",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "Watford",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-10-10",
-        "opponent": "Charlton",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Stoke",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Bolton",
-        "gf": 3,
-        "ga": 2,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Middlesbrough",
-        "gf": 0,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "West Brom",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 55,
-      "away": 78
-     },
-     "league_p": [
-      0.4387,
-      0.2622,
-      0.2992
-     ],
-     "pooled_matches": {
-      "home": 52,
-      "away": 52
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5153,
-      "fair_odds": "≈10/11",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7334,
-        "fair_odds": "≈4/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2666,
-        "fair_odds": "≈11/4"
-       },
-       "model_p": 0.7084,
-       "league_p": 0.7442
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4847,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5153,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": 0.4466,
-       "league_p": 0.5011
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2538,
-        "fair_odds": "≈3/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7462,
-        "fair_odds": "≈1/3"
-       },
-       "model_p": 0.2345,
-       "league_p": 0.2622
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.61,
-      "expected_goals": [
-       1.33,
-       1.13
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.3 goals for Derby and 1.1 for Bristol City.",
-      "Championship matches average 2.61 goals; 50% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Championship rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5286,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5286,
-       "fair_odds": "≈10/11"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4714,
-       "fair_odds": "≈11/10"
-      }
-     ],
-     "model_p": 0.5017,
-     "league_p": 0.5402,
-     "explanation": [
-      "Both teams scored in 54% of Championship matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Championship rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 9.5",
-      "p": 0.5719,
-      "fair_odds": "≈8/11",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.6911,
-        "fair_odds": "≈4/9"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.3089,
-        "fair_odds": "≈9/4"
-       },
-       "model_p": 0.7104,
-       "league_p": 0.6829
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.5719,
-        "fair_odds": "≈8/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.4281,
-        "fair_odds": "≈11/8"
-       },
-       "model_p": 0.591,
-       "league_p": 0.5638
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.4576,
-        "fair_odds": "≈6/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.5424,
-        "fair_odds": "≈5/6"
-       },
-       "model_p": 0.4669,
-       "league_p": 0.4536
-      }
-     ],
-     "inputs": {
-      "venue_expected": 10.4,
-      "league_mean": 10.39,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 10.4 (last 10 Derby home games, last 10 Bristol City away games).",
-      "Championship average: 10.4 per match; 56% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate",
-     "frozen_reference": {
-      "model_version": "v0.9-frozen-poisson",
-      "over_9_5": 0.591,
-      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
-     }
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.253 against 0.252 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 3.5",
-      "p": 0.5529,
-      "fair_odds": "≈4/5",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.7494,
-        "fair_odds": "≈1/3"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.2506,
-        "fair_odds": "≈3/1"
-       },
-       "model_p": 0.7898,
-       "league_p": 0.7321
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.5529,
-        "fair_odds": "≈4/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.4471,
-        "fair_odds": "≈5/4"
-       },
-       "model_p": 0.6046,
-       "league_p": 0.5308
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.3587,
-        "fair_odds": "≈7/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.6413,
-        "fair_odds": "≈4/7"
-       },
-       "model_p": 0.4102,
-       "league_p": 0.3367
-      }
-     ],
-     "inputs": {
-      "venue_expected": 4.2,
-      "league_mean": 3.79,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 4.2 (last 10 Derby home games, last 10 Bristol City away games).",
-      "Championship average: 3.8 per match; 53% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 8.5",
-      "p": 0.5625,
-      "fair_odds": "≈4/5",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.5758,
-        "fair_odds": "≈8/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.4242,
-        "fair_odds": "≈11/8"
-       },
-       "model_p": 0.6144,
-       "league_p": 0.5593
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.4375,
-        "fair_odds": "≈5/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.5625,
-        "fair_odds": "≈4/5"
-       },
-       "model_p": 0.4769,
-       "league_p": 0.4206
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.312,
-        "fair_odds": "≈9/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.688,
-        "fair_odds": "≈4/9"
-       },
-       "model_p": 0.347,
-       "league_p": 0.297
-      }
-     ],
-     "inputs": {
-      "venue_expected": 8.5,
-      "league_mean": 8.14,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 8.5 (last 10 Derby home games, last 10 Bristol City away games).",
-      "Championship average: 8.1 per match; 42% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "corners",
-     "key": "over",
-     "line": 9.5,
-     "label": "Over 9.5",
-     "p": 0.5719,
-     "credible_p": 0.5716,
-     "n": 552,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 552 Championship backtest matches",
-     "lower_bound": 0.537
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "ELC-2627-lincoln-v-stoke": {
-   "match_id": "ELC-2627-lincoln-v-stoke",
-   "record_id": "ELC-2627-lincoln-v-stoke#r15",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
-   "fixture": {
-    "competition": "ELC",
-    "season": "2627",
-    "home": "Lincoln",
-    "away": "Stoke",
-    "kickoff_utc": "2026-12-09T19:45:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [
-    "Lincoln"
-   ],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 498 Championship matches (2025-26): Brier 0.638 against 0.655 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "A",
-      "label": "Stoke win",
-      "p": 0.4686,
-      "fair_odds": "≈11/10"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Lincoln win",
-       "p": 0.2482,
-       "fair_odds": "≈3/1"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.2832,
-       "fair_odds": "≈5/2"
-      },
-      {
-       "key": "A",
-       "label": "Stoke win",
-       "p": 0.4686,
-       "fair_odds": "≈11/10"
-      }
-     ],
-     "method": "Championship Dixon-Coles fitted on Championship results only",
-     "training_matches": 1892,
-     "form": {
-      "home": [
-       {
-        "date": "2026-10-14",
-        "opponent": "West Ham",
-        "gf": 0,
-        "ga": 6,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Burnley",
-        "gf": 4,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Birmingham",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Wrexham",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "Wolves",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-10-10",
-        "opponent": "Bolton",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Derby",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-03",
-        "opponent": "Blackburn",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Portsmouth",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "West Ham",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 9,
-      "away": 78
-     },
-     "league_p": [
-      0.4387,
-      0.2622,
-      0.2992
-     ],
-     "pooled_matches": {
-      "home": 19,
-      "away": 52
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5301,
-      "fair_odds": "≈10/11",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7209,
-        "fair_odds": "≈2/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2791,
-        "fair_odds": "≈5/2"
-       },
-       "model_p": 0.6666,
-       "league_p": 0.7442
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4699,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5301,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": 0.3972,
-       "league_p": 0.5011
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2422,
-        "fair_odds": "≈3/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7578,
-        "fair_odds": "≈1/3"
-       },
-       "model_p": 0.1955,
-       "league_p": 0.2622
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.61,
-      "expected_goals": [
-       0.91,
-       1.36
-      ]
-     },
-     "explanation": [
-      "The score model expects about 0.9 goals for Lincoln and 1.4 for Stoke.",
-      "Championship matches average 2.61 goals; 50% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Championship rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5127,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5127,
-       "fair_odds": "≈10/11"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4873,
-       "fair_odds": "≈11/10"
-      }
-     ],
-     "model_p": 0.4487,
-     "league_p": 0.5402,
-     "explanation": [
-      "Both teams scored in 54% of Championship matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Championship rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 9.5",
-      "p": 0.579,
-      "fair_odds": "≈8/11",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.6972,
-        "fair_odds": "≈4/9"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.3028,
-        "fair_odds": "≈9/4"
-       },
-       "model_p": 0.7306,
-       "league_p": 0.6829
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.579,
-        "fair_odds": "≈8/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.421,
-        "fair_odds": "≈11/8"
-       },
-       "model_p": 0.6146,
-       "league_p": 0.5638
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.465,
-        "fair_odds": "≈6/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.535,
-        "fair_odds": "≈5/6"
-       },
-       "model_p": 0.4916,
-       "league_p": 0.4536
-      }
-     ],
-     "inputs": {
-      "venue_expected": 10.6,
-      "league_mean": 10.39,
-      "home_games": 5,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 10.6 (last 5 Lincoln home games, last 10 Stoke away games).",
-      "Championship average: 10.4 per match; 56% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate",
-     "frozen_reference": {
-      "model_version": "v0.9-frozen-poisson",
-      "over_9_5": 0.6146,
-      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
-     }
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.253 against 0.252 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 3.5",
-      "p": 0.504,
-      "fair_odds": "≈Evens",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.7106,
-        "fair_odds": "≈2/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.2894,
-        "fair_odds": "≈5/2"
-       },
-       "model_p": 0.6603,
-       "league_p": 0.7321
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.504,
-        "fair_odds": "≈Evens"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.496,
-        "fair_odds": "≈Evens"
-       },
-       "model_p": 0.4416,
-       "league_p": 0.5308
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.3124,
-        "fair_odds": "≈9/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.6876,
-        "fair_odds": "≈4/9"
-       },
-       "model_p": 0.2558,
-       "league_p": 0.3367
-      }
-     ],
-     "inputs": {
-      "venue_expected": 3.4,
-      "league_mean": 3.79,
-      "home_games": 5,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 3.4 (last 5 Lincoln home games, last 10 Stoke away games).",
-      "Championship average: 3.8 per match; 53% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 8.5",
-      "p": 0.5875,
-      "fair_odds": "≈8/11",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.5514,
-        "fair_odds": "≈4/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.4486,
-        "fair_odds": "≈5/4"
-       },
-       "model_p": 0.533,
-       "league_p": 0.5593
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.4125,
-        "fair_odds": "≈11/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.5875,
-        "fair_odds": "≈8/11"
-       },
-       "model_p": 0.3935,
-       "league_p": 0.4206
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.2892,
-        "fair_odds": "≈5/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.7108,
-        "fair_odds": "≈2/5"
-       },
-       "model_p": 0.271,
-       "league_p": 0.297
-      }
-     ],
-     "inputs": {
-      "venue_expected": 7.9,
-      "league_mean": 8.14,
-      "home_games": 5,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 7.9 (last 5 Lincoln home games, last 10 Stoke away games).",
-      "Championship average: 8.1 per match; 42% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "shots",
-     "key": "under",
-     "line": 8.5,
-     "label": "Under 8.5",
-     "p": 0.5875,
-     "credible_p": 0.5872,
-     "n": 552,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 552 Championship backtest matches",
-     "lower_bound": 0.5527
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "ELC-2627-preston-v-portsmouth": {
-   "match_id": "ELC-2627-preston-v-portsmouth",
-   "record_id": "ELC-2627-preston-v-portsmouth#r15",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
-   "fixture": {
-    "competition": "ELC",
-    "season": "2627",
-    "home": "Preston",
-    "away": "Portsmouth",
-    "kickoff_utc": "2026-12-09T19:45:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 498 Championship matches (2025-26): Brier 0.638 against 0.655 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Preston win",
-      "p": 0.3948,
-      "fair_odds": "≈6/4"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Preston win",
-       "p": 0.3948,
-       "fair_odds": "≈6/4"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.283,
-       "fair_odds": "≈5/2"
-      },
-      {
-       "key": "A",
-       "label": "Portsmouth win",
-       "p": 0.3222,
-       "fair_odds": "≈2/1"
-      }
-     ],
-     "method": "Championship Dixon-Coles fitted on Championship results only",
-     "training_matches": 1892,
-     "form": {
-      "home": [
-       {
-        "date": "2026-10-10",
-        "opponent": "Millwall",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "West Brom",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-03",
-        "opponent": "Sheffield United",
-        "gf": 2,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Southampton",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "Norwich",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-10-17",
-        "opponent": "Norwich",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-20",
-        "opponent": "Wolves",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Burnley",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Bolton",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "Wrexham",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 78,
-      "away": 55
-     },
-     "league_p": [
-      0.4387,
-      0.2622,
-      0.2992
-     ],
-     "pooled_matches": {
-      "home": 52,
-      "away": 52
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5207,
-      "fair_odds": "≈10/11",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.729,
-        "fair_odds": "≈4/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.271,
-        "fair_odds": "≈11/4"
-       },
-       "model_p": 0.6936,
-       "league_p": 0.7442
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4793,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5207,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": 0.4286,
-       "league_p": 0.5011
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2495,
-        "fair_odds": "≈3/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7505,
-        "fair_odds": "≈1/3"
-       },
-       "model_p": 0.2199,
-       "league_p": 0.2622
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.61,
-      "expected_goals": [
-       1.27,
-       1.12
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.3 goals for Preston and 1.1 for Portsmouth.",
-      "Championship matches average 2.61 goals; 50% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Championship rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5247,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5247,
-       "fair_odds": "≈10/11"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4753,
-       "fair_odds": "≈11/10"
-      }
-     ],
-     "model_p": 0.4887,
-     "league_p": 0.5402,
-     "explanation": [
-      "Both teams scored in 54% of Championship matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Championship rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 9.5",
-      "p": 0.5858,
-      "fair_odds": "≈8/11",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.703,
-        "fair_odds": "≈4/9"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.297,
-        "fair_odds": "≈9/4"
-       },
-       "model_p": 0.7498,
-       "league_p": 0.6829
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.5858,
-        "fair_odds": "≈8/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.4142,
-        "fair_odds": "≈11/8"
-       },
-       "model_p": 0.6374,
-       "league_p": 0.5638
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.4723,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.5277,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": 0.516,
-       "league_p": 0.4536
-      }
-     ],
-     "inputs": {
-      "venue_expected": 10.8,
-      "league_mean": 10.39,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 10.8 (last 10 Preston home games, last 10 Portsmouth away games).",
-      "Championship average: 10.4 per match; 56% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate",
-     "frozen_reference": {
-      "model_version": "v0.9-frozen-poisson",
-      "over_9_5": 0.6374,
-      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
-     }
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.253 against 0.252 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 3.5",
-      "p": 0.5201,
-      "fair_odds": "≈10/11",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.7243,
-        "fair_odds": "≈4/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.2757,
-        "fair_odds": "≈11/4"
-       },
-       "model_p": 0.706,
-       "league_p": 0.7321
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.5201,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.4799,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.4954,
-       "league_p": 0.5308
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.3266,
-        "fair_odds": "≈2/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.6734,
-        "fair_odds": "≈1/2"
-       },
-       "model_p": 0.3031,
-       "league_p": 0.3367
-      }
-     ],
-     "inputs": {
-      "venue_expected": 3.65,
-      "league_mean": 3.79,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 3.7 (last 10 Preston home games, last 10 Portsmouth away games).",
-      "Championship average: 3.8 per match; 53% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 8.5",
-      "p": 0.6358,
-      "fair_odds": "≈4/7",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.4985,
-        "fair_odds": "≈Evens"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.5015,
-        "fair_odds": "≈Evens"
-       },
-       "model_p": 0.3567,
-       "league_p": 0.5593
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.3642,
-        "fair_odds": "≈7/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.6358,
-        "fair_odds": "≈4/7"
-       },
-       "model_p": 0.2327,
-       "league_p": 0.4206
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.25,
-        "fair_odds": "≈3/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.75,
-        "fair_odds": "≈1/3"
-       },
-       "model_p": 0.1404,
-       "league_p": 0.297
-      }
-     ],
-     "inputs": {
-      "venue_expected": 6.7,
-      "league_mean": 8.14,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 6.7 (last 10 Preston home games, last 10 Portsmouth away games).",
-      "Championship average: 8.1 per match; 42% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "shots",
-     "key": "under",
-     "line": 8.5,
-     "label": "Under 8.5",
-     "p": 0.6358,
-     "credible_p": 0.6338,
-     "n": 552,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 552 Championship backtest matches",
-     "lower_bound": 0.6001
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "ELC-2627-southampton-v-burnley": {
-   "match_id": "ELC-2627-southampton-v-burnley",
-   "record_id": "ELC-2627-southampton-v-burnley#r15",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
-   "fixture": {
-    "competition": "ELC",
-    "season": "2627",
-    "home": "Southampton",
-    "away": "Burnley",
-    "kickoff_utc": "2026-12-09T20:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [
-    "Burnley"
-   ],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 498 Championship matches (2025-26): Brier 0.638 against 0.655 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Southampton win",
-      "p": 0.5633,
-      "fair_odds": "≈4/5"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Southampton win",
-       "p": 0.5633,
-       "fair_odds": "≈4/5"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.2247,
-       "fair_odds": "≈7/2"
-      },
-      {
-       "key": "A",
-       "label": "Burnley win",
-       "p": 0.212,
-       "fair_odds": "≈7/2"
-      }
-     ],
-     "method": "Championship Dixon-Coles fitted on Championship results only",
-     "training_matches": 1892,
-     "form": {
-      "home": [
-       {
-        "date": "2026-10-11",
-        "opponent": "Portsmouth",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Bolton",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "QPR",
-        "gf": 4,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Derby",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-27",
-        "opponent": "Middlesbrough",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-10-10",
-        "opponent": "Watford",
-        "gf": 4,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Lincoln",
-        "gf": 1,
-        "ga": 4,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-03",
-        "opponent": "QPR",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Cardiff",
-        "gf": 4,
-        "ga": 5,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "Millwall",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 55,
-      "away": 32
-     },
-     "league_p": [
-      0.4387,
-      0.2622,
-      0.2992
-     ],
-     "pooled_matches": {
-      "home": 52,
-      "away": 19
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.5274,
-      "fair_odds": "≈10/11",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7644,
-        "fair_odds": "≈3/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2356,
-        "fair_odds": "≈100/30"
-       },
-       "model_p": 0.8116,
-       "league_p": 0.7442
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.5274,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.4726,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.589,
-       "league_p": 0.5011
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.293,
-        "fair_odds": "≈5/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.707,
-        "fair_odds": "≈2/5"
-       },
-       "model_p": 0.365,
-       "league_p": 0.2622
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.61,
-      "expected_goals": [
-       1.94,
-       1.11
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.9 goals for Southampton and 1.1 for Burnley.",
-      "Championship matches average 2.61 goals; 50% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Championship rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5515,
-      "fair_odds": "≈4/5"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5515,
-       "fair_odds": "≈4/5"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4485,
-       "fair_odds": "≈5/4"
-      }
-     ],
-     "model_p": 0.578,
-     "league_p": 0.5402,
-     "explanation": [
-      "Both teams scored in 54% of Championship matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Championship rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.247 against 0.248 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 9.5",
-      "p": 0.5204,
-      "fair_odds": "≈10/11",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.6433,
-        "fair_odds": "≈4/7"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.3567,
-        "fair_odds": "≈7/4"
-       },
-       "model_p": 0.5509,
-       "league_p": 0.6829
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.5204,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.4796,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.4192,
-       "league_p": 0.5638
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.4075,
-        "fair_odds": "≈6/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.5925,
-        "fair_odds": "≈4/6"
-       },
-       "model_p": 0.3,
-       "league_p": 0.4536
-      }
-     ],
-     "inputs": {
-      "venue_expected": 9.05,
-      "league_mean": 10.39,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 9.1 (last 10 Southampton home games, last 10 Burnley away games).",
-      "Championship average: 10.4 per match; 56% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate",
-     "frozen_reference": {
-      "model_version": "v0.9-frozen-poisson",
-      "over_9_5": 0.4192,
-      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
-     }
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.253 against 0.252 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 3.5",
-      "p": 0.5385,
-      "fair_odds": "≈5/6",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.7388,
-        "fair_odds": "≈4/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.2612,
-        "fair_odds": "≈11/4"
-       },
-       "model_p": 0.7545,
-       "league_p": 0.7321
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.5385,
-        "fair_odds": "≈5/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.4615,
-        "fair_odds": "≈6/5"
-       },
-       "model_p": 0.5567,
-       "league_p": 0.5308
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.3441,
-        "fair_odds": "≈15/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.6559,
-        "fair_odds": "≈8/15"
-       },
-       "model_p": 0.3614,
-       "league_p": 0.3367
-      }
-     ],
-     "inputs": {
-      "venue_expected": 3.95,
-      "league_mean": 3.79,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 4.0 (last 10 Southampton home games, last 10 Burnley away games).",
-      "Championship average: 3.8 per match; 53% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Championship backtest (552 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 8.5",
-      "p": 0.5306,
-      "fair_odds": "≈10/11",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.6045,
-        "fair_odds": "≈4/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.3955,
-        "fair_odds": "≈6/4"
-       },
-       "model_p": 0.71,
-       "league_p": 0.5593
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.4694,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.5306,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": 0.5832,
-       "league_p": 0.4206
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.3435,
-        "fair_odds": "≈15/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.6565,
-        "fair_odds": "≈8/15"
-       },
-       "model_p": 0.4521,
-       "league_p": 0.297
-      }
-     ],
-     "inputs": {
-      "venue_expected": 9.3,
-      "league_mean": 8.14,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 9.3 (last 10 Southampton home games, last 10 Burnley away games).",
-      "Championship average: 8.1 per match; 42% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Championship rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "H",
-     "label": "Southampton win",
-     "p": 0.5633,
-     "credible_p": 0.5585,
-     "n": 498,
-     "status": "provisional",
-     "strength": "moderate",
-     "basis": "Championship model, 498 backtest matches (2025-26)",
-     "lower_bound": 0.5219
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
   "BL1-2627-hamburg-v-schalke-04": {
    "match_id": "BL1-2627-hamburg-v-schalke-04",
    "record_id": "BL1-2627-hamburg-v-schalke-04#r11",
@@ -4288,8 +1619,8 @@
   },
   "ELC-2627-bolton-v-wrexham": {
    "match_id": "ELC-2627-bolton-v-wrexham",
-   "record_id": "ELC-2627-bolton-v-wrexham#r15",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-bolton-v-wrexham#r16",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -5365,8 +2696,8 @@
   },
   "ELC-2627-preston-v-middlesbrough": {
    "match_id": "ELC-2627-preston-v-middlesbrough",
-   "record_id": "ELC-2627-preston-v-middlesbrough#r15",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-preston-v-middlesbrough#r16",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -5897,8 +3228,8 @@
   },
   "ELC-2627-qpr-v-watford": {
    "match_id": "ELC-2627-qpr-v-watford",
-   "record_id": "ELC-2627-qpr-v-watford#r15",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-qpr-v-watford#r16",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -6429,8 +3760,8 @@
   },
   "ELC-2627-stoke-v-west-brom": {
    "match_id": "ELC-2627-stoke-v-west-brom",
-   "record_id": "ELC-2627-stoke-v-west-brom#r15",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-stoke-v-west-brom#r16",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -10212,8 +7543,8 @@
   },
   "ELC-2627-blackburn-v-derby": {
    "match_id": "ELC-2627-blackburn-v-derby",
-   "record_id": "ELC-2627-blackburn-v-derby#r14",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-blackburn-v-derby#r15",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -10744,8 +8075,8 @@
   },
   "ELC-2627-cardiff-v-southampton": {
    "match_id": "ELC-2627-cardiff-v-southampton",
-   "record_id": "ELC-2627-cardiff-v-southampton#r14",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-cardiff-v-southampton#r15",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -11277,8 +8608,8 @@
   },
   "ELC-2627-charlton-v-swansea": {
    "match_id": "ELC-2627-charlton-v-swansea",
-   "record_id": "ELC-2627-charlton-v-swansea#r14",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-charlton-v-swansea#r15",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -13407,8 +10738,8 @@
   },
   "ELC-2627-portsmouth-v-birmingham": {
    "match_id": "ELC-2627-portsmouth-v-birmingham",
-   "record_id": "ELC-2627-portsmouth-v-birmingham#r14",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-portsmouth-v-birmingham#r15",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -13939,8 +11270,8 @@
   },
   "ELC-2627-sheffield-united-v-burnley": {
    "match_id": "ELC-2627-sheffield-united-v-burnley",
-   "record_id": "ELC-2627-sheffield-united-v-burnley#r14",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-sheffield-united-v-burnley#r15",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -14472,8 +11803,8 @@
   },
   "ELC-2627-west-ham-v-bristol-city": {
    "match_id": "ELC-2627-west-ham-v-bristol-city",
-   "record_id": "ELC-2627-west-ham-v-bristol-city#r14",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-west-ham-v-bristol-city#r15",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -15005,8 +12336,8 @@
   },
   "ELC-2627-wolves-v-millwall": {
    "match_id": "ELC-2627-wolves-v-millwall",
-   "record_id": "ELC-2627-wolves-v-millwall#r14",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-wolves-v-millwall#r15",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -24675,8 +22006,8 @@
   },
   "ELC-2627-lincoln-v-norwich": {
    "match_id": "ELC-2627-lincoln-v-norwich",
-   "record_id": "ELC-2627-lincoln-v-norwich#r13",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-lincoln-v-norwich#r14",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -36512,8 +33843,8 @@
   },
   "ELC-2627-west-brom-v-sheffield-united": {
    "match_id": "ELC-2627-west-brom-v-sheffield-united",
-   "record_id": "ELC-2627-west-brom-v-sheffield-united#r9",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-west-brom-v-sheffield-united#r10",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -37044,8 +34375,8 @@
   },
   "ELC-2627-birmingham-v-west-ham": {
    "match_id": "ELC-2627-birmingham-v-west-ham",
-   "record_id": "ELC-2627-birmingham-v-west-ham#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-birmingham-v-west-ham#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -38109,8 +35440,8 @@
   },
   "ELC-2627-bristol-city-v-cardiff": {
    "match_id": "ELC-2627-bristol-city-v-cardiff",
-   "record_id": "ELC-2627-bristol-city-v-cardiff#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-bristol-city-v-cardiff#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -38643,8 +35974,8 @@
   },
   "ELC-2627-millwall-v-charlton": {
    "match_id": "ELC-2627-millwall-v-charlton",
-   "record_id": "ELC-2627-millwall-v-charlton#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-millwall-v-charlton#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -39175,8 +36506,8 @@
   },
   "ELC-2627-swansea-v-preston": {
    "match_id": "ELC-2627-swansea-v-preston",
-   "record_id": "ELC-2627-swansea-v-preston#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-swansea-v-preston#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -39707,8 +37038,8 @@
   },
   "ELC-2627-watford-v-bolton": {
    "match_id": "ELC-2627-watford-v-bolton",
-   "record_id": "ELC-2627-watford-v-bolton#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-watford-v-bolton#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -44019,8 +41350,8 @@
   },
   "ELC-2627-burnley-v-stoke": {
    "match_id": "ELC-2627-burnley-v-stoke",
-   "record_id": "ELC-2627-burnley-v-stoke#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-burnley-v-stoke#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -44553,8 +41884,8 @@
   },
   "ELC-2627-derby-v-lincoln": {
    "match_id": "ELC-2627-derby-v-lincoln",
-   "record_id": "ELC-2627-derby-v-lincoln#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-derby-v-lincoln#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -46147,8 +43478,8 @@
   },
   "ELC-2627-middlesbrough-v-portsmouth": {
    "match_id": "ELC-2627-middlesbrough-v-portsmouth",
-   "record_id": "ELC-2627-middlesbrough-v-portsmouth#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-middlesbrough-v-portsmouth#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -46679,8 +44010,8 @@
   },
   "ELC-2627-norwich-v-wolves": {
    "match_id": "ELC-2627-norwich-v-wolves",
-   "record_id": "ELC-2627-norwich-v-wolves#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-norwich-v-wolves#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -47213,8 +44544,8 @@
   },
   "ELC-2627-southampton-v-blackburn": {
    "match_id": "ELC-2627-southampton-v-blackburn",
-   "record_id": "ELC-2627-southampton-v-blackburn#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-southampton-v-blackburn#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -47744,8 +45075,8 @@
   },
   "ELC-2627-wrexham-v-qpr": {
    "match_id": "ELC-2627-wrexham-v-qpr",
-   "record_id": "ELC-2627-wrexham-v-qpr#r8",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-wrexham-v-qpr#r9",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -62816,8 +60147,8 @@
   },
   "ELC-2627-bolton-v-burnley": {
    "match_id": "ELC-2627-bolton-v-burnley",
-   "record_id": "ELC-2627-bolton-v-burnley#r5",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-bolton-v-burnley#r6",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -63350,8 +60681,8 @@
   },
   "ELC-2627-sheffield-united-v-middlesbrough": {
    "match_id": "ELC-2627-sheffield-united-v-middlesbrough",
-   "record_id": "ELC-2627-sheffield-united-v-middlesbrough#r5",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-sheffield-united-v-middlesbrough#r6",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -63882,8 +61213,8 @@
   },
   "ELC-2627-blackburn-v-birmingham": {
    "match_id": "ELC-2627-blackburn-v-birmingham",
-   "record_id": "ELC-2627-blackburn-v-birmingham#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-blackburn-v-birmingham#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -64414,8 +61745,8 @@
   },
   "ELC-2627-cardiff-v-millwall": {
    "match_id": "ELC-2627-cardiff-v-millwall",
-   "record_id": "ELC-2627-cardiff-v-millwall#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-cardiff-v-millwall#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -64948,8 +62279,8 @@
   },
   "ELC-2627-charlton-v-southampton": {
    "match_id": "ELC-2627-charlton-v-southampton",
-   "record_id": "ELC-2627-charlton-v-southampton#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-charlton-v-southampton#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -67078,8 +64409,8 @@
   },
   "ELC-2627-lincoln-v-west-brom": {
    "match_id": "ELC-2627-lincoln-v-west-brom",
-   "record_id": "ELC-2627-lincoln-v-west-brom#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-lincoln-v-west-brom#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -67612,8 +64943,8 @@
   },
   "ELC-2627-portsmouth-v-watford": {
    "match_id": "ELC-2627-portsmouth-v-watford",
-   "record_id": "ELC-2627-portsmouth-v-watford#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-portsmouth-v-watford#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -68144,8 +65475,8 @@
   },
   "ELC-2627-preston-v-derby": {
    "match_id": "ELC-2627-preston-v-derby",
-   "record_id": "ELC-2627-preston-v-derby#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-preston-v-derby#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -68676,8 +66007,8 @@
   },
   "ELC-2627-qpr-v-bristol-city": {
    "match_id": "ELC-2627-qpr-v-bristol-city",
-   "record_id": "ELC-2627-qpr-v-bristol-city#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-qpr-v-bristol-city#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -69208,8 +66539,8 @@
   },
   "ELC-2627-stoke-v-wrexham": {
    "match_id": "ELC-2627-stoke-v-wrexham",
-   "record_id": "ELC-2627-stoke-v-wrexham#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-stoke-v-wrexham#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -70272,8 +67603,8 @@
   },
   "ELC-2627-west-ham-v-norwich": {
    "match_id": "ELC-2627-west-ham-v-norwich",
-   "record_id": "ELC-2627-west-ham-v-norwich#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-west-ham-v-norwich#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -70805,8 +68136,8 @@
   },
   "ELC-2627-wolves-v-swansea": {
    "match_id": "ELC-2627-wolves-v-swansea",
-   "record_id": "ELC-2627-wolves-v-swansea#r4",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-wolves-v-swansea#r5",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -73990,8 +71321,8 @@
   },
   "ELC-2627-wrexham-v-blackburn": {
    "match_id": "ELC-2627-wrexham-v-blackburn",
-   "record_id": "ELC-2627-wrexham-v-blackburn#r2",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-wrexham-v-blackburn#r3",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -75582,8 +72913,8 @@
   },
   "ELC-2627-bristol-city-v-stoke": {
    "match_id": "ELC-2627-bristol-city-v-stoke",
-   "record_id": "ELC-2627-bristol-city-v-stoke#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-bristol-city-v-stoke#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -76114,8 +73445,8 @@
   },
   "ELC-2627-burnley-v-lincoln": {
    "match_id": "ELC-2627-burnley-v-lincoln",
-   "record_id": "ELC-2627-burnley-v-lincoln#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-burnley-v-lincoln#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -76648,8 +73979,8 @@
   },
   "ELC-2627-derby-v-sheffield-united": {
    "match_id": "ELC-2627-derby-v-sheffield-united",
-   "record_id": "ELC-2627-derby-v-sheffield-united#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-derby-v-sheffield-united#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -77180,8 +74511,8 @@
   },
   "ELC-2627-middlesbrough-v-bolton": {
    "match_id": "ELC-2627-middlesbrough-v-bolton",
-   "record_id": "ELC-2627-middlesbrough-v-bolton#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-middlesbrough-v-bolton#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -77713,8 +75044,8 @@
   },
   "ELC-2627-millwall-v-portsmouth": {
    "match_id": "ELC-2627-millwall-v-portsmouth",
-   "record_id": "ELC-2627-millwall-v-portsmouth#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-millwall-v-portsmouth#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -78245,8 +75576,8 @@
   },
   "ELC-2627-norwich-v-charlton": {
    "match_id": "ELC-2627-norwich-v-charlton",
-   "record_id": "ELC-2627-norwich-v-charlton#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-norwich-v-charlton#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -78776,8 +76107,8 @@
   },
   "ELC-2627-swansea-v-qpr": {
    "match_id": "ELC-2627-swansea-v-qpr",
-   "record_id": "ELC-2627-swansea-v-qpr#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-swansea-v-qpr#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -79308,8 +76639,8 @@
   },
   "ELC-2627-watford-v-wolves": {
    "match_id": "ELC-2627-watford-v-wolves",
-   "record_id": "ELC-2627-watford-v-wolves#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-watford-v-wolves#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -79842,8 +77173,8 @@
   },
   "ELC-2627-west-brom-v-preston": {
    "match_id": "ELC-2627-west-brom-v-preston",
-   "record_id": "ELC-2627-west-brom-v-preston#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-west-brom-v-preston#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -80374,8 +77705,8 @@
   },
   "ELC-2627-birmingham-v-cardiff": {
    "match_id": "ELC-2627-birmingham-v-cardiff",
-   "record_id": "ELC-2627-birmingham-v-cardiff#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-birmingham-v-cardiff#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -81445,8 +78776,8 @@
   },
   "ELC-2627-southampton-v-west-ham": {
    "match_id": "ELC-2627-southampton-v-west-ham",
-   "record_id": "ELC-2627-southampton-v-west-ham#r1",
-   "published_at": "2026-12-09T05:01:38.190296+00:00",
+   "record_id": "ELC-2627-southampton-v-west-ham#r2",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
    "fixture": {
     "competition": "ELC",
     "season": "2627",
@@ -81968,6 +79299,3728 @@
      "strength": "weak",
      "basis": "league-anchored blend, 552 Championship backtest matches",
      "lower_bound": 0.5509
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PL-2627-coventry-v-brentford": {
+   "match_id": "PL-2627-coventry-v-brentford",
+   "record_id": "PL-2627-coventry-v-brentford#r1",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Coventry",
+    "away": "Brentford",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [
+    "Coventry"
+   ],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "T1",
+     "model_version": "dixon-coles-v1-forward-frozen",
+     "evidence": {
+      "status": "validated",
+      "strength": "moderate",
+      "summary": "Backtest of 409 matches: Brier 0.622 vs 0.660 for league averages; well calibrated between 50% and 70%."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Brentford win",
+      "p": 0.561,
+      "fair_odds": "≈4/5"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Coventry win",
+       "p": 0.2136,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2255,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "A",
+       "label": "Brentford win",
+       "p": 0.561,
+       "fair_odds": "≈4/5"
+      }
+     ],
+     "method": "Frozen Dixon-Coles v1",
+     "training_matches": 900,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-12",
+        "opponent": "Newcastle",
+        "gf": 4,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-24",
+        "opponent": "Fulham",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Sunderland",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Crystal Palace",
+        "gf": 3,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-01",
+        "opponent": "Ipswich",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-09-12",
+        "opponent": "Bournemouth",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-10",
+        "opponent": "Aston Villa",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-25",
+        "opponent": "Hull",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Brighton",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Man United",
+        "gf": 4,
+        "ga": 0,
+        "res": "W"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 7,
+      "away": 44
+     },
+     "league_p": [
+      0.4178,
+      0.2656,
+      0.3167
+     ],
+     "pooled_matches": {
+      "home": 44,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5774,
+      "fair_odds": "≈8/11",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8157,
+        "fair_odds": "≈2/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1843,
+        "fair_odds": "≈9/2"
+       },
+       "model_p": 0.855,
+       "league_p": 0.7989
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5774,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4226,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.6492,
+       "league_p": 0.5467
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3481,
+        "fair_odds": "≈15/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6519,
+        "fair_odds": "≈8/15"
+       },
+       "model_p": 0.4292,
+       "league_p": 0.3133
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.83,
+      "expected_goals": [
+       1.25,
+       2.1
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.2 goals for Coventry and 2.1 for Brentford.",
+      "Premier League matches average 2.83 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches)."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5812,
+      "fair_odds": "≈8/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5812,
+       "fair_odds": "≈8/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4188,
+       "fair_odds": "≈11/8"
+      }
+     ],
+     "model_p": 0.6333,
+     "league_p": 0.5589,
+     "explanation": [
+      "Both teams scored in 56% of Premier League matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "No team-level data for this market; this is the Premier League average."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.5687,
+      "fair_odds": "≈8/11",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6663,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3337,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": null,
+       "league_p": 0.6663
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5687,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4313,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": null,
+       "league_p": 0.5687
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4542,
+        "fair_odds": "≈6/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5458,
+        "fair_odds": "≈5/6"
+       },
+       "model_p": null,
+       "league_p": 0.4542
+      }
+     ],
+     "inputs": {
+      "venue_expected": null,
+      "league_mean": 10.08,
+      "home_games": 3,
+      "away_games": 10
+     },
+     "explanation": [
+      "Not enough venue statistics yet (3 home / 10 away games with data), so this is the league average.",
+      "Premier League average: 10.1 per match; 57% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "No team-level data for this market; this is the Premier League average."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5711,
+      "fair_odds": "≈8/11",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7313,
+        "fair_odds": "≈4/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2687,
+        "fair_odds": "≈11/4"
+       },
+       "model_p": null,
+       "league_p": 0.7313
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5711,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4289,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": null,
+       "league_p": 0.5711
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.3663,
+        "fair_odds": "≈7/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.6337,
+        "fair_odds": "≈4/7"
+       },
+       "model_p": null,
+       "league_p": 0.3663
+      }
+     ],
+     "inputs": {
+      "venue_expected": null,
+      "league_mean": 3.91,
+      "home_games": 3,
+      "away_games": 10
+     },
+     "explanation": [
+      "Not enough venue statistics yet (3 home / 10 away games with data), so this is the league average.",
+      "Premier League average: 3.9 per match; 57% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "No team-level data for this market; this is the Premier League average."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.5072,
+      "fair_odds": "≈Evens",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6386,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3614,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": null,
+       "league_p": 0.6386
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.5072,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.4928,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": null,
+       "league_p": 0.5072
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.3795,
+        "fair_odds": "≈13/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.6205,
+        "fair_odds": "≈8/13"
+       },
+       "model_p": null,
+       "league_p": 0.3795
+      }
+     ],
+     "inputs": {
+      "venue_expected": null,
+      "league_mean": 8.74,
+      "home_games": 3,
+      "away_games": 10
+     },
+     "explanation": [
+      "Not enough venue statistics yet (3 home / 10 away games with data), so this is the league average.",
+      "Premier League average: 8.7 per match; 51% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "btts",
+     "key": "yes",
+     "label": "Yes",
+     "p": 0.5812,
+     "credible_p": 0.5802,
+     "n": 409,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 409 backtest matches",
+     "lower_bound": 0.5401
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PL-2627-crystal-palace-v-bournemouth": {
+   "match_id": "PL-2627-crystal-palace-v-bournemouth",
+   "record_id": "PL-2627-crystal-palace-v-bournemouth#r1",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "T1",
+     "model_version": "dixon-coles-v1-forward-frozen",
+     "evidence": {
+      "status": "validated",
+      "strength": "moderate",
+      "summary": "Backtest of 409 matches: Brier 0.622 vs 0.660 for league averages; well calibrated between 50% and 70%."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Bournemouth win",
+      "p": 0.4233,
+      "fair_odds": "≈11/8"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Crystal Palace win",
+       "p": 0.2995,
+       "fair_odds": "≈9/4"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2772,
+       "fair_odds": "≈5/2"
+      },
+      {
+       "key": "A",
+       "label": "Bournemouth win",
+       "p": 0.4233,
+       "fair_odds": "≈11/8"
+      }
+     ],
+     "method": "Frozen Dixon-Coles v1",
+     "training_matches": 900,
+     "form": {
+      "home": [
+       {
+        "date": "2026-09-12",
+        "opponent": "Ipswich",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-11",
+        "opponent": "Nott'm Forest",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-25",
+        "opponent": "Newcastle",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Liverpool",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-29",
+        "opponent": "Hull",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-09-05",
+        "opponent": "Newcastle",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-10",
+        "opponent": "Chelsea",
+        "gf": 1,
+        "ga": 5,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-25",
+        "opponent": "Man United",
+        "gf": 3,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Ipswich",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-29",
+        "opponent": "Fulham",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 44,
+      "away": 44
+     },
+     "league_p": [
+      0.4178,
+      0.2656,
+      0.3167
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5351,
+      "fair_odds": "≈5/6",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7883,
+        "fair_odds": "≈2/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2117,
+        "fair_odds": "≈7/2"
+       },
+       "model_p": 0.7636,
+       "league_p": 0.7989
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5351,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4649,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.5081,
+       "league_p": 0.5467
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3056,
+        "fair_odds": "≈9/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6944,
+        "fair_odds": "≈4/9"
+       },
+       "model_p": 0.2874,
+       "league_p": 0.3133
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.83,
+      "expected_goals": [
+       1.22,
+       1.49
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.2 goals for Crystal Palace and 1.5 for Bournemouth.",
+      "Premier League matches average 2.83 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches)."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5581,
+      "fair_odds": "≈4/5"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5581,
+       "fair_odds": "≈4/5"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4419,
+       "fair_odds": "≈5/4"
+      }
+     ],
+     "model_p": 0.5564,
+     "league_p": 0.5589,
+     "explanation": [
+      "Both teams scored in 56% of Premier League matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.5588,
+      "fair_odds": "≈4/5",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6648,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3352,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.6615,
+       "league_p": 0.6663
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5588,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4412,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5358,
+       "league_p": 0.5687
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4412,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5588,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.4107,
+       "league_p": 0.4542
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.95,
+      "league_mean": 10.08,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.0 (last 10 Crystal Palace home games, last 10 Bournemouth away games).",
+      "Premier League average: 10.1 per match; 57% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.5358,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5355,
+      "fair_odds": "≈5/6",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7129,
+        "fair_odds": "≈2/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2871,
+        "fair_odds": "≈5/2"
+       },
+       "model_p": 0.6698,
+       "league_p": 0.7313
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5355,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4645,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.4525,
+       "league_p": 0.5711
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.3359,
+        "fair_odds": "≈2/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.6641,
+        "fair_odds": "≈1/2"
+       },
+       "model_p": 0.2651,
+       "league_p": 0.3663
+      }
+     ],
+     "inputs": {
+      "venue_expected": 3.45,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 3.5 (last 10 Crystal Palace home games, last 10 Bournemouth away games).",
+      "Premier League average: 3.9 per match; 57% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 8.5",
+      "p": 0.5081,
+      "fair_odds": "≈Evens",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6254,
+        "fair_odds": "≈8/13"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3746,
+        "fair_odds": "≈13/8"
+       },
+       "model_p": 0.5947,
+       "league_p": 0.6386
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.4919,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.5081,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.4562,
+       "league_p": 0.5072
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.364,
+        "fair_odds": "≈7/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.636,
+        "fair_odds": "≈4/7"
+       },
+       "model_p": 0.3276,
+       "league_p": 0.3795
+      }
+     ],
+     "inputs": {
+      "venue_expected": 8.35,
+      "league_mean": 8.74,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 8.3 (last 10 Crystal Palace home games, last 10 Bournemouth away games).",
+      "Premier League average: 8.7 per match; 51% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "corners",
+     "key": "over",
+     "line": 9.5,
+     "label": "Over 9.5",
+     "p": 0.5588,
+     "credible_p": 0.5593,
+     "n": 409,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 409 backtest matches",
+     "lower_bound": 0.5189
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PL-2627-fulham-v-arsenal": {
+   "match_id": "PL-2627-fulham-v-arsenal",
+   "record_id": "PL-2627-fulham-v-arsenal#r1",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "T1",
+     "model_version": "dixon-coles-v1-forward-frozen",
+     "evidence": {
+      "status": "validated",
+      "strength": "moderate",
+      "summary": "Backtest of 409 matches: Brier 0.622 vs 0.660 for league averages; well calibrated between 50% and 70%."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Arsenal win",
+      "p": 0.5482,
+      "fair_odds": "≈5/6"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Fulham win",
+       "p": 0.1767,
+       "fair_odds": "≈9/2"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2752,
+       "fair_odds": "≈11/4"
+      },
+      {
+       "key": "A",
+       "label": "Arsenal win",
+       "p": 0.5482,
+       "fair_odds": "≈5/6"
+      }
+     ],
+     "method": "Frozen Dixon-Coles v1",
+     "training_matches": 900,
+     "form": {
+      "home": [
+       {
+        "date": "2026-09-05",
+        "opponent": "Crystal Palace",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-20",
+        "opponent": "Man United",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-17",
+        "opponent": "Hull",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-07",
+        "opponent": "Newcastle",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-29",
+        "opponent": "Bournemouth",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-18",
+        "opponent": "Nott'm Forest",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-01",
+        "opponent": "Liverpool",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Newcastle",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-02",
+        "opponent": "Brentford",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Tottenham",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 44,
+      "away": 46
+     },
+     "league_p": [
+      0.4178,
+      0.2656,
+      0.3167
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5079,
+      "fair_odds": "≈Evens",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7666,
+        "fair_odds": "≈3/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2334,
+        "fair_odds": "≈100/30"
+       },
+       "model_p": 0.6914,
+       "league_p": 0.7989
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5079,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4921,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.4174,
+       "league_p": 0.5467
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2827,
+        "fair_odds": "≈5/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7173,
+        "fair_odds": "≈2/5"
+       },
+       "model_p": 0.2111,
+       "league_p": 0.3133
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.83,
+      "expected_goals": [
+       0.79,
+       1.57
+      ]
+     },
+     "explanation": [
+      "The score model expects about 0.8 goals for Fulham and 1.6 for Arsenal.",
+      "Premier League matches average 2.83 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches)."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5235,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5235,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4765,
+       "fair_odds": "≈11/10"
+      }
+     ],
+     "model_p": 0.441,
+     "league_p": 0.5589,
+     "explanation": [
+      "Both teams scored in 56% of Premier League matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.555,
+      "fair_odds": "≈4/5",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6614,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3386,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.65,
+       "league_p": 0.6663
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.555,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.445,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5232,
+       "league_p": 0.5687
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4374,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5626,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.3982,
+       "league_p": 0.4542
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.85,
+      "league_mean": 10.08,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 9.8 (last 10 Fulham home games, last 10 Arsenal away games).",
+      "Premier League average: 10.1 per match; 57% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.5232,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5811,
+      "fair_odds": "≈8/11",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7489,
+        "fair_odds": "≈1/3"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2511,
+        "fair_odds": "≈3/1"
+       },
+       "model_p": 0.7898,
+       "league_p": 0.7313
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5811,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4189,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.6046,
+       "league_p": 0.5711
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.3794,
+        "fair_odds": "≈13/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.6206,
+        "fair_odds": "≈8/13"
+       },
+       "model_p": 0.4102,
+       "league_p": 0.3663
+      }
+     ],
+     "inputs": {
+      "venue_expected": 4.2,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 4.2 (last 10 Fulham home games, last 10 Arsenal away games).",
+      "Premier League average: 3.9 per match; 57% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 8.5",
+      "p": 0.5332,
+      "fair_odds": "≈10/11",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6005,
+        "fair_odds": "≈4/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3995,
+        "fair_odds": "≈6/4"
+       },
+       "model_p": 0.5116,
+       "league_p": 0.6386
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.4668,
+        "fair_odds": "≈11/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.5332,
+        "fair_odds": "≈10/11"
+       },
+       "model_p": 0.3726,
+       "league_p": 0.5072
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.3415,
+        "fair_odds": "≈15/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.6585,
+        "fair_odds": "≈8/15"
+       },
+       "model_p": 0.2529,
+       "league_p": 0.3795
+      }
+     ],
+     "inputs": {
+      "venue_expected": 7.75,
+      "league_mean": 8.74,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 7.8 (last 10 Fulham home games, last 10 Arsenal away games).",
+      "Premier League average: 8.7 per match; 51% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "cards",
+     "key": "over",
+     "line": 3.5,
+     "label": "Over 3.5",
+     "p": 0.5811,
+     "credible_p": 0.5806,
+     "n": 409,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 409 backtest matches",
+     "lower_bound": 0.5405
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PL-2627-man-united-v-sunderland": {
+   "match_id": "PL-2627-man-united-v-sunderland",
+   "record_id": "PL-2627-man-united-v-sunderland#r1",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Man United",
+    "away": "Sunderland",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "T1",
+     "model_version": "dixon-coles-v1-forward-frozen",
+     "evidence": {
+      "status": "validated",
+      "strength": "moderate",
+      "summary": "Backtest of 409 matches: Brier 0.622 vs 0.660 for league averages; well calibrated between 50% and 70%."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Man United win",
+      "p": 0.451,
+      "fair_odds": "≈6/5"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Man United win",
+       "p": 0.451,
+       "fair_odds": "≈6/5"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2924,
+       "fair_odds": "≈5/2"
+      },
+      {
+       "key": "A",
+       "label": "Sunderland win",
+       "p": 0.2566,
+       "fair_odds": "≈3/1"
+      }
+     ],
+     "method": "Frozen Dixon-Coles v1",
+     "training_matches": 900,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-10",
+        "opponent": "Tottenham",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-25",
+        "opponent": "Bournemouth",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Aston Villa",
+        "gf": 4,
+        "ga": 4,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Brentford",
+        "gf": 0,
+        "ga": 4,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Coventry",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-18",
+        "opponent": "Bournemouth",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Coventry",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Aston Villa",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-02",
+        "opponent": "Liverpool",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Newcastle",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 45,
+      "away": 27
+     },
+     "league_p": [
+      0.4178,
+      0.2656,
+      0.3167
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5122,
+      "fair_odds": "≈10/11",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7705,
+        "fair_odds": "≈3/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2295,
+        "fair_odds": "≈100/30"
+       },
+       "model_p": 0.7043,
+       "league_p": 0.7989
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5122,
+        "fair_odds": "≈10/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4878,
+        "fair_odds": "≈11/10"
+       },
+       "model_p": 0.4317,
+       "league_p": 0.5467
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2861,
+        "fair_odds": "≈5/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7139,
+        "fair_odds": "≈2/5"
+       },
+       "model_p": 0.2224,
+       "league_p": 0.3133
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.83,
+      "expected_goals": [
+       1.4,
+       1.0
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.4 goals for Man United and 1.0 for Sunderland.",
+      "Premier League matches average 2.83 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches)."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5379,
+      "fair_odds": "≈5/6"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5379,
+       "fair_odds": "≈5/6"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4621,
+       "fair_odds": "≈6/5"
+      }
+     ],
+     "model_p": 0.4888,
+     "league_p": 0.5589,
+     "explanation": [
+      "Both teams scored in 56% of Premier League matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.5607,
+      "fair_odds": "≈4/5",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6665,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3335,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.6672,
+       "league_p": 0.6663
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5607,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4393,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5421,
+       "league_p": 0.5687
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.443,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.557,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.417,
+       "league_p": 0.4542
+      }
+     ],
+     "inputs": {
+      "venue_expected": 10.0,
+      "league_mean": 10.08,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.0 (last 10 Man United home games, last 10 Sunderland away games).",
+      "Premier League average: 10.1 per match; 57% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.5421,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5866,
+      "fair_odds": "≈8/11",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7527,
+        "fair_odds": "≈1/3"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2473,
+        "fair_odds": "≈3/1"
+       },
+       "model_p": 0.8026,
+       "league_p": 0.7313
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5866,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4134,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.6228,
+       "league_p": 0.5711
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.3853,
+        "fair_odds": "≈13/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.6147,
+        "fair_odds": "≈8/13"
+       },
+       "model_p": 0.4296,
+       "league_p": 0.3663
+      }
+     ],
+     "inputs": {
+      "venue_expected": 4.3,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 4.3 (last 10 Man United home games, last 10 Sunderland away games).",
+      "Premier League average: 3.9 per match; 57% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.5535,
+      "fair_odds": "≈4/5",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6796,
+        "fair_odds": "≈4/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3204,
+        "fair_odds": "≈9/4"
+       },
+       "model_p": 0.7752,
+       "league_p": 0.6386
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.5535,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.4465,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.6615,
+       "league_p": 0.5072
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.4264,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.5736,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.5358,
+       "league_p": 0.3795
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.95,
+      "league_mean": 8.74,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 9.9 (last 10 Man United home games, last 10 Sunderland away games).",
+      "Premier League average: 8.7 per match; 51% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "cards",
+     "key": "over",
+     "line": 3.5,
+     "label": "Over 3.5",
+     "p": 0.5866,
+     "credible_p": 0.5859,
+     "n": 409,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 409 backtest matches",
+     "lower_bound": 0.5458
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PL-2627-newcastle-v-nottm-forest": {
+   "match_id": "PL-2627-newcastle-v-nottm-forest",
+   "record_id": "PL-2627-newcastle-v-nottm-forest#r1",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Newcastle",
+    "away": "Nott'm Forest",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "T1",
+     "model_version": "dixon-coles-v1-forward-frozen",
+     "evidence": {
+      "status": "validated",
+      "strength": "moderate",
+      "summary": "Backtest of 409 matches: Brier 0.622 vs 0.660 for league averages; well calibrated between 50% and 70%."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Newcastle win",
+      "p": 0.4342,
+      "fair_odds": "≈5/4"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Newcastle win",
+       "p": 0.4342,
+       "fair_odds": "≈5/4"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2785,
+       "fair_odds": "≈5/2"
+      },
+      {
+       "key": "A",
+       "label": "Nott'm Forest win",
+       "p": 0.2872,
+       "fair_odds": "≈5/2"
+      }
+     ],
+     "method": "Frozen Dixon-Coles v1",
+     "training_matches": 900,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-17",
+        "opponent": "Aston Villa",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-02",
+        "opponent": "Everton",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Arsenal",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-02",
+        "opponent": "Man United",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Sunderland",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-11",
+        "opponent": "Crystal Palace",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-23",
+        "opponent": "Ipswich",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Brentford",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Bournemouth",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-02",
+        "opponent": "Hull",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 46,
+      "away": 45
+     },
+     "league_p": [
+      0.4178,
+      0.2656,
+      0.3167
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.532,
+      "fair_odds": "≈10/11",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7861,
+        "fair_odds": "≈2/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2139,
+        "fair_odds": "≈7/2"
+       },
+       "model_p": 0.7561,
+       "league_p": 0.7989
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.532,
+        "fair_odds": "≈10/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.468,
+        "fair_odds": "≈11/10"
+       },
+       "model_p": 0.4978,
+       "league_p": 0.5467
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3028,
+        "fair_odds": "≈9/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6972,
+        "fair_odds": "≈4/9"
+       },
+       "model_p": 0.2783,
+       "league_p": 0.3133
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.83,
+      "expected_goals": [
+       1.49,
+       1.17
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.5 goals for Newcastle and 1.2 for Nott'm Forest.",
+      "Premier League matches average 2.83 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches)."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5552,
+      "fair_odds": "≈4/5"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5552,
+       "fair_odds": "≈4/5"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4448,
+       "fair_odds": "≈5/4"
+      }
+     ],
+     "model_p": 0.5465,
+     "league_p": 0.5589,
+     "explanation": [
+      "Both teams scored in 56% of Premier League matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.5569,
+      "fair_odds": "≈4/5",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6631,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3369,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.6558,
+       "league_p": 0.6663
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5569,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4431,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5295,
+       "league_p": 0.5687
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4393,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5607,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.4045,
+       "league_p": 0.4542
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.9,
+      "league_mean": 10.08,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 9.9 (last 10 Newcastle home games, last 10 Nott'm Forest away games).",
+      "Premier League average: 10.1 per match; 57% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.5295,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.6264,
+      "fair_odds": "≈8/13",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7782,
+        "fair_odds": "≈2/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2218,
+        "fair_odds": "≈7/2"
+       },
+       "model_p": 0.8874,
+       "league_p": 0.7313
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.6264,
+        "fair_odds": "≈8/13"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.3736,
+        "fair_odds": "≈13/8"
+       },
+       "model_p": 0.7554,
+       "league_p": 0.5711
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.432,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.568,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.5854,
+       "league_p": 0.3663
+      }
+     ],
+     "inputs": {
+      "venue_expected": 5.15,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 5.2 (last 10 Newcastle home games, last 10 Nott'm Forest away games).",
+      "Premier League average: 3.9 per match; 57% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.5569,
+      "fair_odds": "≈4/5",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6823,
+        "fair_odds": "≈4/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3177,
+        "fair_odds": "≈9/4"
+       },
+       "model_p": 0.7842,
+       "league_p": 0.6386
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.5569,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.4431,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.6728,
+       "league_p": 0.5072
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.4302,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.5698,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.5483,
+       "league_p": 0.3795
+      }
+     ],
+     "inputs": {
+      "venue_expected": 10.05,
+      "league_mean": 8.74,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.1 (last 10 Newcastle home games, last 10 Nott'm Forest away games).",
+      "Premier League average: 8.7 per match; 51% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "cards",
+     "key": "over",
+     "line": 3.5,
+     "label": "Over 3.5",
+     "p": 0.6264,
+     "credible_p": 0.6238,
+     "n": 409,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 409 backtest matches",
+     "lower_bound": 0.5844
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PL-2627-aston-villa-v-liverpool": {
+   "match_id": "PL-2627-aston-villa-v-liverpool",
+   "record_id": "PL-2627-aston-villa-v-liverpool#r1",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "kickoff_utc": "2026-12-30T20:15:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "T1",
+     "model_version": "dixon-coles-v1-forward-frozen",
+     "evidence": {
+      "status": "validated",
+      "strength": "moderate",
+      "summary": "Backtest of 409 matches: Brier 0.622 vs 0.660 for league averages; well calibrated between 50% and 70%."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Liverpool win",
+      "p": 0.433,
+      "fair_odds": "≈5/4"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Aston Villa win",
+       "p": 0.3113,
+       "fair_odds": "≈9/4"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2557,
+       "fair_odds": "≈3/1"
+      },
+      {
+       "key": "A",
+       "label": "Liverpool win",
+       "p": 0.433,
+       "fair_odds": "≈5/4"
+      }
+     ],
+     "method": "Frozen Dixon-Coles v1",
+     "training_matches": 900,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-24",
+        "opponent": "Man City",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Fulham",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Sunderland",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-02",
+        "opponent": "Everton",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Crystal Palace",
+        "gf": 3,
+        "ga": 3,
+        "res": "D"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-09-20",
+        "opponent": "Bournemouth",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-17",
+        "opponent": "Brentford",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Crystal Palace",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-29",
+        "opponent": "Everton",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Chelsea",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 46,
+      "away": 45
+     },
+     "league_p": [
+      0.4178,
+      0.2656,
+      0.3167
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5622,
+      "fair_odds": "≈4/5",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8067,
+        "fair_odds": "≈1/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1933,
+        "fair_odds": "≈4/1"
+       },
+       "model_p": 0.8249,
+       "league_p": 0.7989
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5622,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4378,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5985,
+       "league_p": 0.5467
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3318,
+        "fair_odds": "≈2/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6682,
+        "fair_odds": "≈1/2"
+       },
+       "model_p": 0.3748,
+       "league_p": 0.3133
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.83,
+      "expected_goals": [
+       1.41,
+       1.69
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.4 goals for Aston Villa and 1.7 for Liverpool.",
+      "Premier League matches average 2.83 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches)."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.579,
+      "fair_odds": "≈8/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.579,
+       "fair_odds": "≈8/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.421,
+       "fair_odds": "≈11/8"
+      }
+     ],
+     "model_p": 0.6259,
+     "league_p": 0.5589,
+     "explanation": [
+      "Both teams scored in 56% of Premier League matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.5317,
+      "fair_odds": "≈10/11",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6394,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3606,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": 0.5768,
+       "league_p": 0.6663
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5317,
+        "fair_odds": "≈10/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4683,
+        "fair_odds": "≈11/10"
+       },
+       "model_p": 0.4455,
+       "league_p": 0.5687
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4152,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5848,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.324,
+       "league_p": 0.4542
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.25,
+      "league_mean": 10.08,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 9.2 (last 10 Aston Villa home games, last 10 Liverpool away games).",
+      "Premier League average: 10.1 per match; 57% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.4455,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.6115,
+      "fair_odds": "≈8/13",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7692,
+        "fair_odds": "≈3/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2308,
+        "fair_odds": "≈100/30"
+       },
+       "model_p": 0.8575,
+       "league_p": 0.7313
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.6115,
+        "fair_odds": "≈8/13"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.3885,
+        "fair_odds": "≈13/8"
+       },
+       "model_p": 0.7058,
+       "league_p": 0.5711
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.4135,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.5865,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.5237,
+       "league_p": 0.3663
+      }
+     ],
+     "inputs": {
+      "venue_expected": 4.8,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 4.8 (last 10 Aston Villa home games, last 10 Liverpool away games).",
+      "Premier League average: 3.9 per match; 57% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.5357,
+      "fair_odds": "≈5/6",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6648,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3352,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.7261,
+       "league_p": 0.6386
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.5357,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.4643,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.602,
+       "league_p": 0.5072
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.4072,
+        "fair_odds": "≈6/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.5928,
+        "fair_odds": "≈4/6"
+       },
+       "model_p": 0.4717,
+       "league_p": 0.3795
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.45,
+      "league_mean": 8.74,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 9.4 (last 10 Aston Villa home games, last 10 Liverpool away games).",
+      "Premier League average: 8.7 per match; 51% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "cards",
+     "key": "over",
+     "line": 3.5,
+     "label": "Over 3.5",
+     "p": 0.6115,
+     "credible_p": 0.6096,
+     "n": 409,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 409 backtest matches",
+     "lower_bound": 0.5699
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PL-2627-ipswich-v-chelsea": {
+   "match_id": "PL-2627-ipswich-v-chelsea",
+   "record_id": "PL-2627-ipswich-v-chelsea#r1",
+   "published_at": "2026-12-09T21:40:54.873538+00:00",
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "kickoff_utc": "2026-12-30T20:15:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [
+    "Ipswich"
+   ],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "T1",
+     "model_version": "dixon-coles-v1-forward-frozen",
+     "evidence": {
+      "status": "validated",
+      "strength": "moderate",
+      "summary": "Backtest of 409 matches: Brier 0.622 vs 0.660 for league averages; well calibrated between 50% and 70%."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Chelsea win",
+      "p": 0.6438,
+      "fair_odds": "≈4/7"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Ipswich win",
+       "p": 0.1534,
+       "fair_odds": "≈11/2"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2027,
+       "fair_odds": "≈4/1"
+      },
+      {
+       "key": "A",
+       "label": "Chelsea win",
+       "p": 0.6438,
+       "fair_odds": "≈4/7"
+      }
+     ],
+     "method": "Frozen Dixon-Coles v1",
+     "training_matches": 900,
+     "form": {
+      "home": [
+       {
+        "date": "2026-09-04",
+        "opponent": "Liverpool",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-10",
+        "opponent": "Fulham",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-23",
+        "opponent": "Nott'm Forest",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Bournemouth",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Aston Villa",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-09-06",
+        "opponent": "Arsenal",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-18",
+        "opponent": "Brentford",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-17",
+        "opponent": "Everton",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Sunderland",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-27",
+        "opponent": "Nott'm Forest",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 25,
+      "away": 44
+     },
+     "league_p": [
+      0.4178,
+      0.2656,
+      0.3167
+     ],
+     "pooled_matches": {
+      "home": 45,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5786,
+      "fair_odds": "≈8/11",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8162,
+        "fair_odds": "≈2/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1838,
+        "fair_odds": "≈9/2"
+       },
+       "model_p": 0.8566,
+       "league_p": 0.7989
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5786,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4214,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.653,
+       "league_p": 0.5467
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3494,
+        "fair_odds": "≈15/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6506,
+        "fair_odds": "≈8/15"
+       },
+       "model_p": 0.4335,
+       "league_p": 0.3133
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.83,
+      "expected_goals": [
+       1.06,
+       2.3
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.1 goals for Ipswich and 2.3 for Chelsea.",
+      "Premier League matches average 2.83 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches)."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5701,
+      "fair_odds": "≈8/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5701,
+       "fair_odds": "≈8/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4299,
+       "fair_odds": "≈11/8"
+      }
+     ],
+     "model_p": 0.5962,
+     "league_p": 0.5589,
+     "explanation": [
+      "Both teams scored in 56% of Premier League matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Premier League rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.555,
+      "fair_odds": "≈4/5",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6614,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3386,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.65,
+       "league_p": 0.6663
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.555,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.445,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5232,
+       "league_p": 0.5687
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4374,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5626,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.3982,
+       "league_p": 0.4542
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.85,
+      "league_mean": 10.08,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 9.8 (last 10 Ipswich home games, last 10 Chelsea away games).",
+      "Premier League average: 10.1 per match; 57% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.5232,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5608,
+      "fair_odds": "≈4/5",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7337,
+        "fair_odds": "≈4/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2663,
+        "fair_odds": "≈11/4"
+       },
+       "model_p": 0.7391,
+       "league_p": 0.7313
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5608,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4392,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5367,
+       "league_p": 0.5711
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.359,
+        "fair_odds": "≈7/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.641,
+        "fair_odds": "≈4/7"
+       },
+       "model_p": 0.3419,
+       "league_p": 0.3663
+      }
+     ],
+     "inputs": {
+      "venue_expected": 3.85,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 3.9 (last 10 Ipswich home games, last 10 Chelsea away games).",
+      "Premier League average: 3.9 per match; 57% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.5412,
+      "fair_odds": "≈5/6",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6695,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3305,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.7416,
+       "league_p": 0.6386
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.5412,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.4588,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.6204,
+       "league_p": 0.5072
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.413,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.587,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.4911,
+       "league_p": 0.3795
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.6,
+      "league_mean": 8.74,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 9.6 (last 10 Ipswich home games, last 10 Chelsea away games).",
+      "Premier League average: 8.7 per match; 51% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Premier League rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "goals",
+     "key": "over",
+     "line": 2.5,
+     "label": "Over 2.5",
+     "p": 0.5786,
+     "credible_p": 0.5771,
+     "n": 409,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 409 backtest matches",
+     "lower_bound": 0.5369
     },
     "best_value": {
      "decision": "no_bet",
