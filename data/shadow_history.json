@@ -47959,6 +47959,63 @@
    ],
    "origin": "shadow",
    "sha256": "8fb0759559c48c390ffd88def307e40d8e318fc3da90361e5fa03b9ac31383db"
+  },
+  {
+   "record_id": "PL-2627-leeds-v-everton#r1",
+   "match_id": "PL-2627-leeds-v-everton",
+   "revision": 1,
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Leeds",
+    "away": "Everton",
+    "kickoff_utc": "2027-01-01T20:00:00Z"
+   },
+   "published_at": "2026-12-11T23:55:39.871295+00:00",
+   "inputs_fingerprint": "1c0894453d9f07c7",
+   "markets": {
+    "result": {
+     "model_version": "dc-decay-epl-v1-shadow",
+     "evidence": {
+      "status": "shadow",
+      "strength": "none"
+     },
+     "pick": {
+      "key": "H",
+      "label": "Leeds win",
+      "p": 0.4504,
+      "fair_odds": "≈6/5"
+     },
+     "tier": "shadow",
+     "selections": [
+      {
+       "key": "H",
+       "label": "Leeds win",
+       "p": 0.4504,
+       "fair_odds": "≈6/5"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.3056,
+       "fair_odds": "≈9/4"
+      },
+      {
+       "key": "A",
+       "label": "Everton win",
+       "p": 0.244,
+       "fair_odds": "≈3/1"
+      }
+     ]
+    }
+   },
+   "sources": [
+    "football-data.org",
+    "openligadb",
+    "openfootball"
+   ],
+   "origin": "shadow",
+   "sha256": "9e3a7df0e86a3ad11988e77dd7a31f9484057883e288ad44dbff3d04b0a189c6"
   }
  ]
 }
