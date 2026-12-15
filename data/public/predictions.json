@@ -1,1473 +1,8 @@
 {
- "generated_at": "2026-12-14T10:13:15.729583+00:00",
+ "generated_at": "2026-12-15T07:56:53.444009+00:00",
  "horizon_days": 21,
  "model_version": "dc-public-v1",
  "predictions": {
-  "SA-2627-atalanta-v-genoa": {
-   "match_id": "SA-2627-atalanta-v-genoa",
-   "record_id": "PUB-SA-2627-atalanta-v-genoa#r34",
-   "published_at": "2026-12-14T10:13:15.729583+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "SA",
-    "season": "2627",
-    "home": "Atalanta",
-    "away": "Genoa",
-    "kickoff_utc": "2026-12-14T17:30:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-13T14:00:00Z",
-      "to": "2026-12-14T17:30:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 371 Serie A matches (2025-26): Brier 0.593 against 0.660 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Atalanta win",
-      "p": 0.5742,
-      "fair_odds": "≈8/11"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Atalanta win",
-       "p": 0.5742,
-       "fair_odds": "≈8/11"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.23,
-       "fair_odds": "≈100/30"
-      },
-      {
-       "key": "A",
-       "label": "Genoa win",
-       "p": 0.1958,
-       "fair_odds": "≈4/1"
-      }
-     ],
-     "method": "Serie A Dixon-Coles fitted on Serie A results only",
-     "training_matches": 1288,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-12",
-        "opponent": "Cagliari",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-12",
-        "opponent": "Venezia",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-25",
-        "opponent": "Frosinone",
-        "gf": 4,
-        "ga": 4,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-02",
-        "opponent": "Parma",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Inter",
-        "gf": 4,
-        "ga": 4,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-20",
-        "opponent": "Parma",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Roma",
-        "gf": 0,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-01",
-        "opponent": "Lecce",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Sassuolo",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "Inter",
-        "gf": 0,
-        "ga": 4,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 64,
-      "away": 63
-     },
-     "league_p": [
-      0.4107,
-      0.2702,
-      0.3191
-     ],
-     "pooled_matches": {
-      "home": 42,
-      "away": 42
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.249 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5024,
-      "fair_odds": "≈Evens",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7437,
-        "fair_odds": "≈1/3"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2563,
-        "fair_odds": "≈3/1"
-       },
-       "model_p": 0.7563,
-       "league_p": 0.7384
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4976,
-        "fair_odds": "≈Evens"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5024,
-        "fair_odds": "≈Evens"
-       },
-       "model_p": 0.5136,
-       "league_p": 0.4907
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2676,
-        "fair_odds": "≈11/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7324,
-        "fair_odds": "≈4/11"
-       },
-       "model_p": 0.2925,
-       "league_p": 0.257
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.59,
-      "expected_goals": [
-       1.79,
-       0.94
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.8 goals for Atalanta and 0.9 for Genoa.",
-      "Serie A matches average 2.59 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5038,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5038,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4962,
-       "fair_odds": "≈Evens"
-      }
-     ],
-     "model_p": 0.5072,
-     "league_p": 0.5023,
-     "explanation": [
-      "Both teams scored in 50% of Serie A matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "H",
-     "label": "Atalanta win",
-     "p": 0.5742,
-     "credible_p": 0.5658,
-     "n": 371,
-     "status": "provisional",
-     "strength": "moderate",
-     "basis": "Serie A model, 371 backtest matches (2025-26)",
-     "lower_bound": 0.5235
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "SA-2627-juventus-v-monza": {
-   "match_id": "SA-2627-juventus-v-monza",
-   "record_id": "PUB-SA-2627-juventus-v-monza#r34",
-   "published_at": "2026-12-14T10:13:15.729583+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "SA",
-    "season": "2627",
-    "home": "Juventus",
-    "away": "Monza",
-    "kickoff_utc": "2026-12-14T19:45:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-13T14:00:00Z",
-      "to": "2026-12-14T19:45:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 371 Serie A matches (2025-26): Brier 0.593 against 0.660 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Juventus win",
-      "p": 0.7069,
-      "fair_odds": "≈2/5"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Juventus win",
-       "p": 0.7069,
-       "fair_odds": "≈2/5"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.1763,
-       "fair_odds": "≈9/2"
-      },
-      {
-       "key": "A",
-       "label": "Monza win",
-       "p": 0.1168,
-       "fair_odds": "≈15/2"
-      }
-     ],
-     "method": "Serie A Dixon-Coles fitted on Serie A results only",
-     "training_matches": 1288,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-20",
-        "opponent": "Atalanta",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-18",
-        "opponent": "Lazio",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-01",
-        "opponent": "Napoli",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Venezia",
-        "gf": 4,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-12-06",
-        "opponent": "Udinese",
-        "gf": 4,
-        "ga": 0,
-        "res": "W"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-13",
-        "opponent": "Lecce",
-        "gf": 2,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-11",
-        "opponent": "Lazio",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-23",
-        "opponent": "Torino",
-        "gf": 2,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Bologna",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-29",
-        "opponent": "Roma",
-        "gf": 0,
-        "ga": 4,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 64,
-      "away": 45
-     },
-     "league_p": [
-      0.4107,
-      0.2702,
-      0.3191
-     ],
-     "pooled_matches": {
-      "home": 41,
-      "away": 14
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.249 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.5224,
-      "fair_odds": "≈10/11",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7609,
-        "fair_odds": "≈3/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2391,
-        "fair_odds": "≈100/30"
-       },
-       "model_p": 0.8135,
-       "league_p": 0.7384
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.5224,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.4776,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.5965,
-       "league_p": 0.4907
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2917,
-        "fair_odds": "≈5/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7083,
-        "fair_odds": "≈2/5"
-       },
-       "model_p": 0.3728,
-       "league_p": 0.257
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.59,
-      "expected_goals": [
-       2.28,
-       0.81
-      ]
-     },
-     "explanation": [
-      "The score model expects about 2.3 goals for Juventus and 0.8 for Monza.",
-      "Serie A matches average 2.59 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5007,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5007,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4993,
-       "fair_odds": "≈Evens"
-      }
-     ],
-     "model_p": 0.497,
-     "league_p": 0.5023,
-     "explanation": [
-      "Both teams scored in 50% of Serie A matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "H",
-     "label": "Juventus win",
-     "p": 0.7069,
-     "credible_p": 0.6917,
-     "n": 371,
-     "status": "provisional",
-     "strength": "moderate",
-     "basis": "Serie A model, 371 backtest matches (2025-26)",
-     "lower_bound": 0.6523
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "PD-2627-espanyol-v-celta-vigo": {
-   "match_id": "PD-2627-espanyol-v-celta-vigo",
-   "record_id": "PUB-PD-2627-espanyol-v-celta-vigo#r36",
-   "published_at": "2026-12-14T10:13:15.729583+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "PD",
-    "season": "2627",
-    "home": "Espanyol",
-    "away": "Celta Vigo",
-    "kickoff_utc": "2026-12-14T20:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-13T14:00:00Z",
-      "to": "2026-12-13T00:00:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     },
-     {
-      "from": "2026-12-13T00:00:00Z",
-      "to": "2026-12-14T20:00:00Z",
-      "seen_at": "2026-11-23T20:31:51.743003+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 372 La Liga matches (2025-26): Brier 0.585 against 0.633 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Espanyol win",
-      "p": 0.3697,
-      "fair_odds": "≈7/4"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Espanyol win",
-       "p": 0.3697,
-       "fair_odds": "≈7/4"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.3054,
-       "fair_odds": "≈9/4"
-      },
-      {
-       "key": "A",
-       "label": "Celta Vigo win",
-       "p": 0.3248,
-       "fair_odds": "≈2/1"
-      }
-     ],
-     "method": "La Liga Dixon-Coles fitted on La Liga results only",
-     "training_matches": 1301,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-06",
-        "opponent": "Sevilla",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-09-18",
-        "opponent": "Elche",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Atletico Madrid",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Deportivo La Coruna",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-30",
-        "opponent": "Getafe",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-07",
-        "opponent": "Getafe",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-11",
-        "opponent": "Elche",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Rayo Vallecano",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Real Madrid",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-12-05",
-        "opponent": "Barcelona",
-        "gf": 1,
-        "ga": 4,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 45,
-      "away": 64
-     },
-     "league_p": [
-      0.452,
-      0.2606,
-      0.2875
-     ],
-     "pooled_matches": {
-      "home": 41,
-      "away": 42
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5413,
-      "fair_odds": "≈5/6",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7172,
-        "fair_odds": "≈2/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2828,
-        "fair_odds": "≈5/2"
-       },
-       "model_p": 0.651,
-       "league_p": 0.7456
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4587,
-        "fair_odds": "≈6/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5413,
-        "fair_odds": "≈5/6"
-       },
-       "model_p": 0.3757,
-       "league_p": 0.4942
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2411,
-        "fair_odds": "≈3/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7589,
-        "fair_odds": "≈1/3"
-       },
-       "model_p": 0.1795,
-       "league_p": 0.2675
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.7,
-      "expected_goals": [
-       1.14,
-       1.05
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.1 goals for Espanyol and 1.1 for Celta Vigo.",
-      "La Liga matches average 2.70 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5127,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5127,
-       "fair_odds": "≈10/11"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4873,
-       "fair_odds": "≈11/10"
-      }
-     ],
-     "model_p": 0.4501,
-     "league_p": 0.5396,
-     "explanation": [
-      "Both teams scored in 54% of La Liga matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "goals",
-     "key": "under",
-     "line": 2.5,
-     "label": "Under 2.5",
-     "p": 0.5413,
-     "credible_p": 0.5395,
-     "n": 380,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 380 La Liga backtest matches",
-     "lower_bound": 0.4974
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "PL-2627-hull-v-tottenham": {
-   "match_id": "PL-2627-hull-v-tottenham",
-   "record_id": "PUB-PL-2627-hull-v-tottenham#r34",
-   "published_at": "2026-12-14T10:13:15.729583+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "PL",
-    "season": "2627",
-    "home": "Hull",
-    "away": "Tottenham",
-    "kickoff_utc": "2026-12-14T20:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 372 Premier League matches (2025-26): Brier 0.618 against 0.659 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Hull win",
-      "p": 0.5069,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Hull win",
-       "p": 0.5069,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.2874,
-       "fair_odds": "≈5/2"
-      },
-      {
-       "key": "A",
-       "label": "Tottenham win",
-       "p": 0.2057,
-       "fair_odds": "≈4/1"
-      }
-     ],
-     "method": "Premier League Dixon-Coles fitted on Premier League results only",
-     "training_matches": 1288,
-     "form": {
-      "home": [
-       {
-        "date": "2026-10-11",
-        "opponent": "Everton",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-25",
-        "opponent": "Brentford",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Ipswich",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Brighton",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-12-02",
-        "opponent": "Nott'm Forest",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-05",
-        "opponent": "Nott'm Forest",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-10",
-        "opponent": "Man United",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Chelsea",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Leeds",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-29",
-        "opponent": "Sunderland",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 7,
-      "away": 63
-     },
-     "league_p": [
-      0.4301,
-      0.2508,
-      0.3191
-     ],
-     "pooled_matches": {
-      "home": 14,
-      "away": 41
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Premier League backtest (380 matches, 2025-26): Brier 0.248 against 0.250 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.5283,
-      "fair_odds": "≈10/11",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7789,
-        "fair_odds": "≈2/7"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2211,
-        "fair_odds": "≈7/2"
-       },
-       "model_p": 0.6887,
-       "league_p": 0.8175
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.5283,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.4717,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.4131,
-       "league_p": 0.5776
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.3074,
-        "fair_odds": "≈9/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.6926,
-        "fair_odds": "≈4/9"
-       },
-       "model_p": 0.2077,
-       "league_p": 0.3502
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.97,
-      "expected_goals": [
-       1.48,
-       0.85
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.5 goals for Hull and 0.8 for Tottenham.",
-      "Premier League matches average 2.97 goals; 58% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Premier League rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Premier League backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5394,
-      "fair_odds": "≈5/6"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5394,
-       "fair_odds": "≈5/6"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4606,
-       "fair_odds": "≈6/5"
-      }
-     ],
-     "model_p": 0.4555,
-     "league_p": 0.5753,
-     "explanation": [
-      "Both teams scored in 58% of Premier League matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Premier League rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "btts",
-     "key": "yes",
-     "label": "Yes",
-     "p": 0.5394,
-     "credible_p": 0.5412,
-     "n": 380,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 380 Premier League backtest matches",
-     "lower_bound": 0.4992
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "P1-2627-benfica-v-sc-braga": {
-   "match_id": "P1-2627-benfica-v-sc-braga",
-   "record_id": "PUB-P1-2627-benfica-v-sc-braga#r34",
-   "published_at": "2026-12-14T10:13:15.729583+00:00",
-   "derivation": "public-derived",
-   "fixture": {
-    "competition": "P1",
-    "season": "2627",
-    "home": "Benfica",
-    "away": "SC Braga",
-    "kickoff_utc": "2026-12-14T20:15:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-13T15:00:00Z",
-      "to": "2026-12-14T20:15:00Z",
-      "seen_at": "2026-11-08T06:40:44.055440+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 280 Primeira Liga matches (2025-26): Brier 0.532 against 0.643 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Benfica win",
-      "p": 0.6547,
-      "fair_odds": "≈8/15"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Benfica win",
-       "p": 0.6547,
-       "fair_odds": "≈8/15"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.1723,
-       "fair_odds": "≈5/1"
-      },
-      {
-       "key": "A",
-       "label": "SC Braga win",
-       "p": 0.1729,
-       "fair_odds": "≈5/1"
-      }
-     ],
-     "method": "Primeira Liga Dixon-Coles fitted on Primeira Liga results only",
-     "training_matches": 1023,
-     "form": {
-      "home": [
-       {
-        "date": "2026-08-31",
-        "opponent": "Estoril",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-09-13",
-        "opponent": "Gil Vicente",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-11",
-        "opponent": "Vitoria Guimaraes",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-02",
-        "opponent": "Alverca",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-30",
-        "opponent": "Famalicao",
-        "gf": 4,
-        "ga": 0,
-        "res": "W"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-10",
-        "opponent": "Estrela Amadora",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-09-20",
-        "opponent": "Santa Clara",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-25",
-        "opponent": "Nacional",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-08",
-        "opponent": "Rio Ave",
-        "gf": 1,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-30",
-        "opponent": "Casa Pia",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 57,
-      "away": 58
-     },
-     "league_p": [
-      0.4321,
-      0.2385,
-      0.3294
-     ],
-     "pooled_matches": {
-      "home": 36,
-      "away": 37
-     },
-     "derivation": "public-derived"
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.243 against 0.246 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.5577,
-      "fair_odds": "≈4/5",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7715,
-        "fair_odds": "≈3/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2285,
-        "fair_odds": "≈100/30"
-       },
-       "model_p": 0.8017,
-       "league_p": 0.7586
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.5577,
-        "fair_odds": "≈4/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.4423,
-        "fair_odds": "≈5/4"
-       },
-       "model_p": 0.5978,
-       "league_p": 0.5406
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.3305,
-        "fair_odds": "≈2/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.6695,
-        "fair_odds": "≈1/2"
-       },
-       "model_p": 0.3741,
-       "league_p": 0.3118
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.76,
-      "expected_goals": [
-       2.13,
-       0.96
-      ]
-     },
-     "explanation": [
-      "The score model expects about 2.1 goals for Benfica and 1.0 for SC Braga.",
-      "Primeira Liga matches average 2.76 goals; 54% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Primeira Liga rate for each line",
-     "derivation": "public-derived"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "dc-public-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.249 against 0.250 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5168,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5168,
-       "fair_odds": "≈10/11"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4832,
-       "fair_odds": "≈11/10"
-      }
-     ],
-     "model_p": 0.5319,
-     "league_p": 0.5103,
-     "explanation": [
-      "Both teams scored in 51% of Primeira Liga matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Primeira Liga rate",
-     "derivation": "public-derived"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "H",
-     "label": "Benfica win",
-     "p": 0.6547,
-     "credible_p": 0.6399,
-     "n": 280,
-     "status": "provisional",
-     "strength": "moderate",
-     "basis": "Primeira Liga model, 280 backtest matches (2025-26)",
-     "lower_bound": 0.5927
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
   "ECL-2627-ajax-v-getafe": {
    "match_id": "ECL-2627-ajax-v-getafe",
    "record_id": "PUB-ECL-2627-ajax-v-getafe#r28",
@@ -6694,7 +5229,7 @@
      ],
      "pooled_matches": {
       "home": 15,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -7572,7 +6107,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -8433,8 +6968,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 42,
-      "away": 43
+      "home": 41,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -10173,7 +8708,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      },
      "derivation": "public-derived"
@@ -10471,7 +9006,7 @@
       0.3227
      ],
      "pooled_matches": {
-      "home": 38,
+      "home": 37,
       "away": 13
      },
      "derivation": "public-derived"
@@ -11070,7 +9605,7 @@
      ],
      "pooled_matches": {
       "home": 37,
-      "away": 38
+      "away": 37
      },
      "derivation": "public-derived"
     },
@@ -11368,7 +9903,7 @@
       0.3227
      ],
      "pooled_matches": {
-      "home": 38,
+      "home": 37,
       "away": 37
      },
      "derivation": "public-derived"
@@ -11656,7 +10191,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 42,
+      "home": 41,
       "away": 15
      },
      "derivation": "public-derived"
@@ -12518,7 +11053,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      },
      "derivation": "public-derived"
@@ -12805,7 +11340,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 14
      },
      "derivation": "public-derived"
@@ -14251,7 +12786,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      },
      "derivation": "public-derived"
@@ -14540,7 +13075,7 @@
      ],
      "pooled_matches": {
       "home": 36,
-      "away": 38
+      "away": 37
      },
      "derivation": "public-derived"
     },
@@ -15120,7 +13655,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      },
      "derivation": "public-derived"
@@ -16305,7 +14840,7 @@
      ],
      "pooled_matches": {
       "home": 36,
-      "away": 36
+      "away": 35
      },
      "derivation": "public-derived"
     },
@@ -16598,7 +15133,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      },
      "derivation": "public-derived"
@@ -16896,7 +15431,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 44,
+      "home": 43,
       "away": 43
      },
      "derivation": "public-derived"
@@ -17183,7 +15718,7 @@
       0.3174
      ],
      "pooled_matches": {
-      "home": 38,
+      "home": 37,
       "away": 36
      },
      "derivation": "public-derived"
@@ -17483,7 +16018,7 @@
      ],
      "pooled_matches": {
       "home": 36,
-      "away": 34
+      "away": 33
      },
      "derivation": "public-derived"
     },
@@ -17769,7 +16304,7 @@
       0.3174
      ],
      "pooled_matches": {
-      "home": 39,
+      "home": 38,
       "away": 15
      },
      "derivation": "public-derived"
@@ -18062,8 +16597,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -18360,7 +16895,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 16
      },
      "derivation": "public-derived"
@@ -18648,7 +17183,7 @@
      ],
      "pooled_matches": {
       "home": 16,
-      "away": 37
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -18935,7 +17470,7 @@
       0.3174
      ],
      "pooled_matches": {
-      "home": 38,
+      "home": 37,
       "away": 36
      },
      "derivation": "public-derived"
@@ -19223,7 +17758,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 15
      },
      "derivation": "public-derived"
@@ -19516,7 +18051,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      },
      "derivation": "public-derived"
@@ -19804,7 +18339,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -20675,8 +19210,8 @@
       0.3227
      ],
      "pooled_matches": {
-      "home": 38,
-      "away": 38
+      "home": 37,
+      "away": 37
      },
      "derivation": "public-derived"
     },
@@ -20974,7 +19509,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 42,
+      "home": 41,
       "away": 43
      },
      "derivation": "public-derived"
@@ -21272,8 +19807,8 @@
       0.3294
      ],
      "pooled_matches": {
-      "home": 37,
-      "away": 37
+      "home": 36,
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -21560,8 +20095,8 @@
       0.3174
      ],
      "pooled_matches": {
-      "home": 37,
-      "away": 37
+      "home": 36,
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -22440,8 +20975,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 42,
-      "away": 43
+      "home": 41,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -23036,7 +21571,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      },
      "derivation": "public-derived"
@@ -23335,7 +21870,7 @@
       0.3294
      ],
      "pooled_matches": {
-      "home": 35,
+      "home": 34,
       "away": 13
      },
      "derivation": "public-derived"
@@ -23922,7 +22457,7 @@
       0.3174
      ],
      "pooled_matches": {
-      "home": 39,
+      "home": 38,
       "away": 37
      },
      "derivation": "public-derived"
@@ -24215,8 +22750,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 42,
-      "away": 43
+      "home": 41,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -24514,7 +23049,7 @@
      ],
      "pooled_matches": {
       "home": 16,
-      "away": 44
+      "away": 43
      },
      "derivation": "public-derived"
     },
@@ -25110,7 +23645,7 @@
      ],
      "pooled_matches": {
       "home": 35,
-      "away": 36
+      "away": 35
      },
      "derivation": "public-derived"
     },
@@ -25407,8 +23942,8 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -25695,7 +24230,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -25992,8 +24527,8 @@
       0.3294
      ],
      "pooled_matches": {
-      "home": 36,
-      "away": 38
+      "home": 35,
+      "away": 37
      },
      "derivation": "public-derived"
     },
@@ -26290,7 +24825,7 @@
       0.3294
      ],
      "pooled_matches": {
-      "home": 37,
+      "home": 36,
       "away": 14
      },
      "derivation": "public-derived"
@@ -26875,8 +25410,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -28885,7 +27420,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -29172,7 +27707,7 @@
      ],
      "pooled_matches": {
       "home": 15,
-      "away": 42
+      "away": 41
      },
      "derivation": "public-derived"
     },
@@ -30897,7 +29432,7 @@
      ],
      "pooled_matches": {
       "home": 41,
-      "away": 42
+      "away": 41
      },
      "derivation": "public-derived"
     },
@@ -31758,7 +30293,7 @@
      ],
      "pooled_matches": {
       "home": 14,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -32044,8 +30579,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -32630,7 +31165,7 @@
      ],
      "pooled_matches": {
       "home": 35,
-      "away": 35
+      "away": 34
      },
      "derivation": "public-derived"
     },
@@ -32917,7 +31452,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -33203,7 +31738,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      },
      "derivation": "public-derived"
@@ -33502,7 +32037,7 @@
      ],
      "pooled_matches": {
       "home": 13,
-      "away": 37
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -33799,7 +32334,7 @@
       0.3294
      ],
      "pooled_matches": {
-      "home": 36,
+      "home": 35,
       "away": 36
      },
      "derivation": "public-derived"
@@ -34098,8 +32633,8 @@
       0.3294
      ],
      "pooled_matches": {
-      "home": 38,
-      "away": 37
+      "home": 37,
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -34683,8 +33218,8 @@
       0.3294
      ],
      "pooled_matches": {
-      "home": 34,
-      "away": 36
+      "home": 33,
+      "away": 35
      },
      "derivation": "public-derived"
     },
@@ -34972,7 +33507,7 @@
      ],
      "pooled_matches": {
       "home": 14,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -35259,7 +33794,7 @@
      ],
      "pooled_matches": {
       "home": 41,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -38424,7 +36959,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -39008,7 +37543,7 @@
       0.3294
      ],
      "pooled_matches": {
-      "home": 36,
+      "home": 35,
       "away": 37
      },
      "derivation": "public-derived"
@@ -39297,7 +37832,7 @@
      ],
      "pooled_matches": {
       "home": 15,
-      "away": 42
+      "away": 41
      },
      "derivation": "public-derived"
     },
@@ -39583,8 +38118,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 42
+      "home": 42,
+      "away": 41
      },
      "derivation": "public-derived"
     },
@@ -40444,8 +38979,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -40731,8 +39266,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -45184,7 +43719,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      },
      "derivation": "public-derived"
@@ -45478,7 +44013,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 42
+      "away": 41
      },
      "derivation": "public-derived"
     },
@@ -45764,7 +44299,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      },
      "derivation": "public-derived"
@@ -46063,7 +44598,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 43
      },
      "derivation": "public-derived"
@@ -46356,8 +44891,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -47223,8 +45758,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 42,
-      "away": 43
+      "home": 41,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -47510,7 +46045,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 15
      },
      "derivation": "public-derived"
@@ -47797,7 +46332,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      },
      "derivation": "public-derived"
@@ -48383,7 +46918,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -48968,7 +47503,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 15
      },
      "derivation": "public-derived"
@@ -49255,8 +47790,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 42,
-      "away": 43
+      "home": 41,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -50145,7 +48680,7 @@
      ],
      "pooled_matches": {
       "home": 41,
-      "away": 44
+      "away": 43
      },
      "derivation": "public-derived"
     },
@@ -50437,8 +48972,8 @@
       0.3247
      ],
      "pooled_matches": {
-      "home": 37,
-      "away": 37
+      "home": 36,
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -50731,7 +49266,7 @@
      ],
      "pooled_matches": {
       "home": 36,
-      "away": 37
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -51023,8 +49558,8 @@
       0.3247
      ],
      "pooled_matches": {
-      "home": 37,
-      "away": 37
+      "home": 36,
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -51907,8 +50442,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -52493,7 +51028,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -53073,7 +51608,7 @@
      ],
      "pooled_matches": {
       "home": 14,
-      "away": 37
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -53359,8 +51894,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 42
+      "home": 42,
+      "away": 41
      },
      "derivation": "public-derived"
     },
@@ -53657,8 +52192,8 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 44,
-      "away": 43
+      "home": 43,
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -53955,7 +52490,7 @@
       0.3294
      ],
      "pooled_matches": {
-      "home": 37,
+      "home": 36,
       "away": 14
      },
      "derivation": "public-derived"
@@ -54249,8 +52784,8 @@
       0.3247
      ],
      "pooled_matches": {
-      "home": 37,
-      "away": 37
+      "home": 36,
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -54834,7 +53369,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      },
      "derivation": "public-derived"
@@ -55128,7 +53663,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -55724,7 +54259,7 @@
      ],
      "pooled_matches": {
       "home": 16,
-      "away": 43
+      "away": 42
      },
      "derivation": "public-derived"
     },
@@ -56016,7 +54551,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      },
      "derivation": "public-derived"
@@ -56304,7 +54839,7 @@
      ],
      "pooled_matches": {
       "home": 36,
-      "away": 37
+      "away": 36
      },
      "derivation": "public-derived"
     },
@@ -56601,7 +55136,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 42,
+      "home": 41,
       "away": 16
      },
      "derivation": "public-derived"
@@ -57038,6 +55573,612 @@
      "strength": "moderate",
      "basis": "Primeira Liga model, 280 backtest matches (2025-26)",
      "lower_bound": 0.5126
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PD-2627-real-betis-v-alaves": {
+   "match_id": "PD-2627-real-betis-v-alaves",
+   "record_id": "PUB-PD-2627-real-betis-v-alaves#r1",
+   "published_at": "2026-12-15T07:56:53.444009+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "PD",
+    "season": "2627",
+    "home": "Real Betis",
+    "away": "Alaves",
+    "kickoff_utc": "2027-01-04T20:00:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2027-01-03T14:00:00Z",
+      "to": "2027-01-03T00:00:00Z",
+      "seen_at": "2026-10-26T17:03:38.162299+00:00"
+     },
+     {
+      "from": "2027-01-03T00:00:00Z",
+      "to": "2027-01-04T20:00:00Z",
+      "seen_at": "2026-12-06T03:28:51.717196+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 372 La Liga matches (2025-26): Brier 0.585 against 0.633 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Real Betis win",
+      "p": 0.5388,
+      "fair_odds": "≈5/6"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Real Betis win",
+       "p": 0.5388,
+       "fair_odds": "≈5/6"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2455,
+       "fair_odds": "≈3/1"
+      },
+      {
+       "key": "A",
+       "label": "Alaves win",
+       "p": 0.2157,
+       "fair_odds": "≈7/2"
+      }
+     ],
+     "method": "La Liga Dixon-Coles fitted on La Liga results only",
+     "training_matches": 1301,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-11",
+        "opponent": "Osasuna",
+        "gf": 5,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-17",
+        "opponent": "Barcelona",
+        "gf": 2,
+        "ga": 5,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Malaga",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Rayo Vallecano",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Racing Santander",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-18",
+        "opponent": "Celta Vigo",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Barcelona",
+        "gf": 1,
+        "ga": 6,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-06",
+        "opponent": "Sevilla",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Real Madrid",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Levante",
+        "gf": 3,
+        "ga": 3,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 65,
+      "away": 65
+     },
+     "league_p": [
+      0.452,
+      0.2606,
+      0.2875
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     },
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5057,
+      "fair_odds": "≈Evens",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7548,
+        "fair_odds": "≈1/3"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2452,
+        "fair_odds": "≈3/1"
+       },
+       "model_p": 0.7762,
+       "league_p": 0.7456
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5057,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4943,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.5325,
+       "league_p": 0.4942
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2802,
+        "fair_odds": "≈5/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7198,
+        "fair_odds": "≈2/5"
+       },
+       "model_p": 0.3099,
+       "league_p": 0.2675
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.7,
+      "expected_goals": [
+       1.77,
+       1.04
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.8 goals for Real Betis and 1.0 for Alaves.",
+      "La Liga matches average 2.70 goals; 49% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% La Liga rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5403,
+      "fair_odds": "≈5/6"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5403,
+       "fair_odds": "≈5/6"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4597,
+       "fair_odds": "≈6/5"
+      }
+     ],
+     "model_p": 0.542,
+     "league_p": 0.5396,
+     "explanation": [
+      "Both teams scored in 54% of La Liga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% La Liga rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "btts",
+     "key": "yes",
+     "label": "Yes",
+     "p": 0.5403,
+     "credible_p": 0.5403,
+     "n": 380,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 380 La Liga backtest matches",
+     "lower_bound": 0.4982
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "P1-2627-estoril-v-maritimo": {
+   "match_id": "P1-2627-estoril-v-maritimo",
+   "record_id": "PUB-P1-2627-estoril-v-maritimo#r1",
+   "published_at": "2026-12-15T07:56:53.444009+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "P1",
+    "season": "2627",
+    "home": "Estoril",
+    "away": "Maritimo",
+    "kickoff_utc": "2027-01-04T20:15:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2026-11-08T15:30:00Z",
+      "to": "2026-11-08T00:00:00Z",
+      "seen_at": "2026-11-08T06:40:44.055440+00:00"
+     },
+     {
+      "from": "2026-11-08T00:00:00Z",
+      "to": "2027-01-04T20:15:00Z",
+      "seen_at": "2026-11-11T18:02:45.219925+00:00"
+     },
+     {
+      "from": "2027-01-04T20:15:00Z",
+      "to": "2026-11-08T00:00:00Z",
+      "seen_at": "2026-11-12T00:59:59.572327+00:00"
+     },
+     {
+      "from": "2026-11-08T00:00:00Z",
+      "to": "2027-01-04T20:15:00Z",
+      "seen_at": "2026-11-12T10:16:05.869551+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 280 Primeira Liga matches (2025-26): Brier 0.532 against 0.643 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Estoril win",
+      "p": 0.6093,
+      "fair_odds": "≈4/6"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Estoril win",
+       "p": 0.6093,
+       "fair_odds": "≈4/6"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.1754,
+       "fair_odds": "≈9/2"
+      },
+      {
+       "key": "A",
+       "label": "Maritimo win",
+       "p": 0.2153,
+       "fair_odds": "≈7/2"
+      }
+     ],
+     "method": "Primeira Liga Dixon-Coles fitted on Primeira Liga results only",
+     "training_matches": 1023,
+     "form": {
+      "home": [
+       {
+        "date": "2026-09-07",
+        "opponent": "Arouca",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-09-20",
+        "opponent": "Casa Pia",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-25",
+        "opponent": "Moreirense",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Vitoria Guimaraes",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Santa Clara",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-08-29",
+        "opponent": "Arouca",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-14",
+        "opponent": "Moreirense",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-19",
+        "opponent": "Gil Vicente",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-23",
+        "opponent": "Vitoria Guimaraes",
+        "gf": 0,
+        "ga": 5,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-04",
+        "opponent": "Sporting CP",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 57,
+      "away": 6
+     },
+     "league_p": [
+      0.4321,
+      0.2385,
+      0.3294
+     ],
+     "pooled_matches": {
+      "home": 35,
+      "away": 13
+     },
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.243 against 0.246 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5781,
+      "fair_odds": "≈8/11",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7842,
+        "fair_odds": "≈2/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2158,
+        "fair_odds": "≈7/2"
+       },
+       "model_p": 0.8442,
+       "league_p": 0.7586
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5781,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4219,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.6657,
+       "league_p": 0.5406
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3526,
+        "fair_odds": "≈15/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6474,
+        "fair_odds": "≈8/15"
+       },
+       "model_p": 0.4479,
+       "league_p": 0.3118
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.76,
+      "expected_goals": [
+       2.21,
+       1.22
+      ]
+     },
+     "explanation": [
+      "The score model expects about 2.2 goals for Estoril and 1.2 for Maritimo.",
+      "Primeira Liga matches average 2.76 goals; 54% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Primeira Liga rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.249 against 0.250 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5418,
+      "fair_odds": "≈5/6"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5418,
+       "fair_odds": "≈5/6"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4582,
+       "fair_odds": "≈6/5"
+      }
+     ],
+     "model_p": 0.6155,
+     "league_p": 0.5103,
+     "explanation": [
+      "Both teams scored in 51% of Primeira Liga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Primeira Liga rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "Estoril win",
+     "p": 0.6093,
+     "credible_p": 0.5975,
+     "n": 280,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Primeira Liga model, 280 backtest matches (2025-26)",
+     "lower_bound": 0.5493
     },
     "best_value": {
      "decision": "no_bet",

@@ -1,2155 +1,7 @@
 {
- "generated_at": "2026-12-14T10:13:15.729583+00:00",
+ "generated_at": "2026-12-15T07:56:53.444009+00:00",
  "horizon_days": 21,
  "predictions": {
-  "SA-2627-atalanta-v-genoa": {
-   "match_id": "SA-2627-atalanta-v-genoa",
-   "record_id": "SA-2627-atalanta-v-genoa#r16",
-   "published_at": "2026-12-14T10:13:15.729583+00:00",
-   "fixture": {
-    "competition": "SA",
-    "season": "2627",
-    "home": "Atalanta",
-    "away": "Genoa",
-    "kickoff_utc": "2026-12-14T17:30:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-13T14:00:00Z",
-      "to": "2026-12-14T17:30:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 350 Serie A matches (2025-26): Brier 0.589 against 0.658 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Atalanta win",
-      "p": 0.5742,
-      "fair_odds": "≈8/11"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Atalanta win",
-       "p": 0.5742,
-       "fair_odds": "≈8/11"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.23,
-       "fair_odds": "≈100/30"
-      },
-      {
-       "key": "A",
-       "label": "Genoa win",
-       "p": 0.1958,
-       "fair_odds": "≈4/1"
-      }
-     ],
-     "method": "Serie A Dixon-Coles fitted on Serie A results only",
-     "training_matches": 1288,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-12",
-        "opponent": "Cagliari",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-12",
-        "opponent": "Venezia",
-        "gf": 3,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-25",
-        "opponent": "Frosinone",
-        "gf": 4,
-        "ga": 4,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-02",
-        "opponent": "Parma",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Inter",
-        "gf": 4,
-        "ga": 4,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-20",
-        "opponent": "Parma",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Roma",
-        "gf": 0,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-01",
-        "opponent": "Lecce",
-        "gf": 2,
-        "ga": 1,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Sassuolo",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-28",
-        "opponent": "Inter",
-        "gf": 0,
-        "ga": 4,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 64,
-      "away": 63
-     },
-     "league_p": [
-      0.4107,
-      0.2702,
-      0.3191
-     ],
-     "pooled_matches": {
-      "home": 42,
-      "away": 42
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.249 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5024,
-      "fair_odds": "≈Evens",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7437,
-        "fair_odds": "≈1/3"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2563,
-        "fair_odds": "≈3/1"
-       },
-       "model_p": 0.7563,
-       "league_p": 0.7384
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4976,
-        "fair_odds": "≈Evens"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5024,
-        "fair_odds": "≈Evens"
-       },
-       "model_p": 0.5136,
-       "league_p": 0.4907
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2676,
-        "fair_odds": "≈11/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7324,
-        "fair_odds": "≈4/11"
-       },
-       "model_p": 0.2925,
-       "league_p": 0.257
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.59,
-      "expected_goals": [
-       1.79,
-       0.94
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.8 goals for Atalanta and 0.9 for Genoa.",
-      "Serie A matches average 2.59 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5038,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5038,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4962,
-       "fair_odds": "≈Evens"
-      }
-     ],
-     "model_p": 0.5072,
-     "league_p": 0.5023,
-     "explanation": [
-      "Both teams scored in 50% of Serie A matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.242 against 0.245 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 9.5",
-      "p": 0.5808,
-      "fair_odds": "≈8/11",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.5327,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.4673,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.47,
-       "league_p": 0.5595
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.4192,
-        "fair_odds": "≈11/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.5808,
-        "fair_odds": "≈8/11"
-       },
-       "model_p": 0.3405,
-       "league_p": 0.4529
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.3088,
-        "fair_odds": "≈9/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.6912,
-        "fair_odds": "≈4/9"
-       },
-       "model_p": 0.2311,
-       "league_p": 0.3421
-      }
-     ],
-     "inputs": {
-      "venue_expected": 8.45,
-      "league_mean": 9.27,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 8.4 (last 10 Atalanta home games, last 10 Genoa away games).",
-      "Serie A average: 9.3 per match; 45% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Serie A rate",
-     "frozen_reference": {
-      "model_version": "v0.9-frozen-poisson",
-      "over_9_5": 0.3405,
-      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
-     }
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.247 against 0.254 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 3.5",
-      "p": 0.5164,
-      "fair_odds": "≈10/11",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.6884,
-        "fair_odds": "≈4/9"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.3116,
-        "fair_odds": "≈9/4"
-       },
-       "model_p": 0.5185,
-       "league_p": 0.7612
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.4836,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.5164,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": 0.297,
-       "league_p": 0.5636
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.2962,
-        "fair_odds": "≈5/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.7038,
-        "fair_odds": "≈2/5"
-       },
-       "model_p": 0.1446,
-       "league_p": 0.3612
-      }
-     ],
-     "inputs": {
-      "venue_expected": 2.75,
-      "league_mean": 3.91,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 2.8 (last 10 Atalanta home games, last 10 Genoa away games).",
-      "Serie A average: 3.9 per match; 56% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Serie A rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.245 against 0.246 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 8.5",
-      "p": 0.5845,
-      "fair_odds": "≈8/11",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.5562,
-        "fair_odds": "≈4/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.4438,
-        "fair_odds": "≈5/4"
-       },
-       "model_p": 0.4754,
-       "league_p": 0.5909
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.4155,
-        "fair_odds": "≈11/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.5845,
-        "fair_odds": "≈8/11"
-       },
-       "model_p": 0.338,
-       "league_p": 0.4488
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.291,
-        "fair_odds": "≈5/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.709,
-        "fair_odds": "≈2/5"
-       },
-       "model_p": 0.2236,
-       "league_p": 0.3198
-      }
-     ],
-     "inputs": {
-      "venue_expected": 7.5,
-      "league_mean": 8.24,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 7.5 (last 10 Atalanta home games, last 10 Genoa away games).",
-      "Serie A average: 8.2 per match; 45% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Serie A rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "shots",
-     "key": "under",
-     "line": 8.5,
-     "label": "Under 8.5",
-     "p": 0.5845,
-     "credible_p": 0.5828,
-     "n": 380,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 380 Serie A backtest matches",
-     "lower_bound": 0.5412
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "SA-2627-juventus-v-monza": {
-   "match_id": "SA-2627-juventus-v-monza",
-   "record_id": "SA-2627-juventus-v-monza#r16",
-   "published_at": "2026-12-14T10:13:15.729583+00:00",
-   "fixture": {
-    "competition": "SA",
-    "season": "2627",
-    "home": "Juventus",
-    "away": "Monza",
-    "kickoff_utc": "2026-12-14T19:45:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-13T14:00:00Z",
-      "to": "2026-12-14T19:45:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     }
-    ]
-   },
-   "promoted": [
-    "Monza"
-   ],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 350 Serie A matches (2025-26): Brier 0.589 against 0.658 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Juventus win",
-      "p": 0.7069,
-      "fair_odds": "≈2/5"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Juventus win",
-       "p": 0.7069,
-       "fair_odds": "≈2/5"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.1763,
-       "fair_odds": "≈9/2"
-      },
-      {
-       "key": "A",
-       "label": "Monza win",
-       "p": 0.1168,
-       "fair_odds": "≈15/2"
-      }
-     ],
-     "method": "Serie A Dixon-Coles fitted on Serie A results only",
-     "training_matches": 1288,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-20",
-        "opponent": "Atalanta",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-10-18",
-        "opponent": "Lazio",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-01",
-        "opponent": "Napoli",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Venezia",
-        "gf": 4,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-12-06",
-        "opponent": "Udinese",
-        "gf": 4,
-        "ga": 0,
-        "res": "W"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-13",
-        "opponent": "Lecce",
-        "gf": 2,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-11",
-        "opponent": "Lazio",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-23",
-        "opponent": "Torino",
-        "gf": 2,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Bologna",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-29",
-        "opponent": "Roma",
-        "gf": 0,
-        "ga": 4,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 64,
-      "away": 45
-     },
-     "league_p": [
-      0.4107,
-      0.2702,
-      0.3191
-     ],
-     "pooled_matches": {
-      "home": 41,
-      "away": 14
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.249 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.5224,
-      "fair_odds": "≈10/11",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7609,
-        "fair_odds": "≈3/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2391,
-        "fair_odds": "≈100/30"
-       },
-       "model_p": 0.8135,
-       "league_p": 0.7384
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.5224,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.4776,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.5965,
-       "league_p": 0.4907
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2917,
-        "fair_odds": "≈5/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7083,
-        "fair_odds": "≈2/5"
-       },
-       "model_p": 0.3728,
-       "league_p": 0.257
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.59,
-      "expected_goals": [
-       2.28,
-       0.81
-      ]
-     },
-     "explanation": [
-      "The score model expects about 2.3 goals for Juventus and 0.8 for Monza.",
-      "Serie A matches average 2.59 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5007,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5007,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4993,
-       "fair_odds": "≈Evens"
-      }
-     ],
-     "model_p": 0.497,
-     "league_p": 0.5023,
-     "explanation": [
-      "Both teams scored in 50% of Serie A matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Serie A rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.242 against 0.245 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 9.5",
-      "p": 0.5337,
-      "fair_odds": "≈10/11",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.5796,
-        "fair_odds": "≈8/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.4204,
-        "fair_odds": "≈11/8"
-       },
-       "model_p": 0.6264,
-       "league_p": 0.5595
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.4663,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.5337,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": 0.4976,
-       "league_p": 0.4529
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.3515,
-        "fair_odds": "≈15/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.6485,
-        "fair_odds": "≈8/15"
-       },
-       "model_p": 0.3733,
-       "league_p": 0.3421
-      }
-     ],
-     "inputs": {
-      "venue_expected": 9.65,
-      "league_mean": 9.27,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 9.7 (last 10 Juventus home games, last 10 Monza away games).",
-      "Serie A average: 9.3 per match; 45% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Serie A rate",
-     "frozen_reference": {
-      "model_version": "v0.9-frozen-poisson",
-      "over_9_5": 0.4976,
-      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
-     }
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.247 against 0.254 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 3.5",
-      "p": 0.5494,
-      "fair_odds": "≈5/6",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.7497,
-        "fair_odds": "≈1/3"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.2503,
-        "fair_odds": "≈3/1"
-       },
-       "model_p": 0.7229,
-       "league_p": 0.7612
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.5494,
-        "fair_odds": "≈5/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.4506,
-        "fair_odds": "≈6/5"
-       },
-       "model_p": 0.5162,
-       "league_p": 0.5636
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.3495,
-        "fair_odds": "≈15/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.6505,
-        "fair_odds": "≈8/15"
-       },
-       "model_p": 0.3225,
-       "league_p": 0.3612
-      }
-     ],
-     "inputs": {
-      "venue_expected": 3.75,
-      "league_mean": 3.91,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 3.8 (last 10 Juventus home games, last 10 Monza away games).",
-      "Serie A average: 3.9 per match; 56% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Serie A rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.245 against 0.246 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 8.5",
-      "p": 0.5366,
-      "fair_odds": "≈5/6",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.6037,
-        "fair_odds": "≈4/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.3963,
-        "fair_odds": "≈6/4"
-       },
-       "model_p": 0.6336,
-       "league_p": 0.5909
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.4634,
-        "fair_odds": "≈6/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.5366,
-        "fair_odds": "≈5/6"
-       },
-       "model_p": 0.4974,
-       "league_p": 0.4488
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.3339,
-        "fair_odds": "≈2/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.6661,
-        "fair_odds": "≈1/2"
-       },
-       "model_p": 0.3666,
-       "league_p": 0.3198
-      }
-     ],
-     "inputs": {
-      "venue_expected": 8.65,
-      "league_mean": 8.24,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 8.6 (last 10 Juventus home games, last 10 Monza away games).",
-      "Serie A average: 8.2 per match; 45% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Serie A rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "H",
-     "label": "Juventus win",
-     "p": 0.7069,
-     "credible_p": 0.6909,
-     "n": 350,
-     "status": "provisional",
-     "strength": "moderate",
-     "basis": "Serie A model, 350 backtest matches (2025-26)",
-     "lower_bound": 0.6503
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "PD-2627-espanyol-v-celta-vigo": {
-   "match_id": "PD-2627-espanyol-v-celta-vigo",
-   "record_id": "PD-2627-espanyol-v-celta-vigo#r21",
-   "published_at": "2026-12-13T22:14:56.471465+00:00",
-   "fixture": {
-    "competition": "PD",
-    "season": "2627",
-    "home": "Espanyol",
-    "away": "Celta Vigo",
-    "kickoff_utc": "2026-12-14T20:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2026-12-13T14:00:00Z",
-      "to": "2026-12-13T00:00:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     },
-     {
-      "from": "2026-12-13T00:00:00Z",
-      "to": "2026-12-14T20:00:00Z",
-      "seen_at": "2026-11-23T20:31:51.743003+00:00"
-     }
-    ]
-   },
-   "promoted": [],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 353 La Liga matches (2025-26): Brier 0.580 against 0.628 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Espanyol win",
-      "p": 0.3697,
-      "fair_odds": "≈7/4"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Espanyol win",
-       "p": 0.3697,
-       "fair_odds": "≈7/4"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.3054,
-       "fair_odds": "≈9/4"
-      },
-      {
-       "key": "A",
-       "label": "Celta Vigo win",
-       "p": 0.3248,
-       "fair_odds": "≈2/1"
-      }
-     ],
-     "method": "La Liga Dixon-Coles fitted on La Liga results only",
-     "training_matches": 1301,
-     "form": {
-      "home": [
-       {
-        "date": "2026-09-06",
-        "opponent": "Sevilla",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-09-18",
-        "opponent": "Elche",
-        "gf": 1,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-10-17",
-        "opponent": "Atletico Madrid",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Deportivo La Coruna",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-30",
-        "opponent": "Getafe",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-07",
-        "opponent": "Getafe",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-11",
-        "opponent": "Elche",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Rayo Vallecano",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-21",
-        "opponent": "Real Madrid",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-12-05",
-        "opponent": "Barcelona",
-        "gf": 1,
-        "ga": 4,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 45,
-      "away": 64
-     },
-     "league_p": [
-      0.452,
-      0.2606,
-      0.2875
-     ],
-     "pooled_matches": {
-      "home": 41,
-      "away": 42
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.247 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 2.5",
-      "p": 0.5413,
-      "fair_odds": "≈5/6",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7172,
-        "fair_odds": "≈2/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2828,
-        "fair_odds": "≈5/2"
-       },
-       "model_p": 0.651,
-       "league_p": 0.7456
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.4587,
-        "fair_odds": "≈6/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.5413,
-        "fair_odds": "≈5/6"
-       },
-       "model_p": 0.3757,
-       "league_p": 0.4942
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2411,
-        "fair_odds": "≈3/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7589,
-        "fair_odds": "≈1/3"
-       },
-       "model_p": 0.1795,
-       "league_p": 0.2675
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.7,
-      "expected_goals": [
-       1.14,
-       1.05
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.1 goals for Espanyol and 1.1 for Celta Vigo.",
-      "La Liga matches average 2.70 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5127,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5127,
-       "fair_odds": "≈10/11"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4873,
-       "fair_odds": "≈11/10"
-      }
-     ],
-     "model_p": 0.4501,
-     "league_p": 0.5396,
-     "explanation": [
-      "Both teams scored in 54% of La Liga matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.248 against 0.250 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 9.5",
-      "p": 0.5459,
-      "fair_odds": "≈5/6",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.5791,
-        "fair_odds": "≈8/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.4209,
-        "fair_odds": "≈11/8"
-       },
-       "model_p": 0.5443,
-       "league_p": 0.594
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.4541,
-        "fair_odds": "≈6/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.5459,
-        "fair_odds": "≈5/6"
-       },
-       "model_p": 0.4126,
-       "league_p": 0.4719
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.3434,
-        "fair_odds": "≈15/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.6566,
-        "fair_odds": "≈8/15"
-       },
-       "model_p": 0.294,
-       "league_p": 0.3645
-      }
-     ],
-     "inputs": {
-      "venue_expected": 9.0,
-      "league_mean": 9.54,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 9.0 (last 10 Espanyol home games, last 10 Celta Vigo away games).",
-      "La Liga average: 9.5 per match; 47% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% La Liga rate",
-     "frozen_reference": {
-      "model_version": "v0.9-frozen-poisson",
-      "over_9_5": 0.4126,
-      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
-     }
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.235 against 0.238 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 3.5",
-      "p": 0.6656,
-      "fair_odds": "≈1/2",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.8239,
-        "fair_odds": "≈2/9"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.1761,
-        "fair_odds": "≈9/2"
-       },
-       "model_p": 0.8667,
-       "league_p": 0.8055
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.6656,
-        "fair_odds": "≈1/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.3344,
-        "fair_odds": "≈2/1"
-       },
-       "model_p": 0.7207,
-       "league_p": 0.642
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.4929,
-        "fair_odds": "≈Evens"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.5071,
-        "fair_odds": "≈Evens"
-       },
-       "model_p": 0.5418,
-       "league_p": 0.4719
-      }
-     ],
-     "inputs": {
-      "venue_expected": 4.9,
-      "league_mean": 4.54,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 4.9 (last 10 Espanyol home games, last 10 Celta Vigo away games).",
-      "La Liga average: 4.5 per match; 64% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% La Liga rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.249 against 0.253 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 8.5",
-      "p": 0.5541,
-      "fair_odds": "≈4/5",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.5837,
-        "fair_odds": "≈8/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.4163,
-        "fair_odds": "≈11/8"
-       },
-       "model_p": 0.4972,
-       "league_p": 0.6208
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.4459,
-        "fair_odds": "≈5/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.5541,
-        "fair_odds": "≈4/5"
-       },
-       "model_p": 0.3587,
-       "league_p": 0.4833
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.3263,
-        "fair_odds": "≈2/1"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.6737,
-        "fair_odds": "≈1/2"
-       },
-       "model_p": 0.241,
-       "league_p": 0.3629
-      }
-     ],
-     "inputs": {
-      "venue_expected": 7.65,
-      "league_mean": 8.55,
-      "home_games": 10,
-      "away_games": 10
-     },
-     "explanation": [
-      "Recent venue form points to about 7.7 (last 10 Espanyol home games, last 10 Celta Vigo away games).",
-      "La Liga average: 8.6 per match; 48% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% La Liga rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "cards",
-     "key": "over",
-     "line": 3.5,
-     "label": "Over 3.5",
-     "p": 0.6656,
-     "credible_p": 0.6644,
-     "n": 380,
-     "status": "provisional",
-     "strength": "weak",
-     "basis": "league-anchored blend, 380 La Liga backtest matches",
-     "lower_bound": 0.6246
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
-  "PL-2627-hull-v-tottenham": {
-   "match_id": "PL-2627-hull-v-tottenham",
-   "record_id": "PL-2627-hull-v-tottenham#r15",
-   "published_at": "2026-12-13T22:14:56.471465+00:00",
-   "fixture": {
-    "competition": "PL",
-    "season": "2627",
-    "home": "Hull",
-    "away": "Tottenham",
-    "kickoff_utc": "2026-12-14T20:00:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": []
-   },
-   "promoted": [
-    "Hull"
-   ],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "T1",
-     "model_version": "dixon-coles-v1-forward-frozen",
-     "evidence": {
-      "status": "validated",
-      "strength": "moderate",
-      "summary": "Backtest of 409 matches: Brier 0.622 vs 0.660 for league averages; well calibrated between 50% and 70%."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Hull win",
-      "p": 0.5072,
-      "fair_odds": "≈Evens"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Hull win",
-       "p": 0.5072,
-       "fair_odds": "≈Evens"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.2801,
-       "fair_odds": "≈5/2"
-      },
-      {
-       "key": "A",
-       "label": "Tottenham win",
-       "p": 0.2127,
-       "fair_odds": "≈7/2"
-      }
-     ],
-     "method": "Frozen Dixon-Coles v1",
-     "training_matches": 909,
-     "form": {
-      "home": [
-       {
-        "date": "2026-10-11",
-        "opponent": "Everton",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-25",
-        "opponent": "Brentford",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Ipswich",
-        "gf": 2,
-        "ga": 2,
-        "res": "D"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Brighton",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-12-02",
-        "opponent": "Nott'm Forest",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-09-05",
-        "opponent": "Nott'm Forest",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-10",
-        "opponent": "Man United",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Chelsea",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Leeds",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-29",
-        "opponent": "Sunderland",
-        "gf": 2,
-        "ga": 0,
-        "res": "W"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 7,
-      "away": 44
-     },
-     "league_p": [
-      0.4169,
-      0.2662,
-      0.3168
-     ],
-     "pooled_matches": {
-      "home": 45,
-      "away": 41
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Backtests show no proven edge over the league average (409 matches). Read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.5172,
-      "fair_odds": "≈10/11",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7739,
-        "fair_odds": "≈2/7"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2261,
-        "fair_odds": "≈7/2"
-       },
-       "model_p": 0.7136,
-       "league_p": 0.7998
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.5172,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.4828,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.4431,
-       "league_p": 0.549
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2897,
-        "fair_odds": "≈5/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7103,
-        "fair_odds": "≈2/5"
-       },
-       "model_p": 0.2316,
-       "league_p": 0.3146
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.83,
-      "expected_goals": [
-       1.54,
-       0.91
-      ]
-     },
-     "explanation": [
-      "The score model expects about 1.5 goals for Hull and 0.9 for Tottenham.",
-      "Premier League matches average 2.83 goals; 55% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% Premier League rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "Backtests show no proven edge over the league average (409 matches)."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.5356,
-      "fair_odds": "≈5/6"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.5356,
-       "fair_odds": "≈5/6"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.4644,
-       "fair_odds": "≈6/5"
-      }
-     ],
-     "model_p": 0.4813,
-     "league_p": 0.5589,
-     "explanation": [
-      "Both teams scored in 56% of Premier League matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% Premier League rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "No team-level data for this market; this is the Premier League average."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 9.5",
-      "p": 0.5687,
-      "fair_odds": "≈8/11",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.6663,
-        "fair_odds": "≈1/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.3337,
-        "fair_odds": "≈2/1"
-       },
-       "model_p": null,
-       "league_p": 0.6663
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.5687,
-        "fair_odds": "≈8/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.4313,
-        "fair_odds": "≈11/8"
-       },
-       "model_p": null,
-       "league_p": 0.5687
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.4542,
-        "fair_odds": "≈6/5"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.5458,
-        "fair_odds": "≈5/6"
-       },
-       "model_p": null,
-       "league_p": 0.4542
-      }
-     ],
-     "inputs": {
-      "venue_expected": null,
-      "league_mean": 10.08,
-      "home_games": 3,
-      "away_games": 10
-     },
-     "explanation": [
-      "Not enough venue statistics yet (3 home / 10 away games with data), so this is the league average.",
-      "Premier League average: 10.1 per match; 57% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Premier League rate"
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "No team-level data for this market; this is the Premier League average."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 3.5",
-      "p": 0.5711,
-      "fair_odds": "≈8/11",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.7313,
-        "fair_odds": "≈4/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.2687,
-        "fair_odds": "≈11/4"
-       },
-       "model_p": null,
-       "league_p": 0.7313
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.5711,
-        "fair_odds": "≈8/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.4289,
-        "fair_odds": "≈11/8"
-       },
-       "model_p": null,
-       "league_p": 0.5711
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.3663,
-        "fair_odds": "≈7/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.6337,
-        "fair_odds": "≈4/7"
-       },
-       "model_p": null,
-       "league_p": 0.3663
-      }
-     ],
-     "inputs": {
-      "venue_expected": null,
-      "league_mean": 3.91,
-      "home_games": 3,
-      "away_games": 10
-     },
-     "explanation": [
-      "Not enough venue statistics yet (3 home / 10 away games with data), so this is the league average.",
-      "Premier League average: 3.9 per match; 57% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Premier League rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "No team-level data for this market; this is the Premier League average."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 8.5",
-      "p": 0.5072,
-      "fair_odds": "≈Evens",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.6386,
-        "fair_odds": "≈4/7"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.3614,
-        "fair_odds": "≈7/4"
-       },
-       "model_p": null,
-       "league_p": 0.6386
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.5072,
-        "fair_odds": "≈Evens"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.4928,
-        "fair_odds": "≈Evens"
-       },
-       "model_p": null,
-       "league_p": 0.5072
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.3795,
-        "fair_odds": "≈13/8"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.6205,
-        "fair_odds": "≈8/13"
-       },
-       "model_p": null,
-       "league_p": 0.3795
-      }
-     ],
-     "inputs": {
-      "venue_expected": null,
-      "league_mean": 8.74,
-      "home_games": 3,
-      "away_games": 10
-     },
-     "explanation": [
-      "Not enough venue statistics yet (3 home / 10 away games with data), so this is the league average.",
-      "Premier League average: 8.7 per match; 51% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% Premier League rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "H",
-     "label": "Hull win",
-     "p": 0.5107,
-     "credible_p": 0.5824,
-     "n": 104,
-     "status": "validated",
-     "strength": "moderate",
-     "basis": "frozen model, 104 backtest picks at 50-60%",
-     "lower_bound": 0.5029
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
   "SA-2627-frosinone-v-lazio": {
    "match_id": "SA-2627-frosinone-v-lazio",
    "record_id": "SA-2627-frosinone-v-lazio#r15",
@@ -2298,7 +150,7 @@
      ],
      "pooled_matches": {
       "home": 15,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -3377,7 +1229,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -4973,8 +2825,8 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -8187,7 +6039,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      }
     },
@@ -8732,7 +6584,7 @@
       0.3227
      ],
      "pooled_matches": {
-      "home": 38,
+      "home": 37,
       "away": 13
      }
     },
@@ -9811,7 +7663,7 @@
      ],
      "pooled_matches": {
       "home": 37,
-      "away": 38
+      "away": 37
      }
     },
     "goals": {
@@ -10353,7 +8205,7 @@
       0.3227
      ],
      "pooled_matches": {
-      "home": 38,
+      "home": 37,
       "away": 37
      }
     },
@@ -10887,7 +8739,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 43
      }
     },
@@ -12482,7 +10334,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      }
     },
@@ -13016,7 +10868,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 45
      }
     },
@@ -15682,7 +13534,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      }
     },
@@ -16752,7 +14604,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      }
     },
@@ -18376,7 +16228,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      }
     },
@@ -18919,7 +16771,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 44,
+      "home": 43,
       "away": 43
      }
     },
@@ -19456,8 +17308,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -20001,7 +17853,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 16
      }
     },
@@ -20529,7 +18381,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 44
      }
     },
@@ -21066,7 +18918,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      }
     },
@@ -21599,7 +19451,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -23208,8 +21060,8 @@
       0.3227
      ],
      "pooled_matches": {
-      "home": 38,
-      "away": 38
+      "home": 37,
+      "away": 37
      }
     },
     "goals": {
@@ -23751,7 +21603,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 42,
+      "home": 41,
       "away": 43
      }
     },
@@ -25363,8 +23215,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 42,
-      "away": 43
+      "home": 41,
+      "away": 42
      }
     },
     "goals": {
@@ -26449,7 +24301,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      }
     },
@@ -27527,8 +25379,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 42,
-      "away": 43
+      "home": 41,
+      "away": 42
      }
     },
     "goals": {
@@ -28073,7 +25925,7 @@
      ],
      "pooled_matches": {
       "home": 16,
-      "away": 44
+      "away": 43
      }
     },
     "goals": {
@@ -28615,8 +26467,8 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -29148,7 +27000,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -29679,8 +27531,8 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -33408,7 +31260,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -33942,7 +31794,7 @@
      ],
      "pooled_matches": {
       "home": 44,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -37136,7 +34988,7 @@
      ],
      "pooled_matches": {
       "home": 41,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -38736,7 +36588,7 @@
      ],
      "pooled_matches": {
       "home": 45,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -39261,8 +37113,8 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -40322,7 +38174,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -40853,7 +38705,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      }
     },
@@ -41920,7 +39772,7 @@
      ],
      "pooled_matches": {
       "home": 45,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -42446,7 +40298,7 @@
      ],
      "pooled_matches": {
       "home": 41,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -48310,7 +46162,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -49377,7 +47229,7 @@
      ],
      "pooled_matches": {
       "home": 43,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -49902,8 +47754,8 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -51498,8 +49350,8 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -52030,8 +49882,8 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -59620,7 +57472,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      }
     },
@@ -60159,7 +58011,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 42
+      "away": 41
      }
     },
     "goals": {
@@ -60690,7 +58542,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      }
     },
@@ -61233,7 +59085,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 43
      }
     },
@@ -61771,8 +59623,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -63377,8 +61229,8 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -63910,7 +61762,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 43
      }
     },
@@ -64437,7 +62289,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 42
      }
     },
@@ -65510,7 +63362,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -66586,7 +64438,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 15
      }
     },
@@ -67117,8 +64969,8 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -68743,7 +66595,7 @@
      ],
      "pooled_matches": {
       "home": 41,
-      "away": 44
+      "away": 43
      }
     },
     "goals": {
@@ -69279,8 +67131,8 @@
       0.3247
      ],
      "pooled_matches": {
-      "home": 37,
-      "away": 37
+      "home": 36,
+      "away": 36
      }
     },
     "goals": {
@@ -69818,7 +67670,7 @@
      ],
      "pooled_matches": {
       "home": 36,
-      "away": 37
+      "away": 36
      }
     },
     "goals": {
@@ -70354,8 +68206,8 @@
       0.3247
      ],
      "pooled_matches": {
-      "home": 37,
-      "away": 37
+      "home": 36,
+      "away": 36
      }
     },
     "goals": {
@@ -71425,8 +69277,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 43
+      "home": 42,
+      "away": 42
      }
     },
     "goals": {
@@ -72500,7 +70352,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -73571,7 +71423,7 @@
      ],
      "pooled_matches": {
       "home": 14,
-      "away": 37
+      "away": 36
      }
     },
     "goals": {
@@ -74096,8 +71948,8 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
-      "away": 42
+      "home": 42,
+      "away": 41
      }
     },
     "goals": {
@@ -74639,8 +72491,8 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 44,
-      "away": 43
+      "home": 43,
+      "away": 42
      }
     },
     "goals": {
@@ -75176,8 +73028,8 @@
       0.3247
      ],
      "pooled_matches": {
-      "home": 37,
-      "away": 37
+      "home": 36,
+      "away": 36
      }
     },
     "goals": {
@@ -76250,7 +74102,7 @@
       0.3168
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      }
     },
@@ -76789,7 +74641,7 @@
      ],
      "pooled_matches": {
       "home": 42,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -77879,7 +75731,7 @@
      ],
      "pooled_matches": {
       "home": 16,
-      "away": 43
+      "away": 42
      }
     },
     "goals": {
@@ -78410,7 +76262,7 @@
       0.3191
      ],
      "pooled_matches": {
-      "home": 43,
+      "home": 42,
       "away": 41
      }
     },
@@ -78943,7 +76795,7 @@
      ],
      "pooled_matches": {
       "home": 36,
-      "away": 37
+      "away": 36
      }
     },
     "goals": {
@@ -79487,7 +77339,7 @@
       0.2875
      ],
      "pooled_matches": {
-      "home": 42,
+      "home": 41,
       "away": 16
      }
     },
@@ -79866,6 +77718,549 @@
      "strength": "weak",
      "basis": "league-anchored blend, 380 La Liga backtest matches",
      "lower_bound": 0.4871
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PD-2627-real-betis-v-alaves": {
+   "match_id": "PD-2627-real-betis-v-alaves",
+   "record_id": "PD-2627-real-betis-v-alaves#r1",
+   "published_at": "2026-12-15T07:56:53.444009+00:00",
+   "fixture": {
+    "competition": "PD",
+    "season": "2627",
+    "home": "Real Betis",
+    "away": "Alaves",
+    "kickoff_utc": "2027-01-04T20:00:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2027-01-03T14:00:00Z",
+      "to": "2027-01-03T00:00:00Z",
+      "seen_at": "2026-10-26T17:03:38.162299+00:00"
+     },
+     {
+      "from": "2027-01-03T00:00:00Z",
+      "to": "2027-01-04T20:00:00Z",
+      "seen_at": "2026-12-06T03:28:51.717196+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 353 La Liga matches (2025-26): Brier 0.580 against 0.628 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Real Betis win",
+      "p": 0.5388,
+      "fair_odds": "≈5/6"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Real Betis win",
+       "p": 0.5388,
+       "fair_odds": "≈5/6"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2455,
+       "fair_odds": "≈3/1"
+      },
+      {
+       "key": "A",
+       "label": "Alaves win",
+       "p": 0.2157,
+       "fair_odds": "≈7/2"
+      }
+     ],
+     "method": "La Liga Dixon-Coles fitted on La Liga results only",
+     "training_matches": 1301,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-11",
+        "opponent": "Osasuna",
+        "gf": 5,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-17",
+        "opponent": "Barcelona",
+        "gf": 2,
+        "ga": 5,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Malaga",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Rayo Vallecano",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Racing Santander",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-18",
+        "opponent": "Celta Vigo",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Barcelona",
+        "gf": 1,
+        "ga": 6,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-06",
+        "opponent": "Sevilla",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Real Madrid",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Levante",
+        "gf": 3,
+        "ga": 3,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 65,
+      "away": 65
+     },
+     "league_p": [
+      0.452,
+      0.2606,
+      0.2875
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.247 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5057,
+      "fair_odds": "≈Evens",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7548,
+        "fair_odds": "≈1/3"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2452,
+        "fair_odds": "≈3/1"
+       },
+       "model_p": 0.7762,
+       "league_p": 0.7456
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5057,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4943,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.5325,
+       "league_p": 0.4942
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2802,
+        "fair_odds": "≈5/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7198,
+        "fair_odds": "≈2/5"
+       },
+       "model_p": 0.3099,
+       "league_p": 0.2675
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.7,
+      "expected_goals": [
+       1.77,
+       1.04
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.8 goals for Real Betis and 1.0 for Alaves.",
+      "La Liga matches average 2.70 goals; 49% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% La Liga rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5403,
+      "fair_odds": "≈5/6"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5403,
+       "fair_odds": "≈5/6"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4597,
+       "fair_odds": "≈6/5"
+      }
+     ],
+     "model_p": 0.542,
+     "league_p": 0.5396,
+     "explanation": [
+      "Both teams scored in 54% of La Liga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% La Liga rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.248 against 0.250 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 9.5",
+      "p": 0.507,
+      "fair_odds": "≈Evens",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6159,
+        "fair_odds": "≈8/13"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3841,
+        "fair_odds": "≈13/8"
+       },
+       "model_p": 0.6672,
+       "league_p": 0.594
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.493,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.507,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.5421,
+       "league_p": 0.4719
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.3803,
+        "fair_odds": "≈13/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.6197,
+        "fair_odds": "≈8/13"
+       },
+       "model_p": 0.417,
+       "league_p": 0.3645
+      }
+     ],
+     "inputs": {
+      "venue_expected": 10.0,
+      "league_mean": 9.54,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.0 (last 10 Real Betis home games, last 10 Alaves away games).",
+      "La Liga average: 9.5 per match; 47% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% La Liga rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.5421,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.235 against 0.238 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.6362,
+      "fair_odds": "≈4/7",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.8047,
+        "fair_odds": "≈1/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.1953,
+        "fair_odds": "≈4/1"
+       },
+       "model_p": 0.8026,
+       "league_p": 0.8055
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.6362,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.3638,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": 0.6228,
+       "league_p": 0.642
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.4592,
+        "fair_odds": "≈6/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.5408,
+        "fair_odds": "≈5/6"
+       },
+       "model_p": 0.4296,
+       "league_p": 0.4719
+      }
+     ],
+     "inputs": {
+      "venue_expected": 4.3,
+      "league_mean": 4.54,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 4.3 (last 10 Real Betis home games, last 10 Alaves away games).",
+      "La Liga average: 4.5 per match; 64% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% La Liga rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.249 against 0.253 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.5402,
+      "fair_odds": "≈5/6",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6699,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3301,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.7842,
+       "league_p": 0.6208
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.5402,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.4598,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.6728,
+       "league_p": 0.4833
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.4185,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.5815,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.5483,
+       "league_p": 0.3629
+      }
+     ],
+     "inputs": {
+      "venue_expected": 10.05,
+      "league_mean": 8.55,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.1 (last 10 Real Betis home games, last 10 Alaves away games).",
+      "La Liga average: 8.6 per match; 48% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% La Liga rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "cards",
+     "key": "over",
+     "line": 3.5,
+     "label": "Over 3.5",
+     "p": 0.6362,
+     "credible_p": 0.6365,
+     "n": 380,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 380 La Liga backtest matches",
+     "lower_bound": 0.5959
     },
     "best_value": {
      "decision": "no_bet",
