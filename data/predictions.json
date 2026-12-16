@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:56:40.796757+00:00",
+ "generated_at": "2026-12-16T15:38:26.695035+00:00",
  "horizon_days": 21,
  "predictions": {
   "SA-2627-frosinone-v-lazio": {
@@ -82535,6 +82535,1608 @@
      "strength": "weak",
      "basis": "league-anchored blend, 409 backtest matches",
      "lower_bound": 0.5432
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "SA-2627-juventus-v-torino": {
+   "match_id": "SA-2627-juventus-v-torino",
+   "record_id": "SA-2627-juventus-v-torino#r1",
+   "published_at": "2026-12-16T15:38:26.695035+00:00",
+   "fixture": {
+    "competition": "SA",
+    "season": "2627",
+    "home": "Juventus",
+    "away": "Torino",
+    "kickoff_utc": "2027-01-06T11:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2027-01-06T14:00:00Z",
+      "to": "2027-01-06T11:30:00Z",
+      "seen_at": "2026-10-26T17:03:38.162299+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 350 Serie A matches (2025-26): Brier 0.589 against 0.658 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Juventus win",
+      "p": 0.6038,
+      "fair_odds": "≈4/6"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Juventus win",
+       "p": 0.6038,
+       "fair_odds": "≈4/6"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2262,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "A",
+       "label": "Torino win",
+       "p": 0.17,
+       "fair_odds": "≈5/1"
+      }
+     ],
+     "method": "Serie A Dixon-Coles fitted on Serie A results only",
+     "training_matches": 1290,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-18",
+        "opponent": "Lazio",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-01",
+        "opponent": "Napoli",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-22",
+        "opponent": "Venezia",
+        "gf": 4,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Udinese",
+        "gf": 4,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-14",
+        "opponent": "Monza",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-19",
+        "opponent": "Parma",
+        "gf": 3,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-01",
+        "opponent": "Frosinone",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Napoli",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Genoa",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-13",
+        "opponent": "Inter",
+        "gf": 3,
+        "ga": 3,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 65,
+      "away": 65
+     },
+     "league_p": [
+      0.4109,
+      0.2698,
+      0.3194
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.249 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 2.5",
+      "p": 0.5085,
+      "fair_odds": "≈Evens",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7391,
+        "fair_odds": "≈4/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2609,
+        "fair_odds": "≈11/4"
+       },
+       "model_p": 0.7397,
+       "league_p": 0.7388
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.4915,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.5085,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.4914,
+       "league_p": 0.4915
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2614,
+        "fair_odds": "≈11/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7386,
+        "fair_odds": "≈4/11"
+       },
+       "model_p": 0.2726,
+       "league_p": 0.2566
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.59,
+      "expected_goals": [
+       1.8,
+       0.83
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.8 goals for Juventus and 0.8 for Torino.",
+      "Serie A matches average 2.59 goals; 49% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Serie A rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "no",
+      "label": "No",
+      "p": 0.5066,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.4934,
+       "fair_odds": "≈Evens"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.5066,
+       "fair_odds": "≈Evens"
+      }
+     ],
+     "model_p": 0.4726,
+     "league_p": 0.5023,
+     "explanation": [
+      "Both teams scored in 50% of Serie A matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Serie A rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.242 against 0.245 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 9.5",
+      "p": 0.5631,
+      "fair_odds": "≈4/5",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.551,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.449,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5311,
+       "league_p": 0.5595
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.4369,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.5631,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.3994,
+       "league_p": 0.4529
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.3242,
+        "fair_odds": "≈2/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.6758,
+        "fair_odds": "≈1/2"
+       },
+       "model_p": 0.2822,
+       "league_p": 0.3421
+      }
+     ],
+     "inputs": {
+      "venue_expected": 8.9,
+      "league_mean": 9.27,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 8.9 (last 10 Juventus home games, last 10 Torino away games).",
+      "Serie A average: 9.3 per match; 45% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Serie A rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.3994,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.247 against 0.254 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5104,
+      "fair_odds": "≈Evens",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7157,
+        "fair_odds": "≈2/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2843,
+        "fair_odds": "≈5/2"
+       },
+       "model_p": 0.6096,
+       "league_p": 0.7612
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5104,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4896,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.3863,
+       "league_p": 0.5636
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.316,
+        "fair_odds": "≈9/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.684,
+        "fair_odds": "≈4/9"
+       },
+       "model_p": 0.2105,
+       "league_p": 0.3612
+      }
+     ],
+     "inputs": {
+      "venue_expected": 3.15,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 3.1 (last 10 Juventus home games, last 10 Torino away games).",
+      "Serie A average: 3.9 per match; 56% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Serie A rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.245 against 0.246 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 8.5",
+      "p": 0.5511,
+      "fair_odds": "≈4/5",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.5901,
+        "fair_odds": "≈4/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.4099,
+        "fair_odds": "≈6/4"
+       },
+       "model_p": 0.5881,
+       "league_p": 0.5909
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.4489,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.5511,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.4493,
+       "league_p": 0.4488
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.3203,
+        "fair_odds": "≈9/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.6797,
+        "fair_odds": "≈4/9"
+       },
+       "model_p": 0.3212,
+       "league_p": 0.3198
+      }
+     ],
+     "inputs": {
+      "venue_expected": 8.3,
+      "league_mean": 8.24,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 8.3 (last 10 Juventus home games, last 10 Torino away games).",
+      "Serie A average: 8.2 per match; 45% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Serie A rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "Juventus win",
+     "p": 0.6038,
+     "credible_p": 0.5934,
+     "n": 350,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Serie A model, 350 backtest matches (2025-26)",
+     "lower_bound": 0.5502
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "SA-2627-frosinone-v-bologna": {
+   "match_id": "SA-2627-frosinone-v-bologna",
+   "record_id": "SA-2627-frosinone-v-bologna#r1",
+   "published_at": "2026-12-16T15:38:26.695035+00:00",
+   "fixture": {
+    "competition": "SA",
+    "season": "2627",
+    "home": "Frosinone",
+    "away": "Bologna",
+    "kickoff_utc": "2027-01-06T14:00:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [
+    "Frosinone"
+   ],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 350 Serie A matches (2025-26): Brier 0.589 against 0.658 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Frosinone win",
+      "p": 0.4269,
+      "fair_odds": "≈11/8"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Frosinone win",
+       "p": 0.4269,
+       "fair_odds": "≈11/8"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2184,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "A",
+       "label": "Bologna win",
+       "p": 0.3548,
+       "fair_odds": "≈15/8"
+      }
+     ],
+     "method": "Serie A Dixon-Coles fitted on Serie A results only",
+     "training_matches": 1290,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-16",
+        "opponent": "Sassuolo",
+        "gf": 4,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-29",
+        "opponent": "Lecce",
+        "gf": 5,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-01",
+        "opponent": "Torino",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Parma",
+        "gf": 3,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Inter",
+        "gf": 4,
+        "ga": 4,
+        "res": "D"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-24",
+        "opponent": "Cagliari",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-28",
+        "opponent": "AC Milan",
+        "gf": 4,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-07",
+        "opponent": "Parma",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-27",
+        "opponent": "Venezia",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Como",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 27,
+      "away": 65
+     },
+     "league_p": [
+      0.4109,
+      0.2698,
+      0.3194
+     ],
+     "pooled_matches": {
+      "home": 15,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.249 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5524,
+      "fair_odds": "≈4/5",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7789,
+        "fair_odds": "≈2/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2211,
+        "fair_odds": "≈7/2"
+       },
+       "model_p": 0.8725,
+       "league_p": 0.7388
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5524,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4476,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.6946,
+       "league_p": 0.4915
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3241,
+        "fair_odds": "≈2/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6759,
+        "fair_odds": "≈1/2"
+       },
+       "model_p": 0.4817,
+       "league_p": 0.2566
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.59,
+      "expected_goals": [
+       1.88,
+       1.7
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.9 goals for Frosinone and 1.7 for Bologna.",
+      "Serie A matches average 2.59 goals; 49% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Serie A rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5595,
+      "fair_odds": "≈4/5"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5595,
+       "fair_odds": "≈4/5"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4405,
+       "fair_odds": "≈5/4"
+      }
+     ],
+     "model_p": 0.6931,
+     "league_p": 0.5023,
+     "explanation": [
+      "Both teams scored in 50% of Serie A matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Serie A rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.242 against 0.245 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 9.5",
+      "p": 0.5166,
+      "fair_odds": "≈10/11",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.5952,
+        "fair_odds": "≈4/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.4048,
+        "fair_odds": "≈6/4"
+       },
+       "model_p": 0.6783,
+       "league_p": 0.5595
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.4834,
+        "fair_odds": "≈11/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.5166,
+        "fair_odds": "≈10/11"
+       },
+       "model_p": 0.5545,
+       "league_p": 0.4529
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.3683,
+        "fair_odds": "≈7/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.6317,
+        "fair_odds": "≈4/7"
+       },
+       "model_p": 0.4295,
+       "league_p": 0.3421
+      }
+     ],
+     "inputs": {
+      "venue_expected": 10.1,
+      "league_mean": 9.27,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.1 (last 10 Frosinone home games, last 10 Bologna away games).",
+      "Serie A average: 9.3 per match; 45% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Serie A rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.5545,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.247 against 0.254 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5037,
+      "fair_odds": "≈Evens",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7092,
+        "fair_odds": "≈2/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2908,
+        "fair_odds": "≈5/2"
+       },
+       "model_p": 0.5879,
+       "league_p": 0.7612
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5037,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4963,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.364,
+       "league_p": 0.5636
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.3108,
+        "fair_odds": "≈9/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.6892,
+        "fair_odds": "≈4/9"
+       },
+       "model_p": 0.1932,
+       "league_p": 0.3612
+      }
+     ],
+     "inputs": {
+      "venue_expected": 3.05,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 3.0 (last 10 Frosinone home games, last 10 Bologna away games).",
+      "Serie A average: 3.9 per match; 56% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Serie A rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.245 against 0.246 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 8.5",
+      "p": 0.5265,
+      "fair_odds": "≈10/11",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6129,
+        "fair_odds": "≈8/13"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3871,
+        "fair_odds": "≈13/8"
+       },
+       "model_p": 0.6643,
+       "league_p": 0.5909
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.4735,
+        "fair_odds": "≈11/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.5265,
+        "fair_odds": "≈10/11"
+       },
+       "model_p": 0.5311,
+       "league_p": 0.4488
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.3437,
+        "fair_odds": "≈15/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.6563,
+        "fair_odds": "≈8/15"
+       },
+       "model_p": 0.3994,
+       "league_p": 0.3198
+      }
+     ],
+     "inputs": {
+      "venue_expected": 8.9,
+      "league_mean": 8.24,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 8.9 (last 10 Frosinone home games, last 10 Bologna away games).",
+      "Serie A average: 8.2 per match; 45% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Serie A rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "btts",
+     "key": "yes",
+     "label": "Yes",
+     "p": 0.5595,
+     "credible_p": 0.5566,
+     "n": 380,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 380 Serie A backtest matches",
+     "lower_bound": 0.5147
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "SA-2627-lecce-v-parma": {
+   "match_id": "SA-2627-lecce-v-parma",
+   "record_id": "SA-2627-lecce-v-parma#r1",
+   "published_at": "2026-12-16T15:38:26.695035+00:00",
+   "fixture": {
+    "competition": "SA",
+    "season": "2627",
+    "home": "Lecce",
+    "away": "Parma",
+    "kickoff_utc": "2027-01-06T14:00:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 350 Serie A matches (2025-26): Brier 0.589 against 0.658 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Lecce win",
+      "p": 0.3356,
+      "fair_odds": "≈2/1"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Lecce win",
+       "p": 0.3356,
+       "fair_odds": "≈2/1"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.3308,
+       "fair_odds": "≈2/1"
+      },
+      {
+       "key": "A",
+       "label": "Parma win",
+       "p": 0.3336,
+       "fair_odds": "≈2/1"
+      }
+     ],
+     "method": "Serie A Dixon-Coles fitted on Serie A results only",
+     "training_matches": 1290,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-11",
+        "opponent": "Bologna",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-25",
+        "opponent": "Juventus",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-01",
+        "opponent": "Genoa",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-30",
+        "opponent": "Atalanta",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Sassuolo",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-10",
+        "opponent": "Inter",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-24",
+        "opponent": "Lazio",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-02",
+        "opponent": "Atalanta",
+        "gf": 3,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Frosinone",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "AC Milan",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 64,
+      "away": 45
+     },
+     "league_p": [
+      0.4109,
+      0.2698,
+      0.3194
+     ],
+     "pooled_matches": {
+      "home": 42,
+      "away": 42
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.249 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 2.5",
+      "p": 0.5772,
+      "fair_odds": "≈8/11",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.6758,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.3242,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.5289,
+       "league_p": 0.7388
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.4228,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.5772,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.2624,
+       "league_p": 0.4915
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.211,
+        "fair_odds": "≈4/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.789,
+        "fair_odds": "≈1/4"
+       },
+       "model_p": 0.1046,
+       "league_p": 0.2566
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.59,
+      "expected_goals": [
+       0.89,
+       0.89
+      ]
+     },
+     "explanation": [
+      "The score model expects about 0.9 goals for Lecce and 0.9 for Parma.",
+      "Serie A matches average 2.59 goals; 49% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Serie A rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "no",
+      "label": "No",
+      "p": 0.5448,
+      "fair_odds": "≈5/6"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.4552,
+       "fair_odds": "≈6/5"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.5448,
+       "fair_odds": "≈5/6"
+      }
+     ],
+     "model_p": 0.3454,
+     "league_p": 0.5023,
+     "explanation": [
+      "Both teams scored in 50% of Serie A matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Serie A rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.242 against 0.245 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 9.5",
+      "p": 0.5415,
+      "fair_odds": "≈5/6",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.5723,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.4277,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.602,
+       "league_p": 0.5595
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.4585,
+        "fair_odds": "≈6/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.5415,
+        "fair_odds": "≈5/6"
+       },
+       "model_p": 0.4717,
+       "league_p": 0.4529
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.3441,
+        "fair_odds": "≈15/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.6559,
+        "fair_odds": "≈8/15"
+       },
+       "model_p": 0.3485,
+       "league_p": 0.3421
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.45,
+      "league_mean": 9.27,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 9.4 (last 10 Lecce home games, last 10 Parma away games).",
+      "Serie A average: 9.3 per match; 45% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Serie A rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.4717,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.247 against 0.254 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 3.5",
+      "p": 0.5164,
+      "fair_odds": "≈10/11",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6884,
+        "fair_odds": "≈4/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3116,
+        "fair_odds": "≈9/4"
+       },
+       "model_p": 0.5185,
+       "league_p": 0.7612
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.4836,
+        "fair_odds": "≈11/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.5164,
+        "fair_odds": "≈10/11"
+       },
+       "model_p": 0.297,
+       "league_p": 0.5636
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.2962,
+        "fair_odds": "≈5/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.7038,
+        "fair_odds": "≈2/5"
+       },
+       "model_p": 0.1446,
+       "league_p": 0.3612
+      }
+     ],
+     "inputs": {
+      "venue_expected": 2.75,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 2.8 (last 10 Lecce home games, last 10 Parma away games).",
+      "Serie A average: 3.9 per match; 56% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Serie A rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Serie A backtest (380 matches, 2025-26): Brier 0.245 against 0.246 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 8.5",
+      "p": 0.5699,
+      "fair_odds": "≈8/11",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.5714,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.4286,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.5259,
+       "league_p": 0.5909
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.4301,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.5699,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.3865,
+       "league_p": 0.4488
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.3034,
+        "fair_odds": "≈9/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.6966,
+        "fair_odds": "≈4/9"
+       },
+       "model_p": 0.2649,
+       "league_p": 0.3198
+      }
+     ],
+     "inputs": {
+      "venue_expected": 7.85,
+      "league_mean": 8.24,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 7.8 (last 10 Lecce home games, last 10 Parma away games).",
+      "Serie A average: 8.2 per match; 45% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Serie A rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "shots",
+     "key": "under",
+     "line": 8.5,
+     "label": "Under 8.5",
+     "p": 0.5699,
+     "credible_p": 0.569,
+     "n": 380,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 380 Serie A backtest matches",
+     "lower_bound": 0.5272
     },
     "best_value": {
      "decision": "no_bet",
