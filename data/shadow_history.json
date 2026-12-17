@@ -57668,6 +57668,63 @@
    ],
    "origin": "shadow",
    "sha256": "463ee135a737eb5d427cd2e2be9b93fdab7ecb16d2dbbbeee019392ad05eefd0"
+  },
+  {
+   "record_id": "PL-2627-man-united-v-newcastle#r1",
+   "match_id": "PL-2627-man-united-v-newcastle",
+   "revision": 1,
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Man United",
+    "away": "Newcastle",
+    "kickoff_utc": "2027-01-07T20:00:00Z"
+   },
+   "published_at": "2026-12-17T23:52:37.007308+00:00",
+   "inputs_fingerprint": "eff0f5ad2c44272c",
+   "markets": {
+    "result": {
+     "model_version": "dc-decay-epl-v1-shadow",
+     "evidence": {
+      "status": "shadow",
+      "strength": "none"
+     },
+     "pick": {
+      "key": "H",
+      "label": "Man United win",
+      "p": 0.3849,
+      "fair_odds": "≈13/8"
+     },
+     "tier": "shadow",
+     "selections": [
+      {
+       "key": "H",
+       "label": "Man United win",
+       "p": 0.3849,
+       "fair_odds": "≈13/8"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.259,
+       "fair_odds": "≈11/4"
+      },
+      {
+       "key": "A",
+       "label": "Newcastle win",
+       "p": 0.3561,
+       "fair_odds": "≈7/4"
+      }
+     ]
+    }
+   },
+   "sources": [
+    "football-data.org",
+    "openligadb",
+    "openfootball"
+   ],
+   "origin": "shadow",
+   "sha256": "a1a6eb4b7d9c5555e69d0b863bdf9168b29e79caa811f23663c6116493b80f45"
   }
  ]
 }
