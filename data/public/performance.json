@@ -1,44 +1,44 @@
 {
- "generated_at": "2026-12-19T12:44:52.315024+00:00",
+ "generated_at": "2026-12-19T23:29:34.593561+00:00",
  "min_report_n": 20,
  "markets": {
   "result": {
-   "n": 85,
-   "hits": 41,
-   "brier": 0.6096,
-   "logloss": 1.0133,
-   "pick_hit_rate": 0.4824,
-   "mean_pick_p": 0.484,
+   "n": 90,
+   "hits": 44,
+   "brier": 0.6109,
+   "logloss": 1.0143,
+   "pick_hit_rate": 0.4889,
+   "mean_pick_p": 0.4872,
    "sufficient_sample": true
   },
   "goals": {
-   "n": 70,
-   "hits": 35,
-   "brier": 0.2494,
-   "logloss": 0.6919,
-   "pick_hit_rate": 0.5,
-   "mean_pick_p": 0.5631,
+   "n": 75,
+   "hits": 39,
+   "brier": 0.2485,
+   "logloss": 0.6901,
+   "pick_hit_rate": 0.52,
+   "mean_pick_p": 0.5632,
    "sufficient_sample": true
   },
   "btts": {
-   "n": 70,
-   "hits": 37,
-   "brier": 0.2545,
-   "logloss": 0.7024,
-   "pick_hit_rate": 0.5286,
-   "mean_pick_p": 0.5675,
+   "n": 75,
+   "hits": 41,
+   "brier": 0.2513,
+   "logloss": 0.6958,
+   "pick_hit_rate": 0.5467,
+   "mean_pick_p": 0.5673,
    "sufficient_sample": true
   }
  },
  "bands": {
   "result": {
    "40-50%": {
-    "n": 36,
-    "hits": 20,
-    "brier": 0.6074,
-    "logloss": 1.0122,
-    "pick_hit_rate": 0.5556,
-    "mean_pick_p": 0.4526,
+    "n": 39,
+    "hits": 22,
+    "brier": 0.6044,
+    "logloss": 1.0078,
+    "pick_hit_rate": 0.5641,
+    "mean_pick_p": 0.454,
     "sufficient_sample": true
    },
    "80-100%": {
@@ -51,12 +51,12 @@
     "sufficient_sample": false
    },
    "50-60%": {
-    "n": 24,
-    "hits": 12,
-    "brier": 0.6275,
-    "logloss": 1.038,
-    "pick_hit_rate": 0.5,
-    "mean_pick_p": 0.5471,
+    "n": 25,
+    "hits": 13,
+    "brier": 0.6128,
+    "logloss": 1.018,
+    "pick_hit_rate": 0.52,
+    "mean_pick_p": 0.5487,
     "sufficient_sample": true
    },
    "0-40%": {
@@ -76,36 +76,45 @@
     "pick_hit_rate": 0.7143,
     "mean_pick_p": 0.6316,
     "sufficient_sample": false
+   },
+   "70-80%": {
+    "n": 1,
+    "hits": 0,
+    "brier": 1.2014,
+    "logloss": 1.7476,
+    "pick_hit_rate": 0.0,
+    "mean_pick_p": 0.7117,
+    "sufficient_sample": false
    }
   },
   "goals": {
    "50-60%": {
-    "n": 66,
-    "hits": 33,
-    "brier": 0.2485,
-    "logloss": 0.6901,
-    "pick_hit_rate": 0.5,
-    "mean_pick_p": 0.5605,
+    "n": 70,
+    "hits": 37,
+    "brier": 0.2458,
+    "logloss": 0.6846,
+    "pick_hit_rate": 0.5286,
+    "mean_pick_p": 0.56,
     "sufficient_sample": true
    },
    "60-70%": {
-    "n": 4,
+    "n": 5,
     "hits": 2,
-    "brier": 0.2643,
-    "logloss": 0.7227,
-    "pick_hit_rate": 0.5,
-    "mean_pick_p": 0.6057,
+    "brier": 0.2862,
+    "logloss": 0.7671,
+    "pick_hit_rate": 0.4,
+    "mean_pick_p": 0.6068,
     "sufficient_sample": false
    }
   },
   "btts": {
    "50-60%": {
-    "n": 68,
-    "hits": 37,
-    "brier": 0.2512,
-    "logloss": 0.6957,
-    "pick_hit_rate": 0.5441,
-    "mean_pick_p": 0.5664,
+    "n": 73,
+    "hits": 41,
+    "brier": 0.2481,
+    "logloss": 0.6893,
+    "pick_hit_rate": 0.5616,
+    "mean_pick_p": 0.5662,
     "sufficient_sample": true
    },
    "60-70%": {
@@ -131,34 +140,34 @@
     "sufficient_sample": false
    },
    "dc-public-v1": {
-    "n": 70,
-    "hits": 33,
-    "brier": 0.6189,
-    "logloss": 1.027,
-    "pick_hit_rate": 0.4714,
-    "mean_pick_p": 0.4813,
+    "n": 75,
+    "hits": 36,
+    "brier": 0.6199,
+    "logloss": 1.0272,
+    "pick_hit_rate": 0.48,
+    "mean_pick_p": 0.4853,
     "sufficient_sample": true
    }
   },
   "goals": {
    "dc-public-v1": {
-    "n": 70,
-    "hits": 35,
-    "brier": 0.2494,
-    "logloss": 0.6919,
-    "pick_hit_rate": 0.5,
-    "mean_pick_p": 0.5631,
+    "n": 75,
+    "hits": 39,
+    "brier": 0.2485,
+    "logloss": 0.6901,
+    "pick_hit_rate": 0.52,
+    "mean_pick_p": 0.5632,
     "sufficient_sample": true
    }
   },
   "btts": {
    "dc-public-v1": {
-    "n": 70,
-    "hits": 37,
-    "brier": 0.2545,
-    "logloss": 0.7024,
-    "pick_hit_rate": 0.5286,
-    "mean_pick_p": 0.5675,
+    "n": 75,
+    "hits": 41,
+    "brier": 0.2513,
+    "logloss": 0.6958,
+    "pick_hit_rate": 0.5467,
+    "mean_pick_p": 0.5673,
     "sufficient_sample": true
    }
   }
@@ -174,12 +183,12 @@
    "sufficient_sample": false
   },
   "L1": {
-   "n": 65,
-   "hits": 30,
-   "brier": 0.6198,
-   "logloss": 1.028,
-   "pick_hit_rate": 0.4615,
-   "mean_pick_p": 0.4853,
+   "n": 70,
+   "hits": 33,
+   "brier": 0.6208,
+   "logloss": 1.0282,
+   "pick_hit_rate": 0.4714,
+   "mean_pick_p": 0.4893,
    "sufficient_sample": true
   },
   "T3": {
@@ -194,30 +203,30 @@
  },
  "teams": {
   "Brentford": {
-   "n": 8,
+   "n": 9,
    "hits": 5,
-   "brier": 0.576,
-   "logloss": 0.9666,
-   "pick_hit_rate": 0.625,
-   "mean_pick_p": 0.445,
+   "brier": 0.605,
+   "logloss": 1.0067,
+   "pick_hit_rate": 0.5556,
+   "mean_pick_p": 0.4492,
    "sufficient_sample": false
   },
   "Liverpool": {
-   "n": 9,
-   "hits": 6,
-   "brier": 0.502,
-   "logloss": 0.8623,
-   "pick_hit_rate": 0.6667,
-   "mean_pick_p": 0.4967,
+   "n": 10,
+   "hits": 7,
+   "brier": 0.4777,
+   "logloss": 0.8297,
+   "pick_hit_rate": 0.7,
+   "mean_pick_p": 0.5056,
    "sufficient_sample": false
   },
   "Man City": {
-   "n": 9,
-   "hits": 2,
-   "brier": 0.7749,
-   "logloss": 1.2339,
-   "pick_hit_rate": 0.2222,
-   "mean_pick_p": 0.5832,
+   "n": 10,
+   "hits": 3,
+   "brier": 0.7404,
+   "logloss": 1.187,
+   "pick_hit_rate": 0.3,
+   "mean_pick_p": 0.5715,
    "sufficient_sample": false
   },
   "Ipswich": {
@@ -230,12 +239,12 @@
    "sufficient_sample": false
   },
   "Newcastle": {
-   "n": 9,
+   "n": 10,
    "hits": 3,
-   "brier": 0.7118,
-   "logloss": 1.1627,
-   "pick_hit_rate": 0.3333,
-   "mean_pick_p": 0.481,
+   "brier": 0.7243,
+   "logloss": 1.1792,
+   "pick_hit_rate": 0.3,
+   "mean_pick_p": 0.4813,
    "sufficient_sample": false
   },
   "Aston Villa": {
@@ -248,12 +257,12 @@
    "sufficient_sample": false
   },
   "Bournemouth": {
-   "n": 9,
+   "n": 10,
    "hits": 5,
-   "brier": 0.5674,
-   "logloss": 0.9579,
-   "pick_hit_rate": 0.5556,
-   "mean_pick_p": 0.4395,
+   "brier": 0.6308,
+   "logloss": 1.0368,
+   "pick_hit_rate": 0.5,
+   "mean_pick_p": 0.4668,
    "sufficient_sample": false
   },
   "Sunderland": {
@@ -284,12 +293,12 @@
    "sufficient_sample": false
   },
   "Leeds": {
-   "n": 9,
-   "hits": 5,
-   "brier": 0.5393,
-   "logloss": 0.921,
-   "pick_hit_rate": 0.5556,
-   "mean_pick_p": 0.4904,
+   "n": 10,
+   "hits": 6,
+   "brier": 0.5292,
+   "logloss": 0.9063,
+   "pick_hit_rate": 0.6,
+   "mean_pick_p": 0.4875,
    "sufficient_sample": false
   },
   "Man United": {
@@ -338,39 +347,39 @@
    "sufficient_sample": false
   },
   "Tottenham": {
-   "n": 8,
-   "hits": 4,
-   "brier": 0.6048,
-   "logloss": 1.003,
-   "pick_hit_rate": 0.5,
-   "mean_pick_p": 0.4887,
+   "n": 9,
+   "hits": 5,
+   "brier": 0.5664,
+   "logloss": 0.9511,
+   "pick_hit_rate": 0.5556,
+   "mean_pick_p": 0.4994,
    "sufficient_sample": false
   },
   "Coventry": {
-   "n": 7,
+   "n": 8,
    "hits": 6,
-   "brier": 0.41,
-   "logloss": 0.7381,
-   "pick_hit_rate": 0.8571,
-   "mean_pick_p": 0.4854,
+   "brier": 0.509,
+   "logloss": 0.8643,
+   "pick_hit_rate": 0.75,
+   "mean_pick_p": 0.5137,
    "sufficient_sample": false
   },
   "Hull": {
-   "n": 7,
-   "hits": 3,
-   "brier": 0.6415,
-   "logloss": 1.0639,
-   "pick_hit_rate": 0.4286,
-   "mean_pick_p": 0.4311,
+   "n": 8,
+   "hits": 4,
+   "brier": 0.6151,
+   "logloss": 1.0265,
+   "pick_hit_rate": 0.5,
+   "mean_pick_p": 0.4354,
    "sufficient_sample": false
   },
   "Fulham": {
-   "n": 7,
-   "hits": 2,
-   "brier": 0.7633,
-   "logloss": 1.2183,
-   "pick_hit_rate": 0.2857,
-   "mean_pick_p": 0.4404,
+   "n": 8,
+   "hits": 3,
+   "brier": 0.7226,
+   "logloss": 1.1628,
+   "pick_hit_rate": 0.375,
+   "mean_pick_p": 0.443,
    "sufficient_sample": false
   }
  },
@@ -799,94 +808,119 @@
    "kickoff_utc": "2026-12-14T20:00:00Z",
    "won": true,
    "brier": 0.36806
+  },
+  {
+   "kickoff_utc": "2026-12-19T12:30:00Z",
+   "won": false,
+   "brier": 0.83694
+  },
+  {
+   "kickoff_utc": "2026-12-19T15:00:00Z",
+   "won": false,
+   "brier": 1.20143
+  },
+  {
+   "kickoff_utc": "2026-12-19T15:00:00Z",
+   "won": true,
+   "brier": 0.43809
+  },
+  {
+   "kickoff_utc": "2026-12-19T15:00:00Z",
+   "won": true,
+   "brier": 0.43004
+  },
+  {
+   "kickoff_utc": "2026-12-19T17:30:00Z",
+   "won": true,
+   "brier": 0.25957
   }
  ],
  "most_likely": {
-  "n": 65,
-  "hits": 35,
-  "brier": 0.2499,
-  "logloss": 0.6929,
-  "pick_hit_rate": 0.5385,
-  "mean_pick_p": 0.5754,
+  "n": 70,
+  "hits": 38,
+  "brier": 0.2513,
+  "logloss": 0.6963,
+  "pick_hit_rate": 0.5429,
+  "mean_pick_p": 0.5766,
   "sufficient_sample": true
  },
  "most_likely_by_market": {
   "goals": {
-   "n": 14,
-   "hits": 9,
-   "brier": 0.2339,
-   "logloss": 0.6608,
-   "pick_hit_rate": 0.6429,
-   "mean_pick_p": 0.5962,
+   "n": 15,
+   "hits": 10,
+   "brier": 0.2302,
+   "logloss": 0.6532,
+   "pick_hit_rate": 0.6667,
+   "mean_pick_p": 0.5951,
    "sufficient_sample": false
   },
   "btts": {
-   "n": 44,
-   "hits": 22,
-   "brier": 0.256,
-   "logloss": 0.7053,
-   "pick_hit_rate": 0.5,
-   "mean_pick_p": 0.5614,
+   "n": 47,
+   "hits": 24,
+   "brier": 0.2538,
+   "logloss": 0.7009,
+   "pick_hit_rate": 0.5106,
+   "mean_pick_p": 0.5611,
    "sufficient_sample": true
   },
   "result": {
-   "n": 7,
+   "n": 8,
    "hits": 4,
-   "brier": 0.243,
-   "logloss": 0.679,
-   "pick_hit_rate": 0.5714,
-   "mean_pick_p": 0.6216,
+   "brier": 0.276,
+   "logloss": 0.7496,
+   "pick_hit_rate": 0.5,
+   "mean_pick_p": 0.6329,
    "sufficient_sample": false
   }
  },
  "decisions": {
-  "most_likely:most_likely": 65,
-  "best_value:no_bet": 70,
+  "most_likely:most_likely": 70,
+  "best_value:no_bet": 75,
   "most_likely:no_bet": 5
  },
- "evaluated_matches": 85,
- "published_records": 2370,
+ "evaluated_matches": 90,
+ "published_records": 2415,
  "by_competition": {
   "BL1": {
    "min_report_n": 20,
    "markets": {
     "result": {
-     "n": 55,
-     "hits": 27,
-     "brier": 0.6185,
-     "logloss": 1.0337,
-     "pick_hit_rate": 0.4909,
-     "mean_pick_p": 0.5485,
+     "n": 60,
+     "hits": 29,
+     "brier": 0.6207,
+     "logloss": 1.036,
+     "pick_hit_rate": 0.4833,
+     "mean_pick_p": 0.5469,
      "sufficient_sample": true
     },
     "goals": {
-     "n": 55,
-     "hits": 37,
-     "brier": 0.2239,
-     "logloss": 0.6408,
-     "pick_hit_rate": 0.6727,
-     "mean_pick_p": 0.6252,
+     "n": 60,
+     "hits": 40,
+     "brier": 0.2261,
+     "logloss": 0.6454,
+     "pick_hit_rate": 0.6667,
+     "mean_pick_p": 0.626,
      "sufficient_sample": true
     },
     "btts": {
-     "n": 55,
-     "hits": 35,
-     "brier": 0.2291,
-     "logloss": 0.6508,
-     "pick_hit_rate": 0.6364,
-     "mean_pick_p": 0.5974,
+     "n": 60,
+     "hits": 39,
+     "brier": 0.2264,
+     "logloss": 0.6454,
+     "pick_hit_rate": 0.65,
+     "mean_pick_p": 0.5985,
      "sufficient_sample": true
     }
    },
    "bands": {
     "result": {
      "40-50%": {
-      "n": 16,
-      "hits": 6,
-      "brier": 0.6514,
-      "logloss": 1.0719,
-      "pick_hit_rate": 0.375,
-      "mean_pick_p": 0.4361,
+      "n": 18,
+      "hits": 7,
+      "brier": 0.6522,
+      "logloss": 1.0738,
+      "pick_hit_rate": 0.3889,
+      "mean_pick_p": 0.44,
       "sufficient_sample": false
      },
      "50-60%": {
@@ -899,21 +933,21 @@
       "sufficient_sample": true
      },
      "0-40%": {
-      "n": 4,
+      "n": 5,
       "hits": 2,
-      "brier": 0.6817,
-      "logloss": 1.1252,
-      "pick_hit_rate": 0.5,
-      "mean_pick_p": 0.393,
+      "brier": 0.6662,
+      "logloss": 1.099,
+      "pick_hit_rate": 0.4,
+      "mean_pick_p": 0.391,
       "sufficient_sample": false
      },
      "60-70%": {
-      "n": 6,
-      "hits": 4,
-      "brier": 0.5045,
-      "logloss": 0.8741,
-      "pick_hit_rate": 0.6667,
-      "mean_pick_p": 0.6426,
+      "n": 8,
+      "hits": 5,
+      "brier": 0.5414,
+      "logloss": 0.9222,
+      "pick_hit_rate": 0.625,
+      "mean_pick_p": 0.6471,
       "sufficient_sample": false
      },
      "70-80%": {
@@ -937,12 +971,12 @@
     },
     "goals": {
      "60-70%": {
-      "n": 45,
-      "hits": 31,
-      "brier": 0.2225,
-      "logloss": 0.6382,
-      "pick_hit_rate": 0.6889,
-      "mean_pick_p": 0.6387,
+      "n": 50,
+      "hits": 34,
+      "brier": 0.2254,
+      "logloss": 0.644,
+      "pick_hit_rate": 0.68,
+      "mean_pick_p": 0.6383,
       "sufficient_sample": true
      },
      "50-60%": {
@@ -957,21 +991,21 @@
     },
     "btts": {
      "50-60%": {
-      "n": 27,
-      "hits": 14,
-      "brier": 0.2489,
-      "logloss": 0.6909,
-      "pick_hit_rate": 0.5185,
-      "mean_pick_p": 0.5778,
+      "n": 29,
+      "hits": 16,
+      "brier": 0.2429,
+      "logloss": 0.6788,
+      "pick_hit_rate": 0.5517,
+      "mean_pick_p": 0.5792,
       "sufficient_sample": true
      },
      "60-70%": {
-      "n": 28,
-      "hits": 21,
-      "brier": 0.2099,
-      "logloss": 0.6122,
-      "pick_hit_rate": 0.75,
-      "mean_pick_p": 0.6162,
+      "n": 31,
+      "hits": 23,
+      "brier": 0.211,
+      "logloss": 0.6141,
+      "pick_hit_rate": 0.7419,
+      "mean_pick_p": 0.6166,
       "sufficient_sample": true
      }
     }
@@ -979,34 +1013,34 @@
    "versions": {
     "result": {
      "dc-public-v1": {
-      "n": 55,
-      "hits": 27,
-      "brier": 0.6185,
-      "logloss": 1.0337,
-      "pick_hit_rate": 0.4909,
-      "mean_pick_p": 0.5485,
+      "n": 60,
+      "hits": 29,
+      "brier": 0.6207,
+      "logloss": 1.036,
+      "pick_hit_rate": 0.4833,
+      "mean_pick_p": 0.5469,
       "sufficient_sample": true
      }
     },
     "goals": {
      "dc-public-v1": {
-      "n": 55,
-      "hits": 37,
-      "brier": 0.2239,
-      "logloss": 0.6408,
-      "pick_hit_rate": 0.6727,
-      "mean_pick_p": 0.6252,
+      "n": 60,
+      "hits": 40,
+      "brier": 0.2261,
+      "logloss": 0.6454,
+      "pick_hit_rate": 0.6667,
+      "mean_pick_p": 0.626,
       "sufficient_sample": true
      }
     },
     "btts": {
      "dc-public-v1": {
-      "n": 55,
-      "hits": 35,
-      "brier": 0.2291,
-      "logloss": 0.6508,
-      "pick_hit_rate": 0.6364,
-      "mean_pick_p": 0.5974,
+      "n": 60,
+      "hits": 39,
+      "brier": 0.2264,
+      "logloss": 0.6454,
+      "pick_hit_rate": 0.65,
+      "mean_pick_p": 0.5985,
       "sufficient_sample": true
      }
     }
@@ -1022,41 +1056,41 @@
      "sufficient_sample": false
     },
     "L1": {
-     "n": 49,
-     "hits": 24,
-     "brier": 0.6149,
-     "logloss": 1.0286,
-     "pick_hit_rate": 0.4898,
-     "mean_pick_p": 0.5635,
+     "n": 54,
+     "hits": 26,
+     "brier": 0.6177,
+     "logloss": 1.0316,
+     "pick_hit_rate": 0.4815,
+     "mean_pick_p": 0.5603,
      "sufficient_sample": true
     }
    },
    "teams": {
     "Elversberg": {
-     "n": 6,
+     "n": 7,
      "hits": 2,
-     "brier": 0.7025,
-     "logloss": 1.1227,
-     "pick_hit_rate": 0.3333,
-     "mean_pick_p": 0.4721,
+     "brier": 0.7641,
+     "logloss": 1.2084,
+     "pick_hit_rate": 0.2857,
+     "mean_pick_p": 0.4986,
      "sufficient_sample": false
     },
     "Mainz": {
-     "n": 6,
+     "n": 7,
      "hits": 4,
-     "brier": 0.5492,
-     "logloss": 0.9346,
-     "pick_hit_rate": 0.6667,
-     "mean_pick_p": 0.5287,
+     "brier": 0.5952,
+     "logloss": 0.9998,
+     "pick_hit_rate": 0.5714,
+     "mean_pick_p": 0.5228,
      "sufficient_sample": false
     },
     "Augsburg": {
-     "n": 6,
-     "hits": 4,
-     "brier": 0.4695,
-     "logloss": 0.8153,
-     "pick_hit_rate": 0.6667,
-     "mean_pick_p": 0.5234,
+     "n": 7,
+     "hits": 5,
+     "brier": 0.4661,
+     "logloss": 0.8113,
+     "pick_hit_rate": 0.7143,
+     "mean_pick_p": 0.5136,
      "sufficient_sample": false
     },
     "Freiburg": {
@@ -1069,12 +1103,12 @@
      "sufficient_sample": false
     },
     "Leverkusen": {
-     "n": 6,
-     "hits": 4,
-     "brier": 0.4561,
-     "logloss": 0.7987,
-     "pick_hit_rate": 0.6667,
-     "mean_pick_p": 0.5788,
+     "n": 7,
+     "hits": 5,
+     "brier": 0.4153,
+     "logloss": 0.7433,
+     "pick_hit_rate": 0.7143,
+     "mean_pick_p": 0.5908,
      "sufficient_sample": false
     },
     "Stuttgart": {
@@ -1096,12 +1130,12 @@
      "sufficient_sample": false
     },
     "Paderborn": {
-     "n": 6,
-     "hits": 2,
-     "brier": 0.599,
-     "logloss": 0.9962,
-     "pick_hit_rate": 0.3333,
-     "mean_pick_p": 0.5492,
+     "n": 7,
+     "hits": 3,
+     "brier": 0.5772,
+     "logloss": 0.9664,
+     "pick_hit_rate": 0.4286,
+     "mean_pick_p": 0.5357,
      "sufficient_sample": false
     },
     "Schalke 04": {
@@ -1114,12 +1148,12 @@
      "sufficient_sample": false
     },
     "RB Leipzig": {
-     "n": 6,
+     "n": 7,
      "hits": 2,
-     "brier": 0.6737,
-     "logloss": 1.1163,
-     "pick_hit_rate": 0.3333,
-     "mean_pick_p": 0.5357,
+     "brier": 0.6638,
+     "logloss": 1.0989,
+     "pick_hit_rate": 0.2857,
+     "mean_pick_p": 0.5139,
      "sufficient_sample": false
     },
     "Werder Bremen": {
@@ -1150,12 +1184,12 @@
      "sufficient_sample": false
     },
     "Dortmund": {
-     "n": 6,
+     "n": 7,
      "hits": 4,
-     "brier": 0.5084,
-     "logloss": 0.8676,
-     "pick_hit_rate": 0.6667,
-     "mean_pick_p": 0.5897,
+     "brier": 0.5221,
+     "logloss": 0.8857,
+     "pick_hit_rate": 0.5714,
+     "mean_pick_p": 0.5602,
      "sufficient_sample": false
     },
     "Union Berlin": {
@@ -1168,30 +1202,30 @@
      "sufficient_sample": false
     },
     "FC Koln": {
-     "n": 6,
+     "n": 7,
      "hits": 2,
-     "brier": 0.7783,
-     "logloss": 1.2816,
-     "pick_hit_rate": 0.3333,
-     "mean_pick_p": 0.5521,
+     "brier": 0.7916,
+     "logloss": 1.2972,
+     "pick_hit_rate": 0.2857,
+     "mean_pick_p": 0.5428,
      "sufficient_sample": false
     },
     "Eintracht Frankfurt": {
-     "n": 6,
-     "hits": 3,
-     "brier": 0.6353,
-     "logloss": 1.0697,
-     "pick_hit_rate": 0.5,
-     "mean_pick_p": 0.4978,
+     "n": 7,
+     "hits": 4,
+     "brier": 0.5689,
+     "logloss": 0.9756,
+     "pick_hit_rate": 0.5714,
+     "mean_pick_p": 0.5214,
      "sufficient_sample": false
     },
     "Hamburg": {
-     "n": 6,
+     "n": 7,
      "hits": 3,
-     "brier": 0.7553,
-     "logloss": 1.2534,
-     "pick_hit_rate": 0.5,
-     "mean_pick_p": 0.5384,
+     "brier": 0.8094,
+     "logloss": 1.3205,
+     "pick_hit_rate": 0.4286,
+     "mean_pick_p": 0.5554,
      "sufficient_sample": false
     }
    },
@@ -1470,25 +1504,50 @@
      "kickoff_utc": "2026-12-18T19:30:00Z",
      "won": true,
      "brier": 0.03703
+    },
+    {
+     "kickoff_utc": "2026-12-19T14:30:00Z",
+     "won": true,
+     "brier": 0.44604
+    },
+    {
+     "kickoff_utc": "2026-12-19T14:30:00Z",
+     "won": false,
+     "brier": 1.13397
+    },
+    {
+     "kickoff_utc": "2026-12-19T14:30:00Z",
+     "won": true,
+     "brier": 0.17035
+    },
+    {
+     "kickoff_utc": "2026-12-19T14:30:00Z",
+     "won": false,
+     "brier": 0.87116
+    },
+    {
+     "kickoff_utc": "2026-12-19T17:30:00Z",
+     "won": false,
+     "brier": 0.60446
     }
    ],
    "most_likely": {
-    "n": 49,
-    "hits": 34,
-    "brier": 0.219,
-    "logloss": 0.6397,
-    "pick_hit_rate": 0.6939,
-    "mean_pick_p": 0.649,
+    "n": 54,
+    "hits": 37,
+    "brier": 0.2219,
+    "logloss": 0.645,
+    "pick_hit_rate": 0.6852,
+    "mean_pick_p": 0.6476,
     "sufficient_sample": true
    },
    "most_likely_by_market": {
     "goals": {
-     "n": 37,
-     "hits": 26,
-     "brier": 0.2104,
-     "logloss": 0.6125,
-     "pick_hit_rate": 0.7027,
-     "mean_pick_p": 0.6217,
+     "n": 42,
+     "hits": 29,
+     "brier": 0.2152,
+     "logloss": 0.6225,
+     "pick_hit_rate": 0.6905,
+     "mean_pick_p": 0.6232,
      "sufficient_sample": true
     },
     "result": {
@@ -1503,11 +1562,11 @@
    },
    "decisions": {
     "most_likely:no_bet": 6,
-    "best_value:no_bet": 55,
-    "most_likely:most_likely": 49
+    "best_value:no_bet": 60,
+    "most_likely:most_likely": 54
    },
-   "evaluated_matches": 55,
-   "published_records": 1472
+   "evaluated_matches": 60,
+   "published_records": 1482
   },
   "CL": {
    "min_report_n": 20,
@@ -3715,29 +3774,29 @@
    "min_report_n": 20,
    "markets": {
     "result": {
-     "n": 109,
-     "hits": 50,
-     "brier": 0.6383,
-     "logloss": 1.0565,
-     "pick_hit_rate": 0.4587,
-     "mean_pick_p": 0.4841,
+     "n": 120,
+     "hits": 54,
+     "brier": 0.6379,
+     "logloss": 1.0545,
+     "pick_hit_rate": 0.45,
+     "mean_pick_p": 0.4849,
      "sufficient_sample": true
     },
     "goals": {
-     "n": 109,
-     "hits": 54,
-     "brier": 0.2524,
-     "logloss": 0.698,
-     "pick_hit_rate": 0.4954,
-     "mean_pick_p": 0.5227,
+     "n": 120,
+     "hits": 62,
+     "brier": 0.2516,
+     "logloss": 0.6964,
+     "pick_hit_rate": 0.5167,
+     "mean_pick_p": 0.5222,
      "sufficient_sample": true
     },
     "btts": {
-     "n": 109,
-     "hits": 58,
-     "brier": 0.2465,
-     "logloss": 0.6861,
-     "pick_hit_rate": 0.5321,
+     "n": 120,
+     "hits": 67,
+     "brier": 0.2451,
+     "logloss": 0.6833,
+     "pick_hit_rate": 0.5583,
      "mean_pick_p": 0.5363,
      "sufficient_sample": true
     }
@@ -3745,39 +3804,39 @@
    "bands": {
     "result": {
      "40-50%": {
-      "n": 47,
-      "hits": 24,
-      "brier": 0.6217,
-      "logloss": 1.0362,
-      "pick_hit_rate": 0.5106,
-      "mean_pick_p": 0.4477,
+      "n": 51,
+      "hits": 25,
+      "brier": 0.6255,
+      "logloss": 1.0405,
+      "pick_hit_rate": 0.4902,
+      "mean_pick_p": 0.4488,
       "sufficient_sample": true
      },
      "50-60%": {
-      "n": 22,
-      "hits": 11,
-      "brier": 0.6307,
-      "logloss": 1.0375,
-      "pick_hit_rate": 0.5,
-      "mean_pick_p": 0.5501,
+      "n": 26,
+      "hits": 12,
+      "brier": 0.6451,
+      "logloss": 1.0551,
+      "pick_hit_rate": 0.4615,
+      "mean_pick_p": 0.5495,
       "sufficient_sample": true
      },
      "0-40%": {
-      "n": 23,
-      "hits": 6,
-      "brier": 0.6769,
-      "logloss": 1.1145,
-      "pick_hit_rate": 0.2609,
-      "mean_pick_p": 0.3789,
+      "n": 25,
+      "hits": 7,
+      "brier": 0.6696,
+      "logloss": 1.1027,
+      "pick_hit_rate": 0.28,
+      "mean_pick_p": 0.3797,
       "sufficient_sample": true
      },
      "60-70%": {
-      "n": 15,
-      "hits": 9,
-      "brier": 0.5527,
-      "logloss": 0.928,
-      "pick_hit_rate": 0.6,
-      "mean_pick_p": 0.6292,
+      "n": 16,
+      "hits": 10,
+      "brier": 0.5316,
+      "logloss": 0.8997,
+      "pick_hit_rate": 0.625,
+      "mean_pick_p": 0.6287,
       "sufficient_sample": false
      },
      "70-80%": {
@@ -3792,22 +3851,22 @@
     },
     "goals": {
      "50-60%": {
-      "n": 109,
-      "hits": 54,
-      "brier": 0.2524,
-      "logloss": 0.698,
-      "pick_hit_rate": 0.4954,
-      "mean_pick_p": 0.5227,
+      "n": 120,
+      "hits": 62,
+      "brier": 0.2516,
+      "logloss": 0.6964,
+      "pick_hit_rate": 0.5167,
+      "mean_pick_p": 0.5222,
       "sufficient_sample": true
      }
     },
     "btts": {
      "50-60%": {
-      "n": 109,
-      "hits": 58,
-      "brier": 0.2465,
-      "logloss": 0.6861,
-      "pick_hit_rate": 0.5321,
+      "n": 120,
+      "hits": 67,
+      "brier": 0.2451,
+      "logloss": 0.6833,
+      "pick_hit_rate": 0.5583,
       "mean_pick_p": 0.5363,
       "sufficient_sample": true
      }
@@ -3816,33 +3875,33 @@
    "versions": {
     "result": {
      "dc-public-v1": {
-      "n": 109,
-      "hits": 50,
-      "brier": 0.6383,
-      "logloss": 1.0565,
-      "pick_hit_rate": 0.4587,
-      "mean_pick_p": 0.4841,
+      "n": 120,
+      "hits": 54,
+      "brier": 0.6379,
+      "logloss": 1.0545,
+      "pick_hit_rate": 0.45,
+      "mean_pick_p": 0.4849,
       "sufficient_sample": true
      }
     },
     "goals": {
      "dc-public-v1": {
-      "n": 109,
-      "hits": 54,
-      "brier": 0.2524,
-      "logloss": 0.698,
-      "pick_hit_rate": 0.4954,
-      "mean_pick_p": 0.5227,
+      "n": 120,
+      "hits": 62,
+      "brier": 0.2516,
+      "logloss": 0.6964,
+      "pick_hit_rate": 0.5167,
+      "mean_pick_p": 0.5222,
       "sufficient_sample": true
      }
     },
     "btts": {
      "dc-public-v1": {
-      "n": 109,
-      "hits": 58,
-      "brier": 0.2465,
-      "logloss": 0.6861,
-      "pick_hit_rate": 0.5321,
+      "n": 120,
+      "hits": 67,
+      "brier": 0.2451,
+      "logloss": 0.6833,
+      "pick_hit_rate": 0.5583,
       "mean_pick_p": 0.5363,
       "sufficient_sample": true
      }
@@ -3850,12 +3909,12 @@
    },
    "tiers": {
     "L1": {
-     "n": 109,
-     "hits": 50,
-     "brier": 0.6383,
-     "logloss": 1.0565,
-     "pick_hit_rate": 0.4587,
-     "mean_pick_p": 0.4841,
+     "n": 120,
+     "hits": 54,
+     "brier": 0.6379,
+     "logloss": 1.0545,
+     "pick_hit_rate": 0.45,
+     "mean_pick_p": 0.4849,
      "sufficient_sample": true
     }
    },
@@ -3870,183 +3929,183 @@
      "sufficient_sample": false
     },
     "Wrexham": {
-     "n": 9,
-     "hits": 4,
-     "brier": 0.593,
-     "logloss": 1.0005,
-     "pick_hit_rate": 0.4444,
-     "mean_pick_p": 0.4509,
+     "n": 10,
+     "hits": 5,
+     "brier": 0.5735,
+     "logloss": 0.9728,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.4543,
      "sufficient_sample": false
     },
     "Lincoln": {
-     "n": 9,
+     "n": 10,
      "hits": 6,
-     "brier": 0.5798,
-     "logloss": 0.9672,
-     "pick_hit_rate": 0.6667,
-     "mean_pick_p": 0.5164,
+     "brier": 0.6135,
+     "logloss": 1.0111,
+     "pick_hit_rate": 0.6,
+     "mean_pick_p": 0.5201,
      "sufficient_sample": false
     },
     "Birmingham": {
-     "n": 9,
+     "n": 10,
      "hits": 4,
-     "brier": 0.7012,
-     "logloss": 1.1456,
-     "pick_hit_rate": 0.4444,
-     "mean_pick_p": 0.462,
+     "brier": 0.6914,
+     "logloss": 1.13,
+     "pick_hit_rate": 0.4,
+     "mean_pick_p": 0.4546,
      "sufficient_sample": false
     },
     "Norwich": {
-     "n": 9,
+     "n": 10,
      "hits": 2,
-     "brier": 0.6872,
-     "logloss": 1.1328,
-     "pick_hit_rate": 0.2222,
-     "mean_pick_p": 0.4778,
+     "brier": 0.6894,
+     "logloss": 1.1334,
+     "pick_hit_rate": 0.2,
+     "mean_pick_p": 0.473,
      "sufficient_sample": false
     },
     "Watford": {
-     "n": 9,
-     "hits": 5,
-     "brier": 0.5766,
-     "logloss": 0.9654,
-     "pick_hit_rate": 0.5556,
-     "mean_pick_p": 0.484,
+     "n": 10,
+     "hits": 6,
+     "brier": 0.5758,
+     "logloss": 0.9633,
+     "pick_hit_rate": 0.6,
+     "mean_pick_p": 0.4745,
      "sufficient_sample": false
     },
     "Stoke": {
-     "n": 9,
+     "n": 10,
      "hits": 4,
-     "brier": 0.5948,
-     "logloss": 0.9991,
-     "pick_hit_rate": 0.4444,
-     "mean_pick_p": 0.4356,
+     "brier": 0.6167,
+     "logloss": 1.0285,
+     "pick_hit_rate": 0.4,
+     "mean_pick_p": 0.4393,
      "sufficient_sample": false
     },
     "Preston": {
-     "n": 9,
+     "n": 10,
      "hits": 3,
-     "brier": 0.7746,
-     "logloss": 1.2436,
-     "pick_hit_rate": 0.3333,
-     "mean_pick_p": 0.5149,
+     "brier": 0.787,
+     "logloss": 1.2585,
+     "pick_hit_rate": 0.3,
+     "mean_pick_p": 0.517,
      "sufficient_sample": false
     },
     "Bolton": {
-     "n": 9,
-     "hits": 3,
-     "brier": 0.7031,
-     "logloss": 1.1528,
-     "pick_hit_rate": 0.3333,
-     "mean_pick_p": 0.4551,
+     "n": 10,
+     "hits": 4,
+     "brier": 0.6896,
+     "logloss": 1.132,
+     "pick_hit_rate": 0.4,
+     "mean_pick_p": 0.4485,
      "sufficient_sample": false
     },
     "Bristol City": {
-     "n": 9,
+     "n": 10,
      "hits": 5,
-     "brier": 0.5023,
-     "logloss": 0.8681,
-     "pick_hit_rate": 0.5556,
-     "mean_pick_p": 0.4541,
+     "brier": 0.5281,
+     "logloss": 0.9021,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.4543,
      "sufficient_sample": false
     },
     "Burnley": {
-     "n": 9,
+     "n": 10,
      "hits": 1,
-     "brier": 0.798,
-     "logloss": 1.2632,
-     "pick_hit_rate": 0.1111,
-     "mean_pick_p": 0.4847,
+     "brier": 0.7996,
+     "logloss": 1.2662,
+     "pick_hit_rate": 0.1,
+     "mean_pick_p": 0.4835,
      "sufficient_sample": false
     },
     "Portsmouth": {
-     "n": 9,
-     "hits": 4,
-     "brier": 0.69,
-     "logloss": 1.1221,
-     "pick_hit_rate": 0.4444,
-     "mean_pick_p": 0.4281,
+     "n": 10,
+     "hits": 5,
+     "brier": 0.6468,
+     "logloss": 1.0633,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.4439,
      "sufficient_sample": false
     },
     "Middlesbrough": {
-     "n": 9,
-     "hits": 5,
-     "brier": 0.5455,
-     "logloss": 0.9181,
-     "pick_hit_rate": 0.5556,
-     "mean_pick_p": 0.5222,
+     "n": 10,
+     "hits": 6,
+     "brier": 0.5168,
+     "logloss": 0.8797,
+     "pick_hit_rate": 0.6,
+     "mean_pick_p": 0.5286,
      "sufficient_sample": false
     },
     "Charlton": {
-     "n": 9,
+     "n": 10,
      "hits": 5,
-     "brier": 0.5189,
-     "logloss": 0.8942,
-     "pick_hit_rate": 0.5556,
-     "mean_pick_p": 0.4889,
+     "brier": 0.5494,
+     "logloss": 0.9324,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.4909,
      "sufficient_sample": false
     },
     "Millwall": {
-     "n": 9,
+     "n": 10,
      "hits": 5,
-     "brier": 0.6469,
-     "logloss": 1.0602,
-     "pick_hit_rate": 0.5556,
-     "mean_pick_p": 0.4381,
+     "brier": 0.6646,
+     "logloss": 1.0818,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.4452,
      "sufficient_sample": false
     },
     "Derby": {
-     "n": 9,
+     "n": 10,
      "hits": 5,
-     "brier": 0.5478,
-     "logloss": 0.9232,
-     "pick_hit_rate": 0.5556,
-     "mean_pick_p": 0.5036,
+     "brier": 0.5847,
+     "logloss": 0.9715,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.5087,
      "sufficient_sample": false
     },
     "Southampton": {
-     "n": 9,
-     "hits": 4,
-     "brier": 0.6551,
-     "logloss": 1.0862,
-     "pick_hit_rate": 0.4444,
-     "mean_pick_p": 0.53,
+     "n": 10,
+     "hits": 5,
+     "brier": 0.6112,
+     "logloss": 1.0251,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.5391,
      "sufficient_sample": false
     },
     "QPR": {
-     "n": 9,
-     "hits": 5,
-     "brier": 0.5682,
-     "logloss": 0.9676,
-     "pick_hit_rate": 0.5556,
-     "mean_pick_p": 0.4881,
+     "n": 10,
+     "hits": 6,
+     "brier": 0.5512,
+     "logloss": 0.9433,
+     "pick_hit_rate": 0.6,
+     "mean_pick_p": 0.4878,
      "sufficient_sample": false
     },
     "Swansea": {
-     "n": 9,
+     "n": 10,
      "hits": 5,
-     "brier": 0.5795,
-     "logloss": 0.9752,
-     "pick_hit_rate": 0.5556,
-     "mean_pick_p": 0.4528,
+     "brier": 0.6115,
+     "logloss": 1.017,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.4611,
      "sufficient_sample": false
     },
     "Blackburn": {
-     "n": 9,
-     "hits": 3,
-     "brier": 0.6928,
-     "logloss": 1.1277,
-     "pick_hit_rate": 0.3333,
-     "mean_pick_p": 0.4413,
+     "n": 10,
+     "hits": 4,
+     "brier": 0.6451,
+     "logloss": 1.0625,
+     "pick_hit_rate": 0.4,
+     "mean_pick_p": 0.4593,
      "sufficient_sample": false
     },
     "West Ham": {
-     "n": 9,
+     "n": 10,
      "hits": 2,
-     "brier": 0.8423,
-     "logloss": 1.3492,
-     "pick_hit_rate": 0.2222,
-     "mean_pick_p": 0.5873,
+     "brier": 0.8184,
+     "logloss": 1.3133,
+     "pick_hit_rate": 0.2,
+     "mean_pick_p": 0.5675,
      "sufficient_sample": false
     },
     "West Brom": {
@@ -4059,21 +4118,21 @@
      "sufficient_sample": false
     },
     "Wolves": {
-     "n": 9,
+     "n": 10,
      "hits": 6,
-     "brier": 0.5515,
-     "logloss": 0.9214,
-     "pick_hit_rate": 0.6667,
-     "mean_pick_p": 0.5472,
+     "brier": 0.5672,
+     "logloss": 0.9432,
+     "pick_hit_rate": 0.6,
+     "mean_pick_p": 0.5354,
      "sufficient_sample": false
     },
     "Cardiff": {
-     "n": 9,
+     "n": 10,
      "hits": 4,
-     "brier": 0.6389,
-     "logloss": 1.053,
-     "pick_hit_rate": 0.4444,
-     "mean_pick_p": 0.5653,
+     "brier": 0.651,
+     "logloss": 1.0685,
+     "pick_hit_rate": 0.4,
+     "mean_pick_p": 0.5545,
      "sufficient_sample": false
     }
    },
@@ -4622,52 +4681,107 @@
      "kickoff_utc": "2026-12-18T20:00:00Z",
      "won": true,
      "brier": 0.52712
+    },
+    {
+     "kickoff_utc": "2026-12-19T12:30:00Z",
+     "won": false,
+     "brier": 0.60329
+    },
+    {
+     "kickoff_utc": "2026-12-19T12:30:00Z",
+     "won": false,
+     "brier": 0.75994
+    },
+    {
+     "kickoff_utc": "2026-12-19T12:30:00Z",
+     "won": false,
+     "brier": 0.82348
+    },
+    {
+     "kickoff_utc": "2026-12-19T12:30:00Z",
+     "won": false,
+     "brier": 0.89907
+    },
+    {
+     "kickoff_utc": "2026-12-19T12:30:00Z",
+     "won": true,
+     "brier": 0.56815
+    },
+    {
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "won": false,
+     "brier": 0.81381
+    },
+    {
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "won": false,
+     "brier": 0.91701
+    },
+    {
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "won": true,
+     "brier": 0.25877
+    },
+    {
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "won": false,
+     "brier": 0.70925
+    },
+    {
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "won": true,
+     "brier": 0.21633
+    },
+    {
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "won": true,
+     "brier": 0.39815
     }
    ],
    "most_likely": {
-    "n": 109,
-    "hits": 58,
-    "brier": 0.2534,
-    "logloss": 0.701,
-    "pick_hit_rate": 0.5321,
-    "mean_pick_p": 0.5584,
+    "n": 120,
+    "hits": 65,
+    "brier": 0.2512,
+    "logloss": 0.6964,
+    "pick_hit_rate": 0.5417,
+    "mean_pick_p": 0.5583,
     "sufficient_sample": true
    },
    "most_likely_by_market": {
     "btts": {
-     "n": 62,
-     "hits": 34,
-     "brier": 0.2466,
-     "logloss": 0.6864,
-     "pick_hit_rate": 0.5484,
-     "mean_pick_p": 0.5426,
+     "n": 67,
+     "hits": 38,
+     "brier": 0.245,
+     "logloss": 0.6832,
+     "pick_hit_rate": 0.5672,
+     "mean_pick_p": 0.5435,
      "sufficient_sample": true
     },
     "result": {
-     "n": 29,
-     "hits": 15,
-     "brier": 0.2684,
-     "logloss": 0.7342,
-     "pick_hit_rate": 0.5172,
-     "mean_pick_p": 0.6086,
+     "n": 33,
+     "hits": 17,
+     "brier": 0.2634,
+     "logloss": 0.7235,
+     "pick_hit_rate": 0.5152,
+     "mean_pick_p": 0.6045,
      "sufficient_sample": true
     },
     "goals": {
-     "n": 18,
-     "hits": 9,
-     "brier": 0.2523,
-     "logloss": 0.6978,
+     "n": 20,
+     "hits": 10,
+     "brier": 0.2515,
+     "logloss": 0.6961,
      "pick_hit_rate": 0.5,
-     "mean_pick_p": 0.5321,
-     "sufficient_sample": false
+     "mean_pick_p": 0.5318,
+     "sufficient_sample": true
     }
    },
    "decisions": {
-    "most_likely:most_likely": 109,
-    "best_value:no_bet": 109
+    "most_likely:most_likely": 120,
+    "best_value:no_bet": 120
    },
-   "evaluated_matches": 109,
-   "published_records": 3245
+   "evaluated_matches": 120,
+   "published_records": 3281
   },
   "FL1": {
    "min_report_n": 20,
@@ -5311,57 +5425,57 @@
     "most_likely:no_bet": 3
    },
    "evaluated_matches": 55,
-   "published_records": 1306
+   "published_records": 1315
   },
   "N1": {
    "min_report_n": 20,
    "markets": {
     "result": {
-     "n": 40,
-     "hits": 19,
-     "brier": 0.6105,
-     "logloss": 1.0288,
-     "pick_hit_rate": 0.475,
-     "mean_pick_p": 0.5634,
+     "n": 43,
+     "hits": 20,
+     "brier": 0.6144,
+     "logloss": 1.0349,
+     "pick_hit_rate": 0.4651,
+     "mean_pick_p": 0.556,
      "sufficient_sample": true
     },
     "goals": {
-     "n": 40,
-     "hits": 26,
-     "brier": 0.2176,
-     "logloss": 0.6256,
-     "pick_hit_rate": 0.65,
-     "mean_pick_p": 0.6384,
+     "n": 43,
+     "hits": 28,
+     "brier": 0.219,
+     "logloss": 0.6287,
+     "pick_hit_rate": 0.6512,
+     "mean_pick_p": 0.6366,
      "sufficient_sample": true
     },
     "btts": {
-     "n": 40,
-     "hits": 25,
-     "brier": 0.2299,
-     "logloss": 0.6519,
-     "pick_hit_rate": 0.625,
-     "mean_pick_p": 0.6118,
+     "n": 43,
+     "hits": 27,
+     "brier": 0.2305,
+     "logloss": 0.6532,
+     "pick_hit_rate": 0.6279,
+     "mean_pick_p": 0.6111,
      "sufficient_sample": true
     }
    },
    "bands": {
     "result": {
      "50-60%": {
-      "n": 12,
-      "hits": 6,
-      "brier": 0.6574,
-      "logloss": 1.081,
-      "pick_hit_rate": 0.5,
-      "mean_pick_p": 0.5417,
+      "n": 13,
+      "hits": 7,
+      "brier": 0.633,
+      "logloss": 1.0474,
+      "pick_hit_rate": 0.5385,
+      "mean_pick_p": 0.5404,
       "sufficient_sample": false
      },
      "40-50%": {
-      "n": 13,
+      "n": 14,
       "hits": 4,
-      "brier": 0.6896,
-      "logloss": 1.1272,
-      "pick_hit_rate": 0.3077,
-      "mean_pick_p": 0.4631,
+      "brier": 0.6946,
+      "logloss": 1.1331,
+      "pick_hit_rate": 0.2857,
+      "mean_pick_p": 0.4625,
       "sufficient_sample": false
      },
      "70-80%": {
@@ -5374,12 +5488,12 @@
       "sufficient_sample": false
      },
      "0-40%": {
-      "n": 3,
+      "n": 4,
       "hits": 0,
-      "brier": 0.6929,
-      "logloss": 1.14,
+      "brier": 0.7447,
+      "logloss": 1.2276,
       "pick_hit_rate": 0.0,
-      "mean_pick_p": 0.3945,
+      "mean_pick_p": 0.3931,
       "sufficient_sample": false
      },
      "60-70%": {
@@ -5403,41 +5517,41 @@
     },
     "goals": {
      "60-70%": {
-      "n": 39,
-      "hits": 26,
-      "brier": 0.214,
-      "logloss": 0.6184,
-      "pick_hit_rate": 0.6667,
-      "mean_pick_p": 0.6395,
+      "n": 41,
+      "hits": 27,
+      "brier": 0.2169,
+      "logloss": 0.6244,
+      "pick_hit_rate": 0.6585,
+      "mean_pick_p": 0.6386,
       "sufficient_sample": true
      },
      "50-60%": {
-      "n": 1,
-      "hits": 0,
-      "brier": 0.3568,
-      "logloss": 0.9096,
-      "pick_hit_rate": 0.0,
-      "mean_pick_p": 0.5973,
+      "n": 2,
+      "hits": 1,
+      "brier": 0.2613,
+      "logloss": 0.7163,
+      "pick_hit_rate": 0.5,
+      "mean_pick_p": 0.595,
       "sufficient_sample": false
      }
     },
     "btts": {
      "60-70%": {
-      "n": 30,
+      "n": 31,
       "hits": 19,
-      "brier": 0.227,
-      "logloss": 0.6459,
-      "pick_hit_rate": 0.6333,
+      "brier": 0.232,
+      "logloss": 0.6562,
+      "pick_hit_rate": 0.6129,
       "mean_pick_p": 0.6196,
       "sufficient_sample": true
      },
      "50-60%": {
-      "n": 10,
-      "hits": 6,
-      "brier": 0.2386,
-      "logloss": 0.67,
-      "pick_hit_rate": 0.6,
-      "mean_pick_p": 0.5883,
+      "n": 12,
+      "hits": 8,
+      "brier": 0.2264,
+      "logloss": 0.6454,
+      "pick_hit_rate": 0.6667,
+      "mean_pick_p": 0.5892,
       "sufficient_sample": false
      }
     }
@@ -5445,57 +5559,57 @@
    "versions": {
     "result": {
      "dc-public-v1": {
-      "n": 40,
-      "hits": 19,
-      "brier": 0.6105,
-      "logloss": 1.0288,
-      "pick_hit_rate": 0.475,
-      "mean_pick_p": 0.5634,
+      "n": 43,
+      "hits": 20,
+      "brier": 0.6144,
+      "logloss": 1.0349,
+      "pick_hit_rate": 0.4651,
+      "mean_pick_p": 0.556,
       "sufficient_sample": true
      }
     },
     "goals": {
      "dc-public-v1": {
-      "n": 40,
-      "hits": 26,
-      "brier": 0.2176,
-      "logloss": 0.6256,
-      "pick_hit_rate": 0.65,
-      "mean_pick_p": 0.6384,
+      "n": 43,
+      "hits": 28,
+      "brier": 0.219,
+      "logloss": 0.6287,
+      "pick_hit_rate": 0.6512,
+      "mean_pick_p": 0.6366,
       "sufficient_sample": true
      }
     },
     "btts": {
      "dc-public-v1": {
-      "n": 40,
-      "hits": 25,
-      "brier": 0.2299,
-      "logloss": 0.6519,
-      "pick_hit_rate": 0.625,
-      "mean_pick_p": 0.6118,
+      "n": 43,
+      "hits": 27,
+      "brier": 0.2305,
+      "logloss": 0.6532,
+      "pick_hit_rate": 0.6279,
+      "mean_pick_p": 0.6111,
       "sufficient_sample": true
      }
     }
    },
    "tiers": {
     "L1": {
-     "n": 40,
-     "hits": 19,
-     "brier": 0.6105,
-     "logloss": 1.0288,
-     "pick_hit_rate": 0.475,
-     "mean_pick_p": 0.5634,
+     "n": 43,
+     "hits": 20,
+     "brier": 0.6144,
+     "logloss": 1.0349,
+     "pick_hit_rate": 0.4651,
+     "mean_pick_p": 0.556,
      "sufficient_sample": true
     }
    },
    "teams": {
     "Heerenveen": {
-     "n": 5,
+     "n": 6,
      "hits": 3,
-     "brier": 0.5717,
-     "logloss": 0.9527,
-     "pick_hit_rate": 0.6,
-     "mean_pick_p": 0.4861,
+     "brier": 0.6265,
+     "logloss": 1.0423,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.4698,
      "sufficient_sample": false
     },
     "Feyenoord": {
@@ -5526,12 +5640,12 @@
      "sufficient_sample": false
     },
     "AZ Alkmaar": {
-     "n": 5,
-     "hits": 3,
-     "brier": 0.5469,
-     "logloss": 0.9252,
-     "pick_hit_rate": 0.6,
-     "mean_pick_p": 0.5335,
+     "n": 6,
+     "hits": 4,
+     "brier": 0.5124,
+     "logloss": 0.8785,
+     "pick_hit_rate": 0.6667,
+     "mean_pick_p": 0.5321,
      "sufficient_sample": false
     },
     "Groningen": {
@@ -5562,12 +5676,12 @@
      "sufficient_sample": false
     },
     "FC Utrecht": {
-     "n": 5,
+     "n": 6,
      "hits": 3,
-     "brier": 0.4728,
-     "logloss": 0.8122,
-     "pick_hit_rate": 0.6,
-     "mean_pick_p": 0.5002,
+     "brier": 0.5441,
+     "logloss": 0.9252,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.4816,
      "sufficient_sample": false
     },
     "NEC Nijmegen": {
@@ -5580,12 +5694,12 @@
      "sufficient_sample": false
     },
     "Excelsior": {
-     "n": 3,
-     "hits": 0,
-     "brier": 0.8971,
-     "logloss": 1.4867,
-     "pick_hit_rate": 0.0,
-     "mean_pick_p": 0.5258,
+     "n": 4,
+     "hits": 1,
+     "brier": 0.7577,
+     "logloss": 1.2764,
+     "pick_hit_rate": 0.25,
+     "mean_pick_p": 0.5255,
      "sufficient_sample": false
     },
     "Telstar": {
@@ -5625,12 +5739,12 @@
      "sufficient_sample": false
     },
     "Sparta Rotterdam": {
-     "n": 3,
+     "n": 4,
      "hits": 2,
-     "brier": 0.6026,
-     "logloss": 1.0267,
-     "pick_hit_rate": 0.6667,
-     "mean_pick_p": 0.5336,
+     "brier": 0.642,
+     "logloss": 1.0724,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.5139,
      "sufficient_sample": false
     },
     "Go Ahead Eagles": {
@@ -5643,12 +5757,12 @@
      "sufficient_sample": false
     },
     "Fortuna Sittard": {
-     "n": 4,
+     "n": 5,
      "hits": 2,
-     "brier": 0.6367,
-     "logloss": 1.052,
-     "pick_hit_rate": 0.5,
-     "mean_pick_p": 0.4739,
+     "brier": 0.6613,
+     "logloss": 1.0835,
+     "pick_hit_rate": 0.4,
+     "mean_pick_p": 0.4701,
      "sufficient_sample": false
     }
    },
@@ -5852,25 +5966,40 @@
      "kickoff_utc": "2026-12-18T19:00:00Z",
      "won": true,
      "brier": 0.20812
+    },
+    {
+     "kickoff_utc": "2026-12-19T15:30:00Z",
+     "won": true,
+     "brier": 0.33946
+    },
+    {
+     "kickoff_utc": "2026-12-19T17:45:00Z",
+     "won": false,
+     "brier": 0.76008
+    },
+    {
+     "kickoff_utc": "2026-12-19T20:00:00Z",
+     "won": false,
+     "brier": 0.90019
     }
    ],
    "most_likely": {
-    "n": 40,
-    "hits": 26,
-    "brier": 0.2268,
-    "logloss": 0.6478,
-    "pick_hit_rate": 0.65,
-    "mean_pick_p": 0.6628,
+    "n": 43,
+    "hits": 28,
+    "brier": 0.2276,
+    "logloss": 0.6493,
+    "pick_hit_rate": 0.6512,
+    "mean_pick_p": 0.6593,
     "sufficient_sample": true
    },
    "most_likely_by_market": {
     "goals": {
-     "n": 31,
-     "hits": 20,
-     "brier": 0.2204,
-     "logloss": 0.6317,
-     "pick_hit_rate": 0.6452,
-     "mean_pick_p": 0.6328,
+     "n": 34,
+     "hits": 22,
+     "brier": 0.2219,
+     "logloss": 0.635,
+     "pick_hit_rate": 0.6471,
+     "mean_pick_p": 0.631,
      "sufficient_sample": true
     },
     "result": {
@@ -5884,11 +6013,11 @@
     }
    },
    "decisions": {
-    "most_likely:most_likely": 40,
-    "best_value:no_bet": 40
+    "most_likely:most_likely": 43,
+    "best_value:no_bet": 43
    },
-   "evaluated_matches": 40,
-   "published_records": 1225
+   "evaluated_matches": 43,
+   "published_records": 1235
   },
   "NLA": {
    "min_report_n": 20,
@@ -6315,51 +6444,51 @@
    "min_report_n": 20,
    "markets": {
     "result": {
-     "n": 32,
+     "n": 34,
      "hits": 17,
-     "brier": 0.5513,
-     "logloss": 0.9304,
-     "pick_hit_rate": 0.5312,
-     "mean_pick_p": 0.5549,
+     "brier": 0.566,
+     "logloss": 0.951,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.5502,
      "sufficient_sample": true
     },
     "goals": {
-     "n": 32,
+     "n": 34,
      "hits": 18,
-     "brier": 0.2409,
-     "logloss": 0.6746,
-     "pick_hit_rate": 0.5625,
-     "mean_pick_p": 0.5323,
+     "brier": 0.2423,
+     "logloss": 0.6776,
+     "pick_hit_rate": 0.5294,
+     "mean_pick_p": 0.5313,
      "sufficient_sample": true
     },
     "btts": {
-     "n": 32,
-     "hits": 14,
-     "brier": 0.2533,
-     "logloss": 0.6997,
-     "pick_hit_rate": 0.4375,
-     "mean_pick_p": 0.5134,
+     "n": 34,
+     "hits": 16,
+     "brier": 0.2531,
+     "logloss": 0.6993,
+     "pick_hit_rate": 0.4706,
+     "mean_pick_p": 0.5126,
      "sufficient_sample": true
     }
    },
    "bands": {
     "result": {
      "50-60%": {
-      "n": 6,
+      "n": 7,
       "hits": 1,
-      "brier": 0.8766,
-      "logloss": 1.3816,
-      "pick_hit_rate": 0.1667,
-      "mean_pick_p": 0.558,
+      "brier": 0.89,
+      "logloss": 1.4031,
+      "pick_hit_rate": 0.1429,
+      "mean_pick_p": 0.5566,
       "sufficient_sample": false
      },
      "40-50%": {
-      "n": 14,
+      "n": 15,
       "hits": 6,
-      "brier": 0.6668,
-      "logloss": 1.1008,
-      "pick_hit_rate": 0.4286,
-      "mean_pick_p": 0.444,
+      "brier": 0.6644,
+      "logloss": 1.0959,
+      "pick_hit_rate": 0.4,
+      "mean_pick_p": 0.4411,
       "sufficient_sample": false
      },
      "60-70%": {
@@ -6401,12 +6530,12 @@
     },
     "goals": {
      "50-60%": {
-      "n": 31,
+      "n": 33,
       "hits": 17,
-      "brier": 0.2443,
-      "logloss": 0.6816,
-      "pick_hit_rate": 0.5484,
-      "mean_pick_p": 0.5291,
+      "brier": 0.2455,
+      "logloss": 0.6841,
+      "pick_hit_rate": 0.5152,
+      "mean_pick_p": 0.5283,
       "sufficient_sample": true
      },
      "60-70%": {
@@ -6421,12 +6550,12 @@
     },
     "btts": {
      "50-60%": {
-      "n": 32,
-      "hits": 14,
-      "brier": 0.2533,
-      "logloss": 0.6997,
-      "pick_hit_rate": 0.4375,
-      "mean_pick_p": 0.5134,
+      "n": 34,
+      "hits": 16,
+      "brier": 0.2531,
+      "logloss": 0.6993,
+      "pick_hit_rate": 0.4706,
+      "mean_pick_p": 0.5126,
       "sufficient_sample": true
      }
     }
@@ -6434,46 +6563,46 @@
    "versions": {
     "result": {
      "dc-public-v1": {
-      "n": 32,
+      "n": 34,
       "hits": 17,
-      "brier": 0.5513,
-      "logloss": 0.9304,
-      "pick_hit_rate": 0.5312,
-      "mean_pick_p": 0.5549,
+      "brier": 0.566,
+      "logloss": 0.951,
+      "pick_hit_rate": 0.5,
+      "mean_pick_p": 0.5502,
       "sufficient_sample": true
      }
     },
     "goals": {
      "dc-public-v1": {
-      "n": 32,
+      "n": 34,
       "hits": 18,
-      "brier": 0.2409,
-      "logloss": 0.6746,
-      "pick_hit_rate": 0.5625,
-      "mean_pick_p": 0.5323,
+      "brier": 0.2423,
+      "logloss": 0.6776,
+      "pick_hit_rate": 0.5294,
+      "mean_pick_p": 0.5313,
       "sufficient_sample": true
      }
     },
     "btts": {
      "dc-public-v1": {
-      "n": 32,
-      "hits": 14,
-      "brier": 0.2533,
-      "logloss": 0.6997,
-      "pick_hit_rate": 0.4375,
-      "mean_pick_p": 0.5134,
+      "n": 34,
+      "hits": 16,
+      "brier": 0.2531,
+      "logloss": 0.6993,
+      "pick_hit_rate": 0.4706,
+      "mean_pick_p": 0.5126,
       "sufficient_sample": true
      }
     }
    },
    "tiers": {
     "L1": {
-     "n": 32,
+     "n": 34,
      "hits": 17,
-     "brier": 0.5513,
-     "logloss": 0.9304,
-     "pick_hit_rate": 0.5312,
-     "mean_pick_p": 0.5549,
+     "brier": 0.566,
+     "logloss": 0.951,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.5502,
      "sufficient_sample": true
     }
    },
@@ -6506,12 +6635,12 @@
      "sufficient_sample": false
     },
     "Gil Vicente": {
-     "n": 4,
+     "n": 5,
      "hits": 2,
-     "brier": 0.5209,
-     "logloss": 0.8813,
-     "pick_hit_rate": 0.5,
-     "mean_pick_p": 0.5181,
+     "brier": 0.543,
+     "logloss": 0.9106,
+     "pick_hit_rate": 0.4,
+     "mean_pick_p": 0.4948,
      "sufficient_sample": false
     },
     "Vitoria Guimaraes": {
@@ -6578,12 +6707,12 @@
      "sufficient_sample": false
     },
     "Arouca": {
-     "n": 3,
+     "n": 4,
      "hits": 1,
-     "brier": 0.7344,
-     "logloss": 1.2242,
-     "pick_hit_rate": 0.3333,
-     "mean_pick_p": 0.5547,
+     "brier": 0.7934,
+     "logloss": 1.301,
+     "pick_hit_rate": 0.25,
+     "mean_pick_p": 0.5531,
      "sufficient_sample": false
     },
     "Moreirense": {
@@ -6596,12 +6725,12 @@
      "sufficient_sample": false
     },
     "Alverca": {
-     "n": 3,
+     "n": 4,
      "hits": 2,
-     "brier": 0.6204,
-     "logloss": 1.0242,
-     "pick_hit_rate": 0.6667,
-     "mean_pick_p": 0.4902,
+     "brier": 0.6232,
+     "logloss": 1.025,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.4681,
      "sufficient_sample": false
     },
     "Estoril": {
@@ -6632,12 +6761,12 @@
      "sufficient_sample": false
     },
     "Casa Pia": {
-     "n": 3,
+     "n": 4,
      "hits": 0,
-     "brier": 0.8601,
-     "logloss": 1.3739,
+     "brier": 0.8877,
+     "logloss": 1.4133,
      "pick_hit_rate": 0.0,
-     "mean_pick_p": 0.4786,
+     "mean_pick_p": 0.4961,
      "sufficient_sample": false
     }
    },
@@ -6801,25 +6930,35 @@
      "kickoff_utc": "2026-12-14T20:15:00Z",
      "won": true,
      "brier": 0.17878
+    },
+    {
+     "kickoff_utc": "2026-12-19T18:00:00Z",
+     "won": false,
+     "brier": 0.63136
+    },
+    {
+     "kickoff_utc": "2026-12-19T20:30:00Z",
+     "won": false,
+     "brier": 0.9705
     }
    ],
    "most_likely": {
-    "n": 32,
+    "n": 34,
     "hits": 19,
-    "brier": 0.2157,
-    "logloss": 0.6147,
-    "pick_hit_rate": 0.5938,
-    "mean_pick_p": 0.5937,
+    "brier": 0.2194,
+    "logloss": 0.6229,
+    "pick_hit_rate": 0.5588,
+    "mean_pick_p": 0.5899,
     "sufficient_sample": true
    },
    "most_likely_by_market": {
     "result": {
-     "n": 16,
+     "n": 17,
      "hits": 10,
-     "brier": 0.1816,
-     "logloss": 0.5368,
-     "pick_hit_rate": 0.625,
-     "mean_pick_p": 0.6653,
+     "brier": 0.1886,
+     "logloss": 0.552,
+     "pick_hit_rate": 0.5882,
+     "mean_pick_p": 0.6584,
      "sufficient_sample": false
     },
     "btts": {
@@ -6832,62 +6971,62 @@
      "sufficient_sample": false
     },
     "goals": {
-     "n": 12,
+     "n": 13,
      "hits": 7,
-     "brier": 0.2478,
-     "logloss": 0.6887,
-     "pick_hit_rate": 0.5833,
-     "mean_pick_p": 0.5222,
+     "brier": 0.2487,
+     "logloss": 0.6904,
+     "pick_hit_rate": 0.5385,
+     "mean_pick_p": 0.5212,
      "sufficient_sample": false
     }
    },
    "decisions": {
-    "most_likely:most_likely": 32,
-    "best_value:no_bet": 32
+    "most_likely:most_likely": 34,
+    "best_value:no_bet": 34
    },
-   "evaluated_matches": 32,
-   "published_records": 1209
+   "evaluated_matches": 34,
+   "published_records": 1227
   },
   "PD": {
    "min_report_n": 20,
    "markets": {
     "result": {
-     "n": 64,
-     "hits": 34,
-     "brier": 0.5725,
-     "logloss": 0.9688,
-     "pick_hit_rate": 0.5312,
-     "mean_pick_p": 0.5369,
+     "n": 68,
+     "hits": 37,
+     "brier": 0.5606,
+     "logloss": 0.9514,
+     "pick_hit_rate": 0.5441,
+     "mean_pick_p": 0.5399,
      "sufficient_sample": true
     },
     "goals": {
-     "n": 64,
-     "hits": 41,
-     "brier": 0.2389,
-     "logloss": 0.6708,
-     "pick_hit_rate": 0.6406,
-     "mean_pick_p": 0.5342,
+     "n": 68,
+     "hits": 45,
+     "brier": 0.2364,
+     "logloss": 0.6659,
+     "pick_hit_rate": 0.6618,
+     "mean_pick_p": 0.5356,
      "sufficient_sample": true
     },
     "btts": {
-     "n": 64,
-     "hits": 37,
-     "brier": 0.2395,
-     "logloss": 0.6721,
-     "pick_hit_rate": 0.5781,
-     "mean_pick_p": 0.5365,
+     "n": 68,
+     "hits": 38,
+     "brier": 0.2419,
+     "logloss": 0.6769,
+     "pick_hit_rate": 0.5588,
+     "mean_pick_p": 0.5375,
      "sufficient_sample": true
     }
    },
    "bands": {
     "result": {
      "40-50%": {
-      "n": 20,
-      "hits": 9,
-      "brier": 0.6243,
-      "logloss": 1.0377,
-      "pick_hit_rate": 0.45,
-      "mean_pick_p": 0.4568,
+      "n": 22,
+      "hits": 10,
+      "brier": 0.6217,
+      "logloss": 1.0348,
+      "pick_hit_rate": 0.4545,
+      "mean_pick_p": 0.4564,
       "sufficient_sample": true
      },
      "60-70%": {
@@ -6900,12 +7039,12 @@
       "sufficient_sample": false
      },
      "50-60%": {
-      "n": 11,
-      "hits": 4,
-      "brier": 0.7208,
-      "logloss": 1.1829,
-      "pick_hit_rate": 0.3636,
-      "mean_pick_p": 0.5362,
+      "n": 12,
+      "hits": 5,
+      "brier": 0.6819,
+      "logloss": 1.1286,
+      "pick_hit_rate": 0.4167,
+      "mean_pick_p": 0.5406,
       "sufficient_sample": false
      },
      "0-40%": {
@@ -6927,43 +7066,43 @@
       "sufficient_sample": false
      },
      "80-100%": {
-      "n": 2,
-      "hits": 2,
-      "brier": 0.0301,
-      "logloss": 0.1428,
+      "n": 3,
+      "hits": 3,
+      "brier": 0.0304,
+      "logloss": 0.1464,
       "pick_hit_rate": 1.0,
-      "mean_pick_p": 0.8681,
+      "mean_pick_p": 0.8646,
       "sufficient_sample": false
      }
     },
     "goals": {
      "50-60%": {
-      "n": 63,
-      "hits": 40,
-      "brier": 0.2402,
-      "logloss": 0.6735,
-      "pick_hit_rate": 0.6349,
-      "mean_pick_p": 0.5331,
+      "n": 66,
+      "hits": 43,
+      "brier": 0.2388,
+      "logloss": 0.6707,
+      "pick_hit_rate": 0.6515,
+      "mean_pick_p": 0.5336,
       "sufficient_sample": true
      },
      "60-70%": {
-      "n": 1,
-      "hits": 1,
-      "brier": 0.1561,
-      "logloss": 0.5027,
+      "n": 2,
+      "hits": 2,
+      "brier": 0.1576,
+      "logloss": 0.5058,
       "pick_hit_rate": 1.0,
-      "mean_pick_p": 0.6049,
+      "mean_pick_p": 0.603,
       "sufficient_sample": false
      }
     },
     "btts": {
      "50-60%": {
-      "n": 63,
-      "hits": 36,
-      "brier": 0.2408,
-      "logloss": 0.6747,
-      "pick_hit_rate": 0.5714,
-      "mean_pick_p": 0.5355,
+      "n": 67,
+      "hits": 37,
+      "brier": 0.2432,
+      "logloss": 0.6794,
+      "pick_hit_rate": 0.5522,
+      "mean_pick_p": 0.5365,
       "sufficient_sample": true
      },
      "60-70%": {
@@ -6980,84 +7119,84 @@
    "versions": {
     "result": {
      "dc-public-v1": {
-      "n": 64,
-      "hits": 34,
-      "brier": 0.5725,
-      "logloss": 0.9688,
-      "pick_hit_rate": 0.5312,
-      "mean_pick_p": 0.5369,
+      "n": 68,
+      "hits": 37,
+      "brier": 0.5606,
+      "logloss": 0.9514,
+      "pick_hit_rate": 0.5441,
+      "mean_pick_p": 0.5399,
       "sufficient_sample": true
      }
     },
     "goals": {
      "dc-public-v1": {
-      "n": 64,
-      "hits": 41,
-      "brier": 0.2389,
-      "logloss": 0.6708,
-      "pick_hit_rate": 0.6406,
-      "mean_pick_p": 0.5342,
+      "n": 68,
+      "hits": 45,
+      "brier": 0.2364,
+      "logloss": 0.6659,
+      "pick_hit_rate": 0.6618,
+      "mean_pick_p": 0.5356,
       "sufficient_sample": true
      }
     },
     "btts": {
      "dc-public-v1": {
-      "n": 64,
-      "hits": 37,
-      "brier": 0.2395,
-      "logloss": 0.6721,
-      "pick_hit_rate": 0.5781,
-      "mean_pick_p": 0.5365,
+      "n": 68,
+      "hits": 38,
+      "brier": 0.2419,
+      "logloss": 0.6769,
+      "pick_hit_rate": 0.5588,
+      "mean_pick_p": 0.5375,
       "sufficient_sample": true
      }
     }
    },
    "tiers": {
     "L1": {
-     "n": 64,
-     "hits": 34,
-     "brier": 0.5725,
-     "logloss": 0.9688,
-     "pick_hit_rate": 0.5312,
-     "mean_pick_p": 0.5369,
+     "n": 68,
+     "hits": 37,
+     "brier": 0.5606,
+     "logloss": 0.9514,
+     "pick_hit_rate": 0.5441,
+     "mean_pick_p": 0.5399,
      "sufficient_sample": true
     }
    },
    "teams": {
     "Sevilla": {
-     "n": 7,
-     "hits": 3,
-     "brier": 0.6529,
-     "logloss": 1.0862,
-     "pick_hit_rate": 0.4286,
-     "mean_pick_p": 0.4725,
+     "n": 8,
+     "hits": 4,
+     "brier": 0.6031,
+     "logloss": 1.0167,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.487,
      "sufficient_sample": false
     },
     "Osasuna": {
-     "n": 7,
-     "hits": 5,
-     "brier": 0.449,
-     "logloss": 0.7928,
-     "pick_hit_rate": 0.7143,
-     "mean_pick_p": 0.5156,
+     "n": 8,
+     "hits": 6,
+     "brier": 0.4424,
+     "logloss": 0.7839,
+     "pick_hit_rate": 0.75,
+     "mean_pick_p": 0.512,
      "sufficient_sample": false
     },
     "Villarreal": {
-     "n": 6,
-     "hits": 5,
-     "brier": 0.4207,
-     "logloss": 0.7663,
-     "pick_hit_rate": 0.8333,
-     "mean_pick_p": 0.6014,
+     "n": 7,
+     "hits": 6,
+     "brier": 0.4172,
+     "logloss": 0.7599,
+     "pick_hit_rate": 0.8571,
+     "mean_pick_p": 0.585,
      "sufficient_sample": false
     },
     "Espanyol": {
-     "n": 6,
+     "n": 7,
      "hits": 0,
-     "brier": 0.8453,
-     "logloss": 1.3665,
+     "brier": 0.8382,
+     "logloss": 1.3558,
      "pick_hit_rate": 0.0,
-     "mean_pick_p": 0.4656,
+     "mean_pick_p": 0.459,
      "sufficient_sample": false
     },
     "Levante": {
@@ -7115,12 +7254,12 @@
      "sufficient_sample": false
     },
     "Barcelona": {
-     "n": 7,
-     "hits": 7,
-     "brier": 0.1531,
-     "logloss": 0.3562,
+     "n": 8,
+     "hits": 8,
+     "brier": 0.1379,
+     "logloss": 0.3309,
      "pick_hit_rate": 1.0,
-     "mean_pick_p": 0.7178,
+     "mean_pick_p": 0.7353,
      "sufficient_sample": false
     },
     "Alaves": {
@@ -7142,12 +7281,12 @@
      "sufficient_sample": false
     },
     "Racing Santander": {
-     "n": 6,
-     "hits": 1,
-     "brier": 0.7489,
-     "logloss": 1.1804,
-     "pick_hit_rate": 0.1667,
-     "mean_pick_p": 0.5823,
+     "n": 7,
+     "hits": 2,
+     "brier": 0.6782,
+     "logloss": 1.0875,
+     "pick_hit_rate": 0.2857,
+     "mean_pick_p": 0.5832,
      "sufficient_sample": false
     },
     "Real Madrid": {
@@ -7169,12 +7308,12 @@
      "sufficient_sample": false
     },
     "Valencia": {
-     "n": 6,
+     "n": 7,
      "hits": 1,
-     "brier": 0.7657,
-     "logloss": 1.2272,
-     "pick_hit_rate": 0.1667,
-     "mean_pick_p": 0.503,
+     "brier": 0.7699,
+     "logloss": 1.2364,
+     "pick_hit_rate": 0.1429,
+     "mean_pick_p": 0.491,
      "sufficient_sample": false
     },
     "Athletic Club": {
@@ -7187,12 +7326,12 @@
      "sufficient_sample": false
     },
     "Real Sociedad": {
-     "n": 7,
-     "hits": 5,
-     "brier": 0.4637,
-     "logloss": 0.8083,
-     "pick_hit_rate": 0.7143,
-     "mean_pick_p": 0.5326,
+     "n": 8,
+     "hits": 6,
+     "brier": 0.4096,
+     "logloss": 0.7264,
+     "pick_hit_rate": 0.75,
+     "mean_pick_p": 0.5732,
      "sufficient_sample": false
     },
     "Deportivo La Coruna": {
@@ -7525,93 +7664,113 @@
      "kickoff_utc": "2026-12-14T20:00:00Z",
      "won": false,
      "brier": 0.72465
+    },
+    {
+     "kickoff_utc": "2026-12-19T13:00:00Z",
+     "won": true,
+     "brier": 0.25429
+    },
+    {
+     "kickoff_utc": "2026-12-19T15:15:00Z",
+     "won": false,
+     "brier": 0.79528
+    },
+    {
+     "kickoff_utc": "2026-12-19T17:30:00Z",
+     "won": true,
+     "brier": 0.39607
+    },
+    {
+     "kickoff_utc": "2026-12-19T20:00:00Z",
+     "won": true,
+     "brier": 0.03107
     }
    ],
    "most_likely": {
-    "n": 64,
-    "hits": 40,
-    "brier": 0.2249,
-    "logloss": 0.6383,
-    "pick_hit_rate": 0.625,
-    "mean_pick_p": 0.6017,
+    "n": 68,
+    "hits": 43,
+    "brier": 0.223,
+    "logloss": 0.6337,
+    "pick_hit_rate": 0.6324,
+    "mean_pick_p": 0.6037,
     "sufficient_sample": true
    },
    "most_likely_by_market": {
     "btts": {
-     "n": 24,
-     "hits": 15,
-     "brier": 0.2364,
-     "logloss": 0.6657,
-     "pick_hit_rate": 0.625,
-     "mean_pick_p": 0.5491,
+     "n": 26,
+     "hits": 16,
+     "brier": 0.2393,
+     "logloss": 0.6715,
+     "pick_hit_rate": 0.6154,
+     "mean_pick_p": 0.5508,
      "sufficient_sample": true
     },
     "result": {
-     "n": 24,
-     "hits": 17,
-     "brier": 0.1907,
-     "logloss": 0.5624,
-     "pick_hit_rate": 0.7083,
-     "mean_pick_p": 0.6897,
+     "n": 25,
+     "hits": 18,
+     "brier": 0.1839,
+     "logloss": 0.5461,
+     "pick_hit_rate": 0.72,
+     "mean_pick_p": 0.6965,
      "sufficient_sample": true
     },
     "goals": {
-     "n": 16,
-     "hits": 8,
-     "brier": 0.2588,
-     "logloss": 0.7108,
-     "pick_hit_rate": 0.5,
-     "mean_pick_p": 0.5486,
+     "n": 17,
+     "hits": 9,
+     "brier": 0.2557,
+     "logloss": 0.7047,
+     "pick_hit_rate": 0.5294,
+     "mean_pick_p": 0.5484,
      "sufficient_sample": false
     }
    },
    "decisions": {
-    "most_likely:most_likely": 64,
-    "best_value:no_bet": 64
+    "most_likely:most_likely": 68,
+    "best_value:no_bet": 68
    },
-   "evaluated_matches": 64,
-   "published_records": 1798
+   "evaluated_matches": 68,
+   "published_records": 1819
   },
   "SA": {
    "min_report_n": 20,
    "markets": {
     "result": {
-     "n": 72,
-     "hits": 40,
-     "brier": 0.5935,
-     "logloss": 1.0016,
-     "pick_hit_rate": 0.5556,
-     "mean_pick_p": 0.5301,
+     "n": 75,
+     "hits": 41,
+     "brier": 0.598,
+     "logloss": 1.008,
+     "pick_hit_rate": 0.5467,
+     "mean_pick_p": 0.5262,
      "sufficient_sample": true
     },
     "goals": {
-     "n": 72,
-     "hits": 38,
-     "brier": 0.2462,
-     "logloss": 0.6856,
-     "pick_hit_rate": 0.5278,
-     "mean_pick_p": 0.5264,
+     "n": 75,
+     "hits": 39,
+     "brier": 0.2468,
+     "logloss": 0.6866,
+     "pick_hit_rate": 0.52,
+     "mean_pick_p": 0.5263,
      "sufficient_sample": true
     },
     "btts": {
-     "n": 72,
-     "hits": 36,
-     "brier": 0.2465,
-     "logloss": 0.6862,
-     "pick_hit_rate": 0.5,
-     "mean_pick_p": 0.5169,
+     "n": 75,
+     "hits": 37,
+     "brier": 0.2468,
+     "logloss": 0.6867,
+     "pick_hit_rate": 0.4933,
+     "mean_pick_p": 0.5163,
      "sufficient_sample": true
     }
    },
    "bands": {
     "result": {
      "40-50%": {
-      "n": 28,
-      "hits": 13,
-      "brier": 0.6449,
-      "logloss": 1.0643,
-      "pick_hit_rate": 0.4643,
-      "mean_pick_p": 0.4417,
+      "n": 30,
+      "hits": 14,
+      "brier": 0.6461,
+      "logloss": 1.0662,
+      "pick_hit_rate": 0.4667,
+      "mean_pick_p": 0.443,
       "sufficient_sample": true
      },
      "60-70%": {
@@ -7633,12 +7792,12 @@
       "sufficient_sample": false
      },
      "0-40%": {
-      "n": 5,
+      "n": 6,
       "hits": 3,
-      "brier": 0.6564,
-      "logloss": 1.0841,
-      "pick_hit_rate": 0.6,
-      "mean_pick_p": 0.3813,
+      "brier": 0.6793,
+      "logloss": 1.1199,
+      "pick_hit_rate": 0.5,
+      "mean_pick_p": 0.3804,
       "sufficient_sample": false
      },
      "70-80%": {
@@ -7653,23 +7812,23 @@
     },
     "goals": {
      "50-60%": {
-      "n": 72,
-      "hits": 38,
-      "brier": 0.2462,
-      "logloss": 0.6856,
-      "pick_hit_rate": 0.5278,
-      "mean_pick_p": 0.5264,
+      "n": 75,
+      "hits": 39,
+      "brier": 0.2468,
+      "logloss": 0.6866,
+      "pick_hit_rate": 0.52,
+      "mean_pick_p": 0.5263,
       "sufficient_sample": true
      }
     },
     "btts": {
      "50-60%": {
-      "n": 72,
-      "hits": 36,
-      "brier": 0.2465,
-      "logloss": 0.6862,
-      "pick_hit_rate": 0.5,
-      "mean_pick_p": 0.5169,
+      "n": 75,
+      "hits": 37,
+      "brier": 0.2468,
+      "logloss": 0.6867,
+      "pick_hit_rate": 0.4933,
+      "mean_pick_p": 0.5163,
       "sufficient_sample": true
      }
     }
@@ -7677,46 +7836,46 @@
    "versions": {
     "result": {
      "dc-public-v1": {
-      "n": 72,
-      "hits": 40,
-      "brier": 0.5935,
-      "logloss": 1.0016,
-      "pick_hit_rate": 0.5556,
-      "mean_pick_p": 0.5301,
+      "n": 75,
+      "hits": 41,
+      "brier": 0.598,
+      "logloss": 1.008,
+      "pick_hit_rate": 0.5467,
+      "mean_pick_p": 0.5262,
       "sufficient_sample": true
      }
     },
     "goals": {
      "dc-public-v1": {
-      "n": 72,
-      "hits": 38,
-      "brier": 0.2462,
-      "logloss": 0.6856,
-      "pick_hit_rate": 0.5278,
-      "mean_pick_p": 0.5264,
+      "n": 75,
+      "hits": 39,
+      "brier": 0.2468,
+      "logloss": 0.6866,
+      "pick_hit_rate": 0.52,
+      "mean_pick_p": 0.5263,
       "sufficient_sample": true
      }
     },
     "btts": {
      "dc-public-v1": {
-      "n": 72,
-      "hits": 36,
-      "brier": 0.2465,
-      "logloss": 0.6862,
-      "pick_hit_rate": 0.5,
-      "mean_pick_p": 0.5169,
+      "n": 75,
+      "hits": 37,
+      "brier": 0.2468,
+      "logloss": 0.6867,
+      "pick_hit_rate": 0.4933,
+      "mean_pick_p": 0.5163,
       "sufficient_sample": true
      }
     }
    },
    "tiers": {
     "L1": {
-     "n": 66,
-     "hits": 36,
-     "brier": 0.594,
-     "logloss": 1.0035,
-     "pick_hit_rate": 0.5455,
-     "mean_pick_p": 0.5413,
+     "n": 69,
+     "hits": 37,
+     "brier": 0.5989,
+     "logloss": 1.0104,
+     "pick_hit_rate": 0.5362,
+     "mean_pick_p": 0.5366,
      "sufficient_sample": true
     },
     "T3": {
@@ -7731,12 +7890,12 @@
    },
    "teams": {
     "Sassuolo": {
-     "n": 7,
-     "hits": 5,
-     "brier": 0.5701,
-     "logloss": 0.9514,
-     "pick_hit_rate": 0.7143,
-     "mean_pick_p": 0.4841,
+     "n": 8,
+     "hits": 6,
+     "brier": 0.5582,
+     "logloss": 0.9358,
+     "pick_hit_rate": 0.75,
+     "mean_pick_p": 0.4782,
      "sufficient_sample": false
     },
     "Lazio": {
@@ -7749,12 +7908,12 @@
      "sufficient_sample": false
     },
     "Roma": {
-     "n": 7,
+     "n": 8,
      "hits": 5,
-     "brier": 0.3511,
-     "logloss": 0.6535,
-     "pick_hit_rate": 0.7143,
-     "mean_pick_p": 0.6298,
+     "brier": 0.414,
+     "logloss": 0.7417,
+     "pick_hit_rate": 0.625,
+     "mean_pick_p": 0.6117,
      "sufficient_sample": false
     },
     "Cagliari": {
@@ -7776,21 +7935,21 @@
      "sufficient_sample": false
     },
     "Como": {
-     "n": 7,
+     "n": 8,
      "hits": 6,
-     "brier": 0.5083,
-     "logloss": 0.8939,
-     "pick_hit_rate": 0.8571,
-     "mean_pick_p": 0.5267,
+     "brier": 0.5439,
+     "logloss": 0.9446,
+     "pick_hit_rate": 0.75,
+     "mean_pick_p": 0.5079,
      "sufficient_sample": false
     },
     "AC Milan": {
-     "n": 7,
+     "n": 8,
      "hits": 4,
-     "brier": 0.5274,
-     "logloss": 0.9059,
-     "pick_hit_rate": 0.5714,
-     "mean_pick_p": 0.5252,
+     "brier": 0.5607,
+     "logloss": 0.9551,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.5065,
      "sufficient_sample": false
     },
     "Bologna": {
@@ -7803,12 +7962,12 @@
      "sufficient_sample": false
     },
     "Parma": {
-     "n": 7,
-     "hits": 4,
-     "brier": 0.5425,
-     "logloss": 0.9479,
-     "pick_hit_rate": 0.5714,
-     "mean_pick_p": 0.5447,
+     "n": 8,
+     "hits": 5,
+     "brier": 0.534,
+     "logloss": 0.9328,
+     "pick_hit_rate": 0.625,
+     "mean_pick_p": 0.5313,
      "sufficient_sample": false
     },
     "Udinese": {
@@ -7848,12 +8007,12 @@
      "sufficient_sample": false
     },
     "Juventus": {
-     "n": 7,
+     "n": 8,
      "hits": 4,
-     "brier": 0.6646,
-     "logloss": 1.1226,
-     "pick_hit_rate": 0.5714,
-     "mean_pick_p": 0.5408,
+     "brier": 0.6883,
+     "logloss": 1.1522,
+     "pick_hit_rate": 0.5,
+     "mean_pick_p": 0.5338,
      "sufficient_sample": false
     },
     "Monza": {
@@ -8271,25 +8430,40 @@
      "kickoff_utc": "2026-12-18T19:45:00Z",
      "won": true,
      "brier": 0.08686
+    },
+    {
+     "kickoff_utc": "2026-12-19T14:00:00Z",
+     "won": true,
+     "brier": 0.47466
+    },
+    {
+     "kickoff_utc": "2026-12-19T17:00:00Z",
+     "won": false,
+     "brier": 0.79352
+    },
+    {
+     "kickoff_utc": "2026-12-19T19:45:00Z",
+     "won": false,
+     "brier": 0.85393
     }
    ],
    "most_likely": {
-    "n": 66,
-    "hits": 37,
-    "brier": 0.2376,
-    "logloss": 0.6685,
-    "pick_hit_rate": 0.5606,
-    "mean_pick_p": 0.5724,
+    "n": 69,
+    "hits": 38,
+    "brier": 0.2383,
+    "logloss": 0.6698,
+    "pick_hit_rate": 0.5507,
+    "mean_pick_p": 0.5694,
     "sufficient_sample": true
    },
    "most_likely_by_market": {
     "btts": {
-     "n": 35,
-     "hits": 17,
-     "brier": 0.2472,
-     "logloss": 0.6875,
-     "pick_hit_rate": 0.4857,
-     "mean_pick_p": 0.5154,
+     "n": 38,
+     "hits": 18,
+     "brier": 0.2476,
+     "logloss": 0.6884,
+     "pick_hit_rate": 0.4737,
+     "mean_pick_p": 0.5145,
      "sufficient_sample": true
     },
     "result": {
@@ -8303,12 +8477,12 @@
     }
    },
    "decisions": {
-    "most_likely:most_likely": 66,
-    "best_value:no_bet": 72,
+    "most_likely:most_likely": 69,
+    "best_value:no_bet": 75,
     "most_likely:no_bet": 6
    },
-   "evaluated_matches": 72,
-   "published_records": 1774
+   "evaluated_matches": 75,
+   "published_records": 1802
   },
   "SC0": {
    "min_report_n": 20,
@@ -8328,5 +8502,5 @@
    "published_records": 244
   }
  },
- "settlement_updates": 0
+ "settlement_updates": 946
 }

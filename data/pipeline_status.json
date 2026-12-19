@@ -1,19 +1,19 @@
 {
- "attempted_at": "2026-12-19T12:44:52.315024+00:00",
+ "attempted_at": "2026-12-19T23:29:34.593561+00:00",
  "season": "2627",
  "sources": {
   "football-data.org": {
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 380,
-   "results": 150,
+   "results": 155,
    "note": null
   },
   "openligadb": {
    "ok": true,
    "label": "OpenLigaDB (ODbL 1.0, © OpenLigaDB contributors)",
    "matches": 380,
-   "results": 149,
+   "results": 150,
    "note": null
   },
   "openfootball": {
@@ -27,7 +27,7 @@
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 552,
-   "results": 253,
+   "results": 263,
    "note": null
   },
   "ELC:openfootball": {
@@ -41,7 +41,7 @@
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 306,
-   "results": 118,
+   "results": 123,
    "note": null
   },
   "BL1:openfootball": {
@@ -55,14 +55,14 @@
    "ok": true,
    "label": "OpenLigaDB (ODbL 1.0, © OpenLigaDB contributors)",
    "matches": 306,
-   "results": 118,
+   "results": 123,
    "note": null
   },
   "PD:football-data.org": {
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 380,
-   "results": 162,
+   "results": 166,
    "note": null
   },
   "PD:openfootball": {
@@ -76,7 +76,7 @@
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 380,
-   "results": 152,
+   "results": 155,
    "note": null
   },
   "SA:openfootball": {
@@ -111,7 +111,7 @@
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 306,
-   "results": 143,
+   "results": 146,
    "note": null
   },
   "P1:openfootball": {
@@ -125,7 +125,7 @@
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 306,
-   "results": 125,
+   "results": 127,
    "note": null
   },
   "SC0:openfootball": {
@@ -247,21 +247,21 @@
   "the-odds-api": {
    "ok": true,
    "label": "The Odds API (free plan, UK bookmakers; Match Result and Total Goals only)",
-   "matches": 102,
+   "matches": 75,
    "notes": {
-    "PL": "skipped: polled 7.0 h ago (minimum 36 h)",
-    "ELC": "skipped: polled 23.4 h ago (minimum 36 h)",
+    "PL": "skipped: polled 17.8 h ago (minimum 72 h)",
+    "ELC": "skipped: no Championship match in the next 96 h",
     "CL": "skipped: no Champions League match in the next 96 h",
     "EL": "skipped: no Europa League match in the next 96 h",
     "ECL": "skipped: no Conference League match in the next 96 h",
-    "BL1": "skipped: polled 23.4 h ago (minimum 36 h)",
-    "PD": "skipped: polled 7.0 h ago (minimum 36 h)",
-    "SA": "skipped: polled 7.0 h ago (minimum 36 h)",
+    "BL1": "skipped: polled 34.2 h ago (minimum 72 h)",
+    "PD": "skipped: polled 17.8 h ago (minimum 72 h)",
+    "SA": "skipped: polled 17.8 h ago (minimum 72 h)",
     "FL1": "skipped: no Ligue 1 match in the next 96 h",
     "E2": "skipped: no League One match in the next 96 h",
     "E3": "skipped: no League Two match in the next 96 h",
-    "N1": "skipped: polled 23.4 h ago (minimum 36 h)",
-    "P1": "ok: 6 of 9 events matched, 2 credits",
+    "N1": "skipped: polled 34.2 h ago (minimum 36 h)",
+    "P1": "skipped: polled 10.7 h ago (minimum 72 h)",
     "B1": "skipped: no Belgian Pro League match in the next 96 h",
     "NLA": "skipped: no Nations League A match in the next 96 h"
    },
@@ -274,14 +274,14 @@
  ],
  "errors": [],
  "ok": true,
- "last_success": "2026-12-19T12:44:52.315024+00:00",
+ "last_success": "2026-12-19T23:29:34.593561+00:00",
  "fixtures": 3574,
- "upcoming_predicted": 158,
- "published_revisions": 0,
+ "upcoming_predicted": 149,
+ "published_revisions": 140,
  "imported_frozen_records": 0,
- "settlement_updates": 432,
- "training_results": 1988,
- "results_latest": "2026-12-14",
+ "settlement_updates": 855,
+ "training_results": 1993,
+ "results_latest": "2026-12-19",
  "model_versions": {
   "T1": "dixon-coles-v1-forward-frozen",
   "T2": "dc-pooled-shrunk50-v1",
@@ -292,8 +292,8 @@
  "attribution": "Fixtures and results: football-data.org, OpenLigaDB contributors (ODbL 1.0), openfootball (CC0, including openfootball/champions-league for European club history), martj42/international_results (CC0). Bookmaker prices: The Odds API. Research-only statistics (private): football-data.co.uk.",
  "public": {
   "model_version": "dc-public-v1",
-  "predictions": 187,
-  "records": 18202,
+  "predictions": 177,
+  "records": 18379,
   "validated": true
  }
 }
