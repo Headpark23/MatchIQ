@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:01:08.433142+00:00",
+ "generated_at": "2026-12-22T16:09:14.932695+00:00",
  "horizon_days": 21,
  "predictions": {
   "PL-2627-aston-villa-v-leeds": {
@@ -68121,545 +68121,6 @@
     "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
    }
   },
-  "PD-2627-valencia-v-malaga": {
-   "match_id": "PD-2627-valencia-v-malaga",
-   "record_id": "PD-2627-valencia-v-malaga#r4",
-   "published_at": "2026-12-21T23:15:33.414799+00:00",
-   "fixture": {
-    "competition": "PD",
-    "season": "2627",
-    "home": "Valencia",
-    "away": "Malaga",
-    "kickoff_utc": "2027-01-09T17:30:00Z",
-    "status": "SCHEDULED",
-    "kickoff_history": [
-     {
-      "from": "2027-01-10T14:00:00Z",
-      "to": "2027-01-10T00:00:00Z",
-      "seen_at": "2026-10-26T17:03:38.162299+00:00"
-     },
-     {
-      "from": "2027-01-10T00:00:00Z",
-      "to": "2027-01-09T17:30:00Z",
-      "seen_at": "2026-12-16T15:38:26.695035+00:00"
-     }
-    ]
-   },
-   "promoted": [
-    "Malaga"
-   ],
-   "markets": {
-    "result": {
-     "market": "result",
-     "name": "Match result",
-     "tier": "L1",
-     "model_version": "dc-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "moderate",
-      "summary": "Backtest on 353 La Liga matches (2025-26): Brier 0.580 against 0.628 for the league average. A single-season test with no forward record yet, so provisional."
-     },
-     "pick": {
-      "key": "H",
-      "label": "Valencia win",
-      "p": 0.699,
-      "fair_odds": "≈4/9"
-     },
-     "selections": [
-      {
-       "key": "H",
-       "label": "Valencia win",
-       "p": 0.699,
-       "fair_odds": "≈4/9"
-      },
-      {
-       "key": "D",
-       "label": "Draw",
-       "p": 0.1883,
-       "fair_odds": "≈9/2"
-      },
-      {
-       "key": "A",
-       "label": "Malaga win",
-       "p": 0.1127,
-       "fair_odds": "≈8/1"
-      }
-     ],
-     "method": "La Liga Dixon-Coles fitted on La Liga results only",
-     "training_matches": 1312,
-     "form": {
-      "home": [
-       {
-        "date": "2026-10-17",
-        "opponent": "Athletic Club",
-        "gf": 0,
-        "ga": 0,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-24",
-        "opponent": "Villarreal",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-07",
-        "opponent": "Real Madrid",
-        "gf": 0,
-        "ga": 3,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-29",
-        "opponent": "Osasuna",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-12-19",
-        "opponent": "Espanyol",
-        "gf": 0,
-        "ga": 2,
-        "res": "L"
-       }
-      ],
-      "away": [
-       {
-        "date": "2026-10-23",
-        "opponent": "Alaves",
-        "gf": 1,
-        "ga": 1,
-        "res": "D"
-       },
-       {
-        "date": "2026-10-31",
-        "opponent": "Real Betis",
-        "gf": 1,
-        "ga": 2,
-        "res": "L"
-       },
-       {
-        "date": "2026-11-22",
-        "opponent": "Osasuna",
-        "gf": 0,
-        "ga": 1,
-        "res": "L"
-       },
-       {
-        "date": "2026-12-07",
-        "opponent": "Sevilla",
-        "gf": 1,
-        "ga": 6,
-        "res": "L"
-       },
-       {
-        "date": "2026-12-20",
-        "opponent": "Rayo Vallecano",
-        "gf": 2,
-        "ga": 3,
-        "res": "L"
-       }
-      ]
-     },
-     "venue_games": {
-      "home": 66,
-      "away": 9
-     },
-     "league_p": [
-      0.4527,
-      0.2591,
-      0.2881
-     ],
-     "pooled_matches": {
-      "home": 43,
-      "away": 17
-     }
-    },
-    "goals": {
-     "market": "goals",
-     "name": "Total goals",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.247 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 2.5",
-      "p": 0.522,
-      "fair_odds": "≈10/11",
-      "line": 2.5
-     },
-     "lines": [
-      {
-       "line": 1.5,
-       "over": {
-        "key": "over",
-        "label": "Over 1.5",
-        "p": 0.7662,
-        "fair_odds": "≈3/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 1.5",
-        "p": 0.2338,
-        "fair_odds": "≈100/30"
-       },
-       "model_p": 0.8113,
-       "league_p": 0.747
-      },
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.522,
-        "fair_odds": "≈10/11"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.478,
-        "fair_odds": "≈11/10"
-       },
-       "model_p": 0.5859,
-       "league_p": 0.4947
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.2958,
-        "fair_odds": "≈5/2"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.7042,
-        "fair_odds": "≈2/5"
-       },
-       "model_p": 0.3619,
-       "league_p": 0.2675
-      }
-     ],
-     "inputs": {
-      "league_mean_goals": 2.7,
-      "expected_goals": [
-       2.25,
-       0.79
-      ]
-     },
-     "explanation": [
-      "The score model expects about 2.2 goals for Valencia and 0.8 for Malaga.",
-      "La Liga matches average 2.70 goals; 49% go over 2.5."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate for each line"
-    },
-    "btts": {
-     "market": "btts",
-     "name": "Both teams to score",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "weak",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
-     },
-     "pick": {
-      "key": "yes",
-      "label": "Yes",
-      "p": 0.525,
-      "fair_odds": "≈10/11"
-     },
-     "selections": [
-      {
-       "key": "yes",
-       "label": "Yes",
-       "p": 0.525,
-       "fair_odds": "≈10/11"
-      },
-      {
-       "key": "no",
-       "label": "No",
-       "p": 0.475,
-       "fair_odds": "≈11/10"
-      }
-     ],
-     "model_p": 0.4943,
-     "league_p": 0.5381,
-     "explanation": [
-      "Both teams scored in 54% of La Liga matches in the training data."
-     ],
-     "method": "30% score-model probability + 70% La Liga rate"
-    },
-    "corners": {
-     "market": "corners",
-     "name": "Total corners",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.248 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 9.5",
-      "p": 0.5281,
-      "fair_odds": "≈10/11",
-      "line": 9.5
-     },
-     "lines": [
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.594,
-        "fair_odds": "≈4/6"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.406,
-        "fair_odds": "≈6/4"
-       },
-       "model_p": null,
-       "league_p": 0.594
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.4719,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.5281,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": null,
-       "league_p": 0.4719
-      },
-      {
-       "line": 10.5,
-       "over": {
-        "key": "over",
-        "label": "Over 10.5",
-        "p": 0.3645,
-        "fair_odds": "≈7/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 10.5",
-        "p": 0.6355,
-        "fair_odds": "≈4/7"
-       },
-       "model_p": null,
-       "league_p": 0.3645
-      }
-     ],
-     "inputs": {
-      "venue_expected": null,
-      "league_mean": 9.54,
-      "home_games": 10,
-      "away_games": 4
-     },
-     "explanation": [
-      "Not enough venue statistics yet (10 home / 4 away games with data), so this is the league average.",
-      "La Liga average: 9.5 per match; 47% go over 9.5."
-     ],
-     "method": "30% venue-average Poisson + 70% La Liga rate"
-    },
-    "cards": {
-     "market": "cards",
-     "name": "Total cards (yellow)",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.235 against 0.238 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "over",
-      "label": "Over 3.5",
-      "p": 0.642,
-      "fair_odds": "≈4/7",
-      "line": 3.5
-     },
-     "lines": [
-      {
-       "line": 2.5,
-       "over": {
-        "key": "over",
-        "label": "Over 2.5",
-        "p": 0.8055,
-        "fair_odds": "≈1/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 2.5",
-        "p": 0.1945,
-        "fair_odds": "≈4/1"
-       },
-       "model_p": null,
-       "league_p": 0.8055
-      },
-      {
-       "line": 3.5,
-       "over": {
-        "key": "over",
-        "label": "Over 3.5",
-        "p": 0.642,
-        "fair_odds": "≈4/7"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 3.5",
-        "p": 0.358,
-        "fair_odds": "≈7/4"
-       },
-       "model_p": null,
-       "league_p": 0.642
-      },
-      {
-       "line": 4.5,
-       "over": {
-        "key": "over",
-        "label": "Over 4.5",
-        "p": 0.4719,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 4.5",
-        "p": 0.5281,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": null,
-       "league_p": 0.4719
-      }
-     ],
-     "inputs": {
-      "venue_expected": null,
-      "league_mean": 4.54,
-      "home_games": 10,
-      "away_games": 4
-     },
-     "explanation": [
-      "Not enough venue statistics yet (10 home / 4 away games with data), so this is the league average.",
-      "La Liga average: 4.5 per match; 64% go over 3.5."
-     ],
-     "method": "30% venue-average Poisson + 70% La Liga rate"
-    },
-    "shots": {
-     "market": "shots",
-     "name": "Shots on target",
-     "model_version": "blend30-league-v1",
-     "evidence": {
-      "status": "provisional",
-      "strength": "none",
-      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.249 against 0.253 for the league average. No better than the league average, so this is shown as the league rate."
-     },
-     "pick": {
-      "key": "under",
-      "label": "Under 8.5",
-      "p": 0.5167,
-      "fair_odds": "≈10/11",
-      "line": 8.5
-     },
-     "lines": [
-      {
-       "line": 7.5,
-       "over": {
-        "key": "over",
-        "label": "Over 7.5",
-        "p": 0.6208,
-        "fair_odds": "≈8/13"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 7.5",
-        "p": 0.3792,
-        "fair_odds": "≈13/8"
-       },
-       "model_p": null,
-       "league_p": 0.6208
-      },
-      {
-       "line": 8.5,
-       "over": {
-        "key": "over",
-        "label": "Over 8.5",
-        "p": 0.4833,
-        "fair_odds": "≈11/10"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 8.5",
-        "p": 0.5167,
-        "fair_odds": "≈10/11"
-       },
-       "model_p": null,
-       "league_p": 0.4833
-      },
-      {
-       "line": 9.5,
-       "over": {
-        "key": "over",
-        "label": "Over 9.5",
-        "p": 0.3629,
-        "fair_odds": "≈7/4"
-       },
-       "under": {
-        "key": "under",
-        "label": "Under 9.5",
-        "p": 0.6371,
-        "fair_odds": "≈4/7"
-       },
-       "model_p": null,
-       "league_p": 0.3629
-      }
-     ],
-     "inputs": {
-      "venue_expected": null,
-      "league_mean": 8.55,
-      "home_games": 10,
-      "away_games": 4
-     },
-     "explanation": [
-      "Not enough venue statistics yet (10 home / 4 away games with data), so this is the league average.",
-      "La Liga average: 8.6 per match; 48% go over 8.5."
-     ],
-     "method": "30% venue-average Poisson + 70% La Liga rate"
-    }
-   },
-   "recommendations": {
-    "most_likely": {
-     "decision": "most_likely",
-     "market": "result",
-     "key": "H",
-     "label": "Valencia win",
-     "p": 0.6975,
-     "credible_p": 0.6844,
-     "n": 353,
-     "status": "provisional",
-     "strength": "moderate",
-     "basis": "La Liga model, 353 backtest matches (2025-26)",
-     "lower_bound": 0.6437
-    },
-    "best_value": {
-     "decision": "no_bet",
-     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
-    },
-    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
-   }
-  },
   "SA-2627-bologna-v-genoa": {
    "match_id": "SA-2627-bologna-v-genoa",
    "record_id": "SA-2627-bologna-v-genoa#r2",
@@ -72964,6 +72425,550 @@
      "strength": "weak",
      "basis": "league-anchored blend, 380 La Liga backtest matches",
      "lower_bound": 0.5879
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "PD-2627-valencia-v-malaga": {
+   "match_id": "PD-2627-valencia-v-malaga",
+   "record_id": "PD-2627-valencia-v-malaga#r5",
+   "published_at": "2026-12-22T16:09:14.932695+00:00",
+   "fixture": {
+    "competition": "PD",
+    "season": "2627",
+    "home": "Valencia",
+    "away": "Malaga",
+    "kickoff_utc": "2027-01-10T15:15:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2027-01-10T14:00:00Z",
+      "to": "2027-01-10T00:00:00Z",
+      "seen_at": "2026-10-26T17:03:38.162299+00:00"
+     },
+     {
+      "from": "2027-01-10T00:00:00Z",
+      "to": "2027-01-09T17:30:00Z",
+      "seen_at": "2026-12-16T15:38:26.695035+00:00"
+     },
+     {
+      "from": "2027-01-09T17:30:00Z",
+      "to": "2027-01-10T15:15:00Z",
+      "seen_at": "2026-12-22T16:09:14.932695+00:00"
+     }
+    ]
+   },
+   "promoted": [
+    "Malaga"
+   ],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 353 La Liga matches (2025-26): Brier 0.580 against 0.628 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Valencia win",
+      "p": 0.699,
+      "fair_odds": "≈4/9"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Valencia win",
+       "p": 0.699,
+       "fair_odds": "≈4/9"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.1883,
+       "fair_odds": "≈9/2"
+      },
+      {
+       "key": "A",
+       "label": "Malaga win",
+       "p": 0.1127,
+       "fair_odds": "≈8/1"
+      }
+     ],
+     "method": "La Liga Dixon-Coles fitted on La Liga results only",
+     "training_matches": 1312,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-17",
+        "opponent": "Athletic Club",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-24",
+        "opponent": "Villarreal",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-07",
+        "opponent": "Real Madrid",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-29",
+        "opponent": "Osasuna",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-19",
+        "opponent": "Espanyol",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-23",
+        "opponent": "Alaves",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Real Betis",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-22",
+        "opponent": "Osasuna",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-07",
+        "opponent": "Sevilla",
+        "gf": 1,
+        "ga": 6,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-20",
+        "opponent": "Rayo Vallecano",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 66,
+      "away": 9
+     },
+     "league_p": [
+      0.4527,
+      0.2591,
+      0.2881
+     ],
+     "pooled_matches": {
+      "home": 43,
+      "away": 17
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.247 against 0.251 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.522,
+      "fair_odds": "≈10/11",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7662,
+        "fair_odds": "≈3/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2338,
+        "fair_odds": "≈100/30"
+       },
+       "model_p": 0.8113,
+       "league_p": 0.747
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.522,
+        "fair_odds": "≈10/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.478,
+        "fair_odds": "≈11/10"
+       },
+       "model_p": 0.5859,
+       "league_p": 0.4947
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2958,
+        "fair_odds": "≈5/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7042,
+        "fair_odds": "≈2/5"
+       },
+       "model_p": 0.3619,
+       "league_p": 0.2675
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.7,
+      "expected_goals": [
+       2.25,
+       0.79
+      ]
+     },
+     "explanation": [
+      "The score model expects about 2.2 goals for Valencia and 0.8 for Malaga.",
+      "La Liga matches average 2.70 goals; 49% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% La Liga rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.246 against 0.247 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.525,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.525,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.475,
+       "fair_odds": "≈11/10"
+      }
+     ],
+     "model_p": 0.4943,
+     "league_p": 0.5381,
+     "explanation": [
+      "Both teams scored in 54% of La Liga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% La Liga rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.248 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 9.5",
+      "p": 0.5281,
+      "fair_odds": "≈10/11",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.594,
+        "fair_odds": "≈4/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.406,
+        "fair_odds": "≈6/4"
+       },
+       "model_p": null,
+       "league_p": 0.594
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.4719,
+        "fair_odds": "≈11/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.5281,
+        "fair_odds": "≈10/11"
+       },
+       "model_p": null,
+       "league_p": 0.4719
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.3645,
+        "fair_odds": "≈7/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.6355,
+        "fair_odds": "≈4/7"
+       },
+       "model_p": null,
+       "league_p": 0.3645
+      }
+     ],
+     "inputs": {
+      "venue_expected": null,
+      "league_mean": 9.54,
+      "home_games": 10,
+      "away_games": 4
+     },
+     "explanation": [
+      "Not enough venue statistics yet (10 home / 4 away games with data), so this is the league average.",
+      "La Liga average: 9.5 per match; 47% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% La Liga rate"
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.235 against 0.238 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.642,
+      "fair_odds": "≈4/7",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.8055,
+        "fair_odds": "≈1/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.1945,
+        "fair_odds": "≈4/1"
+       },
+       "model_p": null,
+       "league_p": 0.8055
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.642,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.358,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": null,
+       "league_p": 0.642
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.4719,
+        "fair_odds": "≈11/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.5281,
+        "fair_odds": "≈10/11"
+       },
+       "model_p": null,
+       "league_p": 0.4719
+      }
+     ],
+     "inputs": {
+      "venue_expected": null,
+      "league_mean": 4.54,
+      "home_games": 10,
+      "away_games": 4
+     },
+     "explanation": [
+      "Not enough venue statistics yet (10 home / 4 away games with data), so this is the league average.",
+      "La Liga average: 4.5 per match; 64% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% La Liga rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "La Liga backtest (380 matches, 2025-26): Brier 0.249 against 0.253 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 8.5",
+      "p": 0.5167,
+      "fair_odds": "≈10/11",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.6208,
+        "fair_odds": "≈8/13"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.3792,
+        "fair_odds": "≈13/8"
+       },
+       "model_p": null,
+       "league_p": 0.6208
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.4833,
+        "fair_odds": "≈11/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.5167,
+        "fair_odds": "≈10/11"
+       },
+       "model_p": null,
+       "league_p": 0.4833
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.3629,
+        "fair_odds": "≈7/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.6371,
+        "fair_odds": "≈4/7"
+       },
+       "model_p": null,
+       "league_p": 0.3629
+      }
+     ],
+     "inputs": {
+      "venue_expected": null,
+      "league_mean": 8.55,
+      "home_games": 10,
+      "away_games": 4
+     },
+     "explanation": [
+      "Not enough venue statistics yet (10 home / 4 away games with data), so this is the league average.",
+      "La Liga average: 8.6 per match; 48% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% La Liga rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "Valencia win",
+     "p": 0.699,
+     "credible_p": 0.6858,
+     "n": 353,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "La Liga model, 353 backtest matches (2025-26)",
+     "lower_bound": 0.6452
     },
     "best_value": {
      "decision": "no_bet",

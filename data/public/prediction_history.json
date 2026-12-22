@@ -2846036,7 +2846036,8 @@
     },
     "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
    },
-   "sha256": "0fd124997e3ed20f5e33287adb9dca764deeaa56dc6edbb54cdda767afc3e20d"
+   "sha256": "0fd124997e3ed20f5e33287adb9dca764deeaa56dc6edbb54cdda767afc3e20d",
+   "superseded_by": "PUB-PD-2627-valencia-v-malaga#r7"
   },
   {
    "record_id": "PUB-N1-2627-pec-zwolle-v-utrecht#r6",
@@ -2850298,6 +2850299,143 @@
     "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
    },
    "sha256": "a4b04cbbc99b5d9ba85c1098d8a31d46df2f8c610c07fdc3bb4508ce627a7198"
+  },
+  {
+   "record_id": "PUB-PD-2627-valencia-v-malaga#r7",
+   "match_id": "PD-2627-valencia-v-malaga",
+   "revision": 7,
+   "fixture": {
+    "competition": "PD",
+    "season": "2627",
+    "home": "Valencia",
+    "away": "Malaga",
+    "kickoff_utc": "2027-01-10T15:15:00Z"
+   },
+   "published_at": "2026-12-22T16:09:14.932695+00:00",
+   "inputs_fingerprint": "4c6046f14849c780",
+   "markets": {
+    "result": {
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate"
+     },
+     "pick": {
+      "key": "H",
+      "label": "Valencia win",
+      "p": 0.699,
+      "fair_odds": "≈4/9"
+     },
+     "tier": "L1",
+     "selections": [
+      {
+       "key": "H",
+       "label": "Valencia win",
+       "p": 0.699,
+       "fair_odds": "≈4/9"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.1883,
+       "fair_odds": "≈9/2"
+      },
+      {
+       "key": "A",
+       "label": "Malaga win",
+       "p": 0.1127,
+       "fair_odds": "≈8/1"
+      }
+     ]
+    },
+    "goals": {
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak"
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.522,
+      "fair_odds": "≈10/11",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": 0.7662,
+       "over_fair_odds": "≈3/10",
+       "under_fair_odds": "≈100/30"
+      },
+      {
+       "line": 2.5,
+       "over": 0.522,
+       "over_fair_odds": "≈10/11",
+       "under_fair_odds": "≈11/10"
+      },
+      {
+       "line": 3.5,
+       "over": 0.2958,
+       "over_fair_odds": "≈5/2",
+       "under_fair_odds": "≈2/5"
+      }
+     ]
+    },
+    "btts": {
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak"
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.525,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.525,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.475,
+       "fair_odds": "≈11/10"
+      }
+     ]
+    }
+   },
+   "sources": [
+    "football-data.org",
+    "openfootball"
+   ],
+   "origin": "public-derived",
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "Valencia win",
+     "p": 0.699,
+     "credible_p": 0.6864,
+     "n": 372,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "La Liga model, 372 backtest matches (2025-26)",
+     "lower_bound": 0.6468
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   },
+   "sha256": "7c35fb94846494de5a3d08bd86a10dfb1a94cae11da5fae3ebc20e7163ea8588"
   }
  ]
 }
