@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:09:14.932695+00:00",
+ "generated_at": "2026-12-22T21:40:41.833593+00:00",
  "horizon_days": 21,
  "predictions": {
   "PL-2627-aston-villa-v-leeds": {
@@ -77291,6 +77291,2178 @@
      "strength": "weak",
      "basis": "league-anchored blend, 380 La Liga backtest matches",
      "lower_bound": 0.6201
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "BL1-2627-rb-leipzig-v-stuttgart": {
+   "match_id": "BL1-2627-rb-leipzig-v-stuttgart",
+   "record_id": "BL1-2627-rb-leipzig-v-stuttgart#r1",
+   "published_at": "2026-12-22T21:40:41.833593+00:00",
+   "fixture": {
+    "competition": "BL1",
+    "season": "2627",
+    "home": "RB Leipzig",
+    "away": "Stuttgart",
+    "kickoff_utc": "2027-01-12T17:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2027-01-12T19:30:00Z",
+      "to": "2027-01-13T00:00:00Z",
+      "seen_at": "2026-10-26T17:03:38.162299+00:00"
+     },
+     {
+      "from": "2027-01-13T00:00:00Z",
+      "to": "2027-01-12T17:30:00Z",
+      "seen_at": "2026-11-05T21:13:49.781151+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 287 Bundesliga matches (2025-26): Brier 0.571 against 0.649 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "RB Leipzig win",
+      "p": 0.5154,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "RB Leipzig win",
+       "p": 0.5154,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2156,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "A",
+       "label": "Stuttgart win",
+       "p": 0.269,
+       "fair_odds": "≈11/4"
+      }
+     ],
+     "method": "Bundesliga Dixon-Coles fitted on Bundesliga results only",
+     "training_matches": 1044,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-10",
+        "opponent": "Eintracht Frankfurt",
+        "gf": 6,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-24",
+        "opponent": "Elversberg",
+        "gf": 4,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-07",
+        "opponent": "Augsburg",
+        "gf": 5,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Mainz",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-19",
+        "opponent": "Dortmund",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-17",
+        "opponent": "Hamburg",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Leverkusen",
+        "gf": 4,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Schalke 04",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Elversberg",
+        "gf": 2,
+        "ga": 5,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-20",
+        "opponent": "Freiburg",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 58,
+      "away": 59
+     },
+     "league_p": [
+      0.4301,
+      0.249,
+      0.3209
+     ],
+     "pooled_matches": {
+      "home": 38,
+      "away": 38
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.230 against 0.232 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.6578,
+      "fair_odds": "≈8/15",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8499,
+        "fair_odds": "≈1/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1501,
+        "fair_odds": "≈11/2"
+       },
+       "model_p": 0.8931,
+       "league_p": 0.8314
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6578,
+        "fair_odds": "≈8/15"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3422,
+        "fair_odds": "≈15/8"
+       },
+       "model_p": 0.7222,
+       "league_p": 0.6303
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.4583,
+        "fair_odds": "≈6/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.5417,
+        "fair_odds": "≈5/6"
+       },
+       "model_p": 0.5153,
+       "league_p": 0.4339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 3.23,
+      "expected_goals": [
+       2.19,
+       1.56
+      ]
+     },
+     "explanation": [
+      "The score model expects about 2.2 goals for RB Leipzig and 1.6 for Stuttgart.",
+      "Bundesliga matches average 3.23 goals; 63% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Bundesliga rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.239 against 0.237 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.6349,
+      "fair_odds": "≈4/7"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.6349,
+       "fair_odds": "≈4/7"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.3651,
+       "fair_odds": "≈7/4"
+      }
+     ],
+     "model_p": 0.7062,
+     "league_p": 0.6044,
+     "explanation": [
+      "Both teams scored in 60% of Bundesliga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Bundesliga rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.250 against 0.250 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.5562,
+      "fair_odds": "≈4/5",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6639,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3361,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.7544,
+       "league_p": 0.6251
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5562,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4438,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.643,
+       "league_p": 0.5191
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4356,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5644,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.5221,
+       "league_p": 0.3986
+      }
+     ],
+     "inputs": {
+      "venue_expected": 10.85,
+      "league_mean": 9.82,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.8 (last 10 RB Leipzig home games, last 10 Stuttgart away games).",
+      "Bundesliga average: 9.8 per match; 52% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.643,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "under",
+      "label": "Under 3.5",
+      "p": 0.5174,
+      "fair_odds": "≈10/11",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6766,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3234,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.554,
+       "league_p": 0.7291
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.4826,
+        "fair_odds": "≈11/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.5174,
+        "fair_odds": "≈10/11"
+       },
+       "model_p": 0.3304,
+       "league_p": 0.5479
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.2985,
+        "fair_odds": "≈9/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.7015,
+        "fair_odds": "≈4/9"
+       },
+       "model_p": 0.1682,
+       "league_p": 0.3543
+      }
+     ],
+     "inputs": {
+      "venue_expected": 2.9,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 2.9 (last 10 RB Leipzig home games, last 10 Stuttgart away games).",
+      "Bundesliga average: 3.9 per match; 55% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.242 against 0.244 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.6903,
+      "fair_odds": "≈4/9",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.7881,
+        "fair_odds": "≈2/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.2119,
+        "fair_odds": "≈7/2"
+       },
+       "model_p": 0.9353,
+       "league_p": 0.725
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6903,
+        "fair_odds": "≈4/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3097,
+        "fair_odds": "≈9/4"
+       },
+       "model_p": 0.8831,
+       "league_p": 0.6076
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5861,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4139,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.8098,
+       "league_p": 0.4902
+      }
+     ],
+     "inputs": {
+      "venue_expected": 12.65,
+      "league_mean": 9.64,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 12.7 (last 10 RB Leipzig home games, last 10 Stuttgart away games).",
+      "Bundesliga average: 9.6 per match; 61% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "shots",
+     "key": "over",
+     "line": 8.5,
+     "label": "Over 8.5",
+     "p": 0.6903,
+     "credible_p": 0.6852,
+     "n": 306,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 306 Bundesliga backtest matches",
+     "lower_bound": 0.6415
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "BL1-2627-augsburg-v-mgladbach": {
+   "match_id": "BL1-2627-augsburg-v-mgladbach",
+   "record_id": "BL1-2627-augsburg-v-mgladbach#r1",
+   "published_at": "2026-12-22T21:40:41.833593+00:00",
+   "fixture": {
+    "competition": "BL1",
+    "season": "2627",
+    "home": "Augsburg",
+    "away": "M'gladbach",
+    "kickoff_utc": "2027-01-12T19:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2027-01-12T19:30:00Z",
+      "to": "2027-01-13T00:00:00Z",
+      "seen_at": "2026-10-26T17:03:38.162299+00:00"
+     },
+     {
+      "from": "2027-01-13T00:00:00Z",
+      "to": "2027-01-12T19:30:00Z",
+      "seen_at": "2026-11-05T21:13:49.781151+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 287 Bundesliga matches (2025-26): Brier 0.571 against 0.649 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Augsburg win",
+      "p": 0.5329,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Augsburg win",
+       "p": 0.5329,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2257,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "A",
+       "label": "M'gladbach win",
+       "p": 0.2414,
+       "fair_odds": "≈3/1"
+      }
+     ],
+     "method": "Bundesliga Dixon-Coles fitted on Bundesliga results only",
+     "training_matches": 1044,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-24",
+        "opponent": "Union Berlin",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Freiburg",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-22",
+        "opponent": "Mainz",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "FC Koln",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-19",
+        "opponent": "Paderborn",
+        "gf": 3,
+        "ga": 2,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-23",
+        "opponent": "Stuttgart",
+        "gf": 3,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-06",
+        "opponent": "Hamburg",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-27",
+        "opponent": "Werder Bremen",
+        "gf": 3,
+        "ga": 3,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Leverkusen",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-20",
+        "opponent": "Schalke 04",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 59,
+      "away": 59
+     },
+     "league_p": [
+      0.4301,
+      0.249,
+      0.3209
+     ],
+     "pooled_matches": {
+      "home": 38,
+      "away": 38
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.230 against 0.232 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.6376,
+      "fair_odds": "≈4/7",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8388,
+        "fair_odds": "≈1/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1612,
+        "fair_odds": "≈5/1"
+       },
+       "model_p": 0.8559,
+       "league_p": 0.8314
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6376,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3624,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": 0.6547,
+       "league_p": 0.6303
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.4343,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.5657,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.4353,
+       "league_p": 0.4339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 3.23,
+      "expected_goals": [
+       2.04,
+       1.33
+      ]
+     },
+     "explanation": [
+      "The score model expects about 2.0 goals for Augsburg and 1.3 for M'gladbach.",
+      "Bundesliga matches average 3.23 goals; 63% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Bundesliga rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.239 against 0.237 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.6169,
+      "fair_odds": "≈8/13"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.6169,
+       "fair_odds": "≈8/13"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.3831,
+       "fair_odds": "≈13/8"
+      }
+     ],
+     "model_p": 0.6461,
+     "league_p": 0.6044,
+     "explanation": [
+      "Both teams scored in 60% of Bundesliga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Bundesliga rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.250 against 0.250 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.5442,
+      "fair_odds": "≈5/6",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6538,
+        "fair_odds": "≈8/15"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3462,
+        "fair_odds": "≈15/8"
+       },
+       "model_p": 0.7206,
+       "league_p": 0.6251
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5442,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4558,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.6029,
+       "league_p": 0.5191
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4228,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5772,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.4793,
+       "league_p": 0.3986
+      }
+     ],
+     "inputs": {
+      "venue_expected": 10.5,
+      "league_mean": 9.82,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.5 (last 10 Augsburg home games, last 10 M'gladbach away games).",
+      "Bundesliga average: 9.8 per match; 52% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.6029,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5505,
+      "fair_odds": "≈4/5",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7367,
+        "fair_odds": "≈4/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2633,
+        "fair_odds": "≈11/4"
+       },
+       "model_p": 0.7545,
+       "league_p": 0.7291
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5505,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4495,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5567,
+       "league_p": 0.5479
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.3564,
+        "fair_odds": "≈7/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.6436,
+        "fair_odds": "≈4/7"
+       },
+       "model_p": 0.3614,
+       "league_p": 0.3543
+      }
+     ],
+     "inputs": {
+      "venue_expected": 3.95,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 4.0 (last 10 Augsburg home games, last 10 M'gladbach away games).",
+      "Bundesliga average: 3.9 per match; 55% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.242 against 0.244 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.6704,
+      "fair_odds": "≈1/2",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.775,
+        "fair_odds": "≈2/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.225,
+        "fair_odds": "≈7/2"
+       },
+       "model_p": 0.8915,
+       "league_p": 0.725
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6704,
+        "fair_odds": "≈1/2"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3296,
+        "fair_odds": "≈2/1"
+       },
+       "model_p": 0.817,
+       "league_p": 0.6076
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5594,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4406,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.7209,
+       "league_p": 0.4902
+      }
+     ],
+     "inputs": {
+      "venue_expected": 11.6,
+      "league_mean": 9.64,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 11.6 (last 10 Augsburg home games, last 10 M'gladbach away games).",
+      "Bundesliga average: 9.6 per match; 61% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "shots",
+     "key": "over",
+     "line": 8.5,
+     "label": "Over 8.5",
+     "p": 0.6704,
+     "credible_p": 0.6665,
+     "n": 306,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 306 Bundesliga backtest matches",
+     "lower_bound": 0.6222
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "BL1-2627-koln-v-dortmund": {
+   "match_id": "BL1-2627-koln-v-dortmund",
+   "record_id": "BL1-2627-koln-v-dortmund#r1",
+   "published_at": "2026-12-22T21:40:41.833593+00:00",
+   "fixture": {
+    "competition": "BL1",
+    "season": "2627",
+    "home": "FC Koln",
+    "away": "Dortmund",
+    "kickoff_utc": "2027-01-12T19:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2027-01-12T19:30:00Z",
+      "to": "2027-01-13T00:00:00Z",
+      "seen_at": "2026-10-26T17:03:38.162299+00:00"
+     },
+     {
+      "from": "2027-01-13T00:00:00Z",
+      "to": "2027-01-12T19:30:00Z",
+      "seen_at": "2026-11-05T21:13:49.781151+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 287 Bundesliga matches (2025-26): Brier 0.571 against 0.649 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Dortmund win",
+      "p": 0.5247,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "FC Koln win",
+       "p": 0.2241,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2513,
+       "fair_odds": "≈3/1"
+      },
+      {
+       "key": "A",
+       "label": "Dortmund win",
+       "p": 0.5247,
+       "fair_odds": "≈10/11"
+      }
+     ],
+     "method": "Bundesliga Dixon-Coles fitted on Bundesliga results only",
+     "training_matches": 1044,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-11",
+        "opponent": "M'gladbach",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-24",
+        "opponent": "Schalke 04",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Leverkusen",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Elversberg",
+        "gf": 5,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "RB Leipzig",
+        "gf": 4,
+        "ga": 1,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-17",
+        "opponent": "Union Berlin",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Bayern Munich",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "M'gladbach",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Schalke 04",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-19",
+        "opponent": "RB Leipzig",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 41,
+      "away": 58
+     },
+     "league_p": [
+      0.4301,
+      0.249,
+      0.3209
+     ],
+     "pooled_matches": {
+      "home": 38,
+      "away": 38
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.230 against 0.232 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.6006,
+      "fair_odds": "≈4/6",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.815,
+        "fair_odds": "≈2/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.185,
+        "fair_odds": "≈9/2"
+       },
+       "model_p": 0.7768,
+       "league_p": 0.8314
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6006,
+        "fair_odds": "≈4/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3994,
+        "fair_odds": "≈6/4"
+       },
+       "model_p": 0.5314,
+       "league_p": 0.6303
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3964,
+        "fair_odds": "≈6/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6036,
+        "fair_odds": "≈4/6"
+       },
+       "model_p": 0.3089,
+       "league_p": 0.4339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 3.23,
+      "expected_goals": [
+       1.06,
+       1.74
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.1 goals for FC Koln and 1.7 for Dortmund.",
+      "Bundesliga matches average 3.23 goals; 63% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Bundesliga rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.239 against 0.237 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5873,
+      "fair_odds": "≈8/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5873,
+       "fair_odds": "≈8/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4127,
+       "fair_odds": "≈11/8"
+      }
+     ],
+     "model_p": 0.5472,
+     "league_p": 0.6044,
+     "explanation": [
+      "Both teams scored in 60% of Bundesliga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Bundesliga rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.250 against 0.250 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.5222,
+      "fair_odds": "≈10/11",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6343,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3657,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": 0.6558,
+       "league_p": 0.6251
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5222,
+        "fair_odds": "≈10/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4778,
+        "fair_odds": "≈11/10"
+       },
+       "model_p": 0.5295,
+       "league_p": 0.5191
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4003,
+        "fair_odds": "≈6/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5997,
+        "fair_odds": "≈4/6"
+       },
+       "model_p": 0.4045,
+       "league_p": 0.3986
+      }
+     ],
+     "inputs": {
+      "venue_expected": 9.9,
+      "league_mean": 9.82,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 9.9 (last 10 FC Koln home games, last 10 Dortmund away games).",
+      "Bundesliga average: 9.8 per match; 52% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.5295,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5731,
+      "fair_odds": "≈8/11",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7531,
+        "fair_odds": "≈1/3"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2469,
+        "fair_odds": "≈3/1"
+       },
+       "model_p": 0.8088,
+       "league_p": 0.7291
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5731,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4269,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.6318,
+       "league_p": 0.5479
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.3798,
+        "fair_odds": "≈13/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.6202,
+        "fair_odds": "≈8/13"
+       },
+       "model_p": 0.4392,
+       "league_p": 0.3543
+      }
+     ],
+     "inputs": {
+      "venue_expected": 4.35,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 4.3 (last 10 FC Koln home games, last 10 Dortmund away games).",
+      "Bundesliga average: 3.9 per match; 55% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.242 against 0.244 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.5807,
+      "fair_odds": "≈8/11",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.7032,
+        "fair_odds": "≈4/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.2968,
+        "fair_odds": "≈9/4"
+       },
+       "model_p": 0.6522,
+       "league_p": 0.725
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.5807,
+        "fair_odds": "≈8/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.4193,
+        "fair_odds": "≈11/8"
+       },
+       "model_p": 0.5177,
+       "league_p": 0.6076
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.459,
+        "fair_odds": "≈6/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.541,
+        "fair_odds": "≈5/6"
+       },
+       "model_p": 0.3863,
+       "league_p": 0.4902
+      }
+     ],
+     "inputs": {
+      "venue_expected": 8.8,
+      "league_mean": 9.64,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 8.8 (last 10 FC Koln home games, last 10 Dortmund away games).",
+      "Bundesliga average: 9.6 per match; 61% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "goals",
+     "key": "over",
+     "line": 2.5,
+     "label": "Over 2.5",
+     "p": 0.6006,
+     "credible_p": 0.6024,
+     "n": 306,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 306 Bundesliga backtest matches",
+     "lower_bound": 0.5564
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "BL1-2627-mainz-v-hoffenheim": {
+   "match_id": "BL1-2627-mainz-v-hoffenheim",
+   "record_id": "BL1-2627-mainz-v-hoffenheim#r1",
+   "published_at": "2026-12-22T21:40:41.833593+00:00",
+   "fixture": {
+    "competition": "BL1",
+    "season": "2627",
+    "home": "Mainz",
+    "away": "Hoffenheim",
+    "kickoff_utc": "2027-01-12T19:30:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2027-01-12T19:30:00Z",
+      "to": "2027-01-13T00:00:00Z",
+      "seen_at": "2026-10-26T17:03:38.162299+00:00"
+     },
+     {
+      "from": "2027-01-13T00:00:00Z",
+      "to": "2027-01-12T19:30:00Z",
+      "seen_at": "2026-11-05T21:13:49.781151+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 287 Bundesliga matches (2025-26): Brier 0.571 against 0.649 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Mainz win",
+      "p": 0.4337,
+      "fair_odds": "≈5/4"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Mainz win",
+       "p": 0.4337,
+       "fair_odds": "≈5/4"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2356,
+       "fair_odds": "≈100/30"
+      },
+      {
+       "key": "A",
+       "label": "Hoffenheim win",
+       "p": 0.3308,
+       "fair_odds": "≈2/1"
+      }
+     ],
+     "method": "Bundesliga Dixon-Coles fitted on Bundesliga results only",
+     "training_matches": 1044,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-24",
+        "opponent": "Werder Bremen",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-07",
+        "opponent": "Bayern Munich",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Union Berlin",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-13",
+        "opponent": "Freiburg",
+        "gf": 1,
+        "ga": 4,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-19",
+        "opponent": "FC Koln",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-18",
+        "opponent": "M'gladbach",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-31",
+        "opponent": "Werder Bremen",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Eintracht Frankfurt",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Freiburg",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-20",
+        "opponent": "Union Berlin",
+        "gf": 5,
+        "ga": 1,
+        "res": "W"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 59,
+      "away": 58
+     },
+     "league_p": [
+      0.4301,
+      0.249,
+      0.3209
+     ],
+     "pooled_matches": {
+      "home": 38,
+      "away": 38
+     }
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.230 against 0.232 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.6415,
+      "fair_odds": "≈4/7",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8411,
+        "fair_odds": "≈1/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1589,
+        "fair_odds": "≈11/2"
+       },
+       "model_p": 0.8637,
+       "league_p": 0.8314
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6415,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3585,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": 0.6678,
+       "league_p": 0.6303
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.4388,
+        "fair_odds": "≈5/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.5612,
+        "fair_odds": "≈4/5"
+       },
+       "model_p": 0.4503,
+       "league_p": 0.4339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 3.23,
+      "expected_goals": [
+       1.84,
+       1.6
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.8 goals for Mainz and 1.6 for Hoffenheim.",
+      "Bundesliga matches average 3.23 goals; 63% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Bundesliga rate for each line"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.239 against 0.237 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.6263,
+      "fair_odds": "≈8/13"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.6263,
+       "fair_odds": "≈8/13"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.3737,
+       "fair_odds": "≈13/8"
+      }
+     ],
+     "model_p": 0.6772,
+     "league_p": 0.6044,
+     "explanation": [
+      "Both teams scored in 60% of Bundesliga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Bundesliga rate"
+    },
+    "corners": {
+     "market": "corners",
+     "name": "Total corners",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.250 against 0.250 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 9.5",
+      "p": 0.526,
+      "fair_odds": "≈10/11",
+      "line": 9.5
+     },
+     "lines": [
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6377,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3623,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": 0.6672,
+       "league_p": 0.6251
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.526,
+        "fair_odds": "≈10/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.474,
+        "fair_odds": "≈11/10"
+       },
+       "model_p": 0.5421,
+       "league_p": 0.5191
+      },
+      {
+       "line": 10.5,
+       "over": {
+        "key": "over",
+        "label": "Over 10.5",
+        "p": 0.4041,
+        "fair_odds": "≈6/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 10.5",
+        "p": 0.5959,
+        "fair_odds": "≈4/6"
+       },
+       "model_p": 0.417,
+       "league_p": 0.3986
+      }
+     ],
+     "inputs": {
+      "venue_expected": 10.0,
+      "league_mean": 9.82,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.0 (last 10 Mainz home games, last 10 Hoffenheim away games).",
+      "Bundesliga average: 9.8 per match; 52% go over 9.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate",
+     "frozen_reference": {
+      "model_version": "v0.9-frozen-poisson",
+      "over_9_5": 0.5421,
+      "note": "Frozen v0.9 raw output. Backtest: over-confident and worse than the league average, so it is shown for reference, not used."
+     }
+    },
+    "cards": {
+     "market": "cards",
+     "name": "Total cards (yellow)",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.250 against 0.251 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 3.5",
+      "p": 0.5384,
+      "fair_odds": "≈5/6",
+      "line": 3.5
+     },
+     "lines": [
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.7273,
+        "fair_odds": "≈4/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.2727,
+        "fair_odds": "≈11/4"
+       },
+       "model_p": 0.7229,
+       "league_p": 0.7291
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.5384,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.4616,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.5162,
+       "league_p": 0.5479
+      },
+      {
+       "line": 4.5,
+       "over": {
+        "key": "over",
+        "label": "Over 4.5",
+        "p": 0.3447,
+        "fair_odds": "≈15/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 4.5",
+        "p": 0.6553,
+        "fair_odds": "≈8/15"
+       },
+       "model_p": 0.3225,
+       "league_p": 0.3543
+      }
+     ],
+     "inputs": {
+      "venue_expected": 3.75,
+      "league_mean": 3.91,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 3.8 (last 10 Mainz home games, last 10 Hoffenheim away games).",
+      "Bundesliga average: 3.9 per match; 55% go over 3.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate"
+    },
+    "shots": {
+     "market": "shots",
+     "name": "Shots on target",
+     "model_version": "blend30-league-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Bundesliga backtest (306 matches, 2025-26): Brier 0.242 against 0.244 for the league average. No proven edge: read this as the league rate nudged by recent venue averages."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 8.5",
+      "p": 0.6321,
+      "fair_odds": "≈4/7",
+      "line": 8.5
+     },
+     "lines": [
+      {
+       "line": 7.5,
+       "over": {
+        "key": "over",
+        "label": "Over 7.5",
+        "p": 0.7467,
+        "fair_odds": "≈1/3"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 7.5",
+        "p": 0.2533,
+        "fair_odds": "≈3/1"
+       },
+       "model_p": 0.7973,
+       "league_p": 0.725
+      },
+      {
+       "line": 8.5,
+       "over": {
+        "key": "over",
+        "label": "Over 8.5",
+        "p": 0.6321,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 8.5",
+        "p": 0.3679,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": 0.6892,
+       "league_p": 0.6076
+      },
+      {
+       "line": 9.5,
+       "over": {
+        "key": "over",
+        "label": "Over 9.5",
+        "p": 0.5132,
+        "fair_odds": "≈10/11"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 9.5",
+        "p": 0.4868,
+        "fair_odds": "≈11/10"
+       },
+       "model_p": 0.5668,
+       "league_p": 0.4902
+      }
+     ],
+     "inputs": {
+      "venue_expected": 10.2,
+      "league_mean": 9.64,
+      "home_games": 10,
+      "away_games": 10
+     },
+     "explanation": [
+      "Recent venue form points to about 10.2 (last 10 Mainz home games, last 10 Hoffenheim away games).",
+      "Bundesliga average: 9.6 per match; 61% go over 8.5."
+     ],
+     "method": "30% venue-average Poisson + 70% Bundesliga rate"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "goals",
+     "key": "over",
+     "line": 2.5,
+     "label": "Over 2.5",
+     "p": 0.6415,
+     "credible_p": 0.6408,
+     "n": 306,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 306 Bundesliga backtest matches",
+     "lower_bound": 0.5957
     },
     "best_value": {
      "decision": "no_bet",
