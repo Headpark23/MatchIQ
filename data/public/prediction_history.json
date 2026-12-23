@@ -2899852,6 +2899852,145 @@
     "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
    },
    "sha256": "66d82901a410e17279ab77b7d385beb00d757bf424b2596e2eb1db31a6a3675a"
+  },
+  {
+   "record_id": "PUB-BL1-2627-elversberg-v-eintracht-frankfurt#r1",
+   "match_id": "BL1-2627-elversberg-v-eintracht-frankfurt",
+   "revision": 1,
+   "fixture": {
+    "competition": "BL1",
+    "season": "2627",
+    "home": "Elversberg",
+    "away": "Eintracht Frankfurt",
+    "kickoff_utc": "2027-01-13T17:30:00Z"
+   },
+   "published_at": "2026-12-23T19:17:53.298734+00:00",
+   "inputs_fingerprint": "072a6c75b1f6838d",
+   "markets": {
+    "result": {
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate"
+     },
+     "pick": {
+      "key": "H",
+      "label": "Elversberg win",
+      "p": 0.5012,
+      "fair_odds": "≈Evens"
+     },
+     "tier": "L1",
+     "selections": [
+      {
+       "key": "H",
+       "label": "Elversberg win",
+       "p": 0.5012,
+       "fair_odds": "≈Evens"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.1988,
+       "fair_odds": "≈4/1"
+      },
+      {
+       "key": "A",
+       "label": "Eintracht Frankfurt win",
+       "p": 0.3,
+       "fair_odds": "≈9/4"
+      }
+     ]
+    },
+    "goals": {
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak"
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.6851,
+      "fair_odds": "≈4/9",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": 0.863,
+       "over_fair_odds": "≈1/6",
+       "under_fair_odds": "≈13/2"
+      },
+      {
+       "line": 2.5,
+       "over": 0.6851,
+       "over_fair_odds": "≈4/9",
+       "under_fair_odds": "≈9/4"
+      },
+      {
+       "line": 3.5,
+       "over": 0.4951,
+       "over_fair_odds": "≈Evens",
+       "under_fair_odds": "≈Evens"
+      }
+     ]
+    },
+    "btts": {
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none"
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.6584,
+      "fair_odds": "≈8/15"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.6584,
+       "fair_odds": "≈8/15"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.3416,
+       "fair_odds": "≈15/8"
+      }
+     ]
+    }
+   },
+   "sources": [
+    "football-data.org",
+    "openligadb",
+    "openfootball"
+   ],
+   "origin": "public-derived",
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "goals",
+     "key": "over",
+     "line": 2.5,
+     "label": "Over 2.5",
+     "p": 0.6851,
+     "credible_p": 0.6817,
+     "n": 306,
+     "status": "provisional",
+     "strength": "weak",
+     "basis": "league-anchored blend, 306 Bundesliga backtest matches",
+     "lower_bound": 0.6379
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   },
+   "sha256": "856cabc8d2ebea461f39d8801e3fcaab734d21aa0dd8de6f18b966a21d6da3fc"
   }
  ]
 }
