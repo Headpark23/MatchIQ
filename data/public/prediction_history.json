@@ -2901371,6 +2901371,143 @@
     "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
    },
    "sha256": "fbc118abb63777f94160ae239797e5808963c263a5f6e2054212f26b2b5380c0"
+  },
+  {
+   "record_id": "PUB-P1-2627-sc-braga-v-moreirense#r1",
+   "match_id": "P1-2627-sc-braga-v-moreirense",
+   "revision": 1,
+   "fixture": {
+    "competition": "P1",
+    "season": "2627",
+    "home": "SC Braga",
+    "away": "Moreirense",
+    "kickoff_utc": "2027-01-16T00:00:00Z"
+   },
+   "published_at": "2026-12-26T02:38:16.326650+00:00",
+   "inputs_fingerprint": "072a6c75b1f6838d",
+   "markets": {
+    "result": {
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate"
+     },
+     "pick": {
+      "key": "H",
+      "label": "SC Braga win",
+      "p": 0.6477,
+      "fair_odds": "≈8/15"
+     },
+     "tier": "L1",
+     "selections": [
+      {
+       "key": "H",
+       "label": "SC Braga win",
+       "p": 0.6477,
+       "fair_odds": "≈8/15"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.1833,
+       "fair_odds": "≈9/2"
+      },
+      {
+       "key": "A",
+       "label": "Moreirense win",
+       "p": 0.169,
+       "fair_odds": "≈5/1"
+      }
+     ]
+    },
+    "goals": {
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak"
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5444,
+      "fair_odds": "≈5/6",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": 0.7641,
+       "over_fair_odds": "≈3/10",
+       "under_fair_odds": "≈100/30"
+      },
+      {
+       "line": 2.5,
+       "over": 0.5444,
+       "over_fair_odds": "≈5/6",
+       "under_fair_odds": "≈6/5"
+      },
+      {
+       "line": 3.5,
+       "over": 0.3188,
+       "over_fair_odds": "≈9/4",
+       "under_fair_odds": "≈4/9"
+      }
+     ]
+    },
+    "btts": {
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak"
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5092,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5092,
+       "fair_odds": "≈Evens"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4908,
+       "fair_odds": "≈Evens"
+      }
+     ]
+    }
+   },
+   "sources": [
+    "football-data.org",
+    "openfootball"
+   ],
+   "origin": "public-derived",
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "SC Braga win",
+     "p": 0.6477,
+     "credible_p": 0.6332,
+     "n": 280,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Primeira Liga model, 280 backtest matches (2025-26)",
+     "lower_bound": 0.5858
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   },
+   "sha256": "59023893773a571def5751a3ad4142eb9db8ca3ae9cb7e8cf8b169d17d85b3f9"
   }
  ]
 }

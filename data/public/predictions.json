@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:37:19.504376+00:00",
+ "generated_at": "2026-12-26T02:38:16.326650+00:00",
  "horizon_days": 21,
  "model_version": "dc-public-v1",
  "predictions": {
@@ -54792,6 +54792,304 @@
      "strength": "moderate",
      "basis": "Primeira Liga model, 280 backtest matches (2025-26)",
      "lower_bound": 0.5947
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "P1-2627-sc-braga-v-moreirense": {
+   "match_id": "P1-2627-sc-braga-v-moreirense",
+   "record_id": "PUB-P1-2627-sc-braga-v-moreirense#r1",
+   "published_at": "2026-12-26T02:38:16.326650+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "P1",
+    "season": "2627",
+    "home": "SC Braga",
+    "away": "Moreirense",
+    "kickoff_utc": "2027-01-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": [
+     {
+      "from": "2027-01-17T15:00:00Z",
+      "to": "2027-01-17T00:00:00Z",
+      "seen_at": "2026-11-08T06:40:44.055440+00:00"
+     },
+     {
+      "from": "2027-01-17T00:00:00Z",
+      "to": "2027-01-16T00:00:00Z",
+      "seen_at": "2026-11-28T08:25:02.270549+00:00"
+     }
+    ]
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 280 Primeira Liga matches (2025-26): Brier 0.532 against 0.643 for the league average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "SC Braga win",
+      "p": 0.6477,
+      "fair_odds": "≈8/15"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "SC Braga win",
+       "p": 0.6477,
+       "fair_odds": "≈8/15"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.1833,
+       "fair_odds": "≈9/2"
+      },
+      {
+       "key": "A",
+       "label": "Moreirense win",
+       "p": 0.169,
+       "fair_odds": "≈5/1"
+      }
+     ],
+     "method": "Primeira Liga Dixon-Coles fitted on Primeira Liga results only",
+     "training_matches": 1033,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-09",
+        "opponent": "Sporting CP",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-19",
+        "opponent": "Gil Vicente",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-01",
+        "opponent": "Famalicao",
+        "gf": 3,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Arouca",
+        "gf": 3,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-22",
+        "opponent": "Academico Viseu",
+        "gf": 3,
+        "ga": 2,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-09-20",
+        "opponent": "Vitoria Guimaraes",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-25",
+        "opponent": "Estoril",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-07",
+        "opponent": "Sporting CP",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-07",
+        "opponent": "Alverca",
+        "gf": 2,
+        "ga": 4,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-20",
+        "opponent": "Nacional",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 58,
+      "away": 58
+     },
+     "league_p": [
+      0.4308,
+      0.2401,
+      0.3291
+     ],
+     "pooled_matches": {
+      "home": 38,
+      "away": 37
+     },
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.243 against 0.246 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5444,
+      "fair_odds": "≈5/6",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7641,
+        "fair_odds": "≈3/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2359,
+        "fair_odds": "≈100/30"
+       },
+       "model_p": 0.7739,
+       "league_p": 0.7599
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5444,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4556,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.5544,
+       "league_p": 0.5402
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3188,
+        "fair_odds": "≈9/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6812,
+        "fair_odds": "≈4/9"
+       },
+       "model_p": 0.3307,
+       "league_p": 0.3136
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.77,
+      "expected_goals": [
+       2.01,
+       0.89
+      ]
+     },
+     "explanation": [
+      "The score model expects about 2.0 goals for SC Braga and 0.9 for Moreirense.",
+      "Primeira Liga matches average 2.77 goals; 54% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% Primeira Liga rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "weak",
+      "summary": "Primeira Liga backtest (287 matches, 2025-26): Brier 0.249 against 0.250 for the league average. No proven edge: read this as the league rate nudged by the Dixon-Coles score model."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5092,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5092,
+       "fair_odds": "≈Evens"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4908,
+       "fair_odds": "≈Evens"
+      }
+     ],
+     "model_p": 0.498,
+     "league_p": 0.514,
+     "explanation": [
+      "Both teams scored in 51% of Primeira Liga matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% Primeira Liga rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "SC Braga win",
+     "p": 0.6477,
+     "credible_p": 0.6332,
+     "n": 280,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Primeira Liga model, 280 backtest matches (2025-26)",
+     "lower_bound": 0.5858
     },
     "best_value": {
      "decision": "no_bet",
