@@ -1,12 +1,12 @@
 {
- "attempted_at": "2026-12-28T07:22:11.351570+00:00",
+ "attempted_at": "2026-12-28T19:25:35.847595+00:00",
  "season": "2627",
  "sources": {
   "football-data.org": {
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 380,
-   "results": 167,
+   "results": 170,
    "note": null
   },
   "openligadb": {
@@ -125,7 +125,7 @@
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 306,
-   "results": 134,
+   "results": 135,
    "note": null
   },
   "SC0:openfootball": {
@@ -182,7 +182,7 @@
    "label": "openfootball/football.json (CC0 public domain)",
    "matches": 0,
    "results": 0,
-   "note": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.4.json: HTTP Error 404: Not Found"
+   "note": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.4.json: HTTP Error 503: Backend.max_conn reached"
   },
   "SC1:openfootball": {
    "ok": false,
@@ -247,10 +247,10 @@
   "the-odds-api": {
    "ok": true,
    "label": "The Odds API (free plan, UK bookmakers; Match Result and Total Goals only)",
-   "matches": 79,
+   "matches": 78,
    "notes": {
-    "PL": "skipped: polled 57.7 h ago (minimum 72 h)",
-    "ELC": "skipped: polled 57.7 h ago (minimum 72 h)",
+    "PL": "skipped: polled 69.8 h ago (minimum 72 h)",
+    "ELC": "skipped: polled 69.8 h ago (minimum 72 h)",
     "CL": "skipped: no Champions League match in the next 96 h",
     "EL": "skipped: no Europa League match in the next 96 h",
     "ECL": "skipped: no Conference League match in the next 96 h",
@@ -261,7 +261,7 @@
     "E2": "skipped: no League One match in the next 96 h",
     "E3": "skipped: no League Two match in the next 96 h",
     "N1": "skipped: no Eredivisie match in the next 96 h",
-    "P1": "ok: 6 of 9 events matched, 2 credits",
+    "P1": "skipped: polled 12.1 h ago (minimum 36 h)",
     "B1": "skipped: no Belgian Pro League match in the next 96 h",
     "NLA": "skipped: no Nations League A match in the next 96 h"
    },
@@ -274,7 +274,7 @@
  ],
  "errors": [],
  "ok": true,
- "last_success": "2026-12-28T07:22:11.351570+00:00",
+ "last_success": "2026-12-28T19:25:35.847595+00:00",
  "fixtures": 3574,
  "upcoming_predicted": 189,
  "published_revisions": 0,
@@ -292,8 +292,8 @@
  "attribution": "Fixtures and results: football-data.org, OpenLigaDB contributors (ODbL 1.0), openfootball (CC0, including openfootball/champions-league for European club history), martj42/international_results (CC0). Bookmaker prices: The Odds API. Research-only statistics (private): football-data.co.uk.",
  "public": {
   "model_version": "dc-public-v1",
-  "predictions": 232,
-  "records": 20526,
+  "predictions": 231,
+  "records": 20757,
   "validated": true
  }
 }
