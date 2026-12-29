@@ -74218,6 +74218,63 @@
    ],
    "origin": "shadow",
    "sha256": "d790d02724773b214305ed879a01defe998c9f311e1a3affae84b73a45de58dc"
+  },
+  {
+   "record_id": "PL-2627-brentford-v-brighton#r1",
+   "match_id": "PL-2627-brentford-v-brighton",
+   "revision": 1,
+   "fixture": {
+    "competition": "PL",
+    "season": "2627",
+    "home": "Brentford",
+    "away": "Brighton",
+    "kickoff_utc": "2027-01-18T20:00:00Z"
+   },
+   "published_at": "2026-12-29T03:13:07.823118+00:00",
+   "inputs_fingerprint": "60f8e7665c9b0061",
+   "markets": {
+    "result": {
+     "model_version": "dc-decay-epl-v1-shadow",
+     "evidence": {
+      "status": "shadow",
+      "strength": "none"
+     },
+     "pick": {
+      "key": "A",
+      "label": "Brighton win",
+      "p": 0.3605,
+      "fair_odds": "≈7/4"
+     },
+     "tier": "shadow",
+     "selections": [
+      {
+       "key": "H",
+       "label": "Brentford win",
+       "p": 0.3574,
+       "fair_odds": "≈7/4"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2821,
+       "fair_odds": "≈5/2"
+      },
+      {
+       "key": "A",
+       "label": "Brighton win",
+       "p": 0.3605,
+       "fair_odds": "≈7/4"
+      }
+     ]
+    }
+   },
+   "sources": [
+    "football-data.org",
+    "openligadb",
+    "openfootball"
+   ],
+   "origin": "shadow",
+   "sha256": "a3307246c1ad96ab96101134d7ca983977ce49c64fdd1849cb9f5b7aa669b234"
   }
  ]
 }
