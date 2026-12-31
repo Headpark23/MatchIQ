@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:51:12.868106+00:00",
+ "generated_at": "2026-12-31T18:08:04.783670+00:00",
  "horizon_days": 21,
  "model_version": "dc-public-v1",
  "predictions": {
@@ -64213,7 +64213,7 @@
         "p": 0.3915,
         "fair_odds": "≈6/4"
        },
-       "model_p": 0.7336,
+       "model_p": 0.7335,
        "league_p": 0.5549
       },
       {
@@ -64645,7 +64645,7 @@
       {
        "key": "A",
        "label": "Paris SG win",
-       "p": 0.3147,
+       "p": 0.3148,
        "fair_odds": "≈9/4"
       }
      ],
@@ -66596,6 +66596,2528 @@
      "strength": "weak",
      "basis": "league-anchored blend, 189 Champions League backtest matches",
      "lower_bound": 0.5513
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "EL-2627-ararat-armenia-v-celje": {
+   "match_id": "EL-2627-ararat-armenia-v-celje",
+   "record_id": "PUB-EL-2627-ararat-armenia-v-celje#r1",
+   "published_at": "2026-12-31T18:08:04.783670+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "EL",
+    "season": "2627",
+    "home": "Ararat-Armenia",
+    "away": "Celje",
+    "kickoff_utc": "2027-01-21T17:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 172 Europa League main-draw matches (2024-25): Brier 0.608 against 0.631 for the European average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Celje win",
+      "p": 0.5262,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Ararat-Armenia win",
+       "p": 0.293,
+       "fair_odds": "≈5/2"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.1808,
+       "fair_odds": "≈9/2"
+      },
+      {
+       "key": "A",
+       "label": "Celje win",
+       "p": 0.5262,
+       "fair_odds": "≈10/11"
+      }
+     ],
+     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 60% model, 40% European average, because one club has only 6 recent matches",
+     "training_matches": 3103,
+     "form": {
+      "home": [
+       {
+        "date": "2025-07-24",
+        "opponent": "Universitatea Cluj",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2025-08-14",
+        "opponent": "Sparta Prague",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-16",
+        "opponent": "Sparta Prague",
+        "gf": 1,
+        "ga": 4,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-22",
+        "opponent": "AZ Alkmaar",
+        "gf": 0,
+        "ga": 4,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "NEC Nijmegen",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2025-08-07",
+        "opponent": "Lugano",
+        "gf": 5,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2025-08-28",
+        "opponent": "Banik Ostrava",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-09-16",
+        "opponent": "Leverkusen",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Sk Puntigamer Sturm Graz",
+        "gf": 3,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-26",
+        "opponent": "Ferencvaros",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 7,
+      "away": 17
+     },
+     "league_p": [
+      0.4811,
+      0.2072,
+      0.3116
+     ],
+     "pooled_matches": {
+      "home": 6,
+      "away": 6
+     },
+     "model_weight": 0.6,
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.253 against 0.247 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.6168,
+      "fair_odds": "≈8/13",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8123,
+        "fair_odds": "≈2/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1877,
+        "fair_odds": "≈9/2"
+       },
+       "model_p": 0.9058,
+       "league_p": 0.7722
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6168,
+        "fair_odds": "≈8/13"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3832,
+        "fair_odds": "≈13/8"
+       },
+       "model_p": 0.7613,
+       "league_p": 0.5549
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.407,
+        "fair_odds": "≈6/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.593,
+        "fair_odds": "≈4/6"
+       },
+       "model_p": 0.5657,
+       "league_p": 0.339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.93,
+      "expected_goals": [
+       1.31,
+       2.69
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.3 goals for Ararat-Armenia and 2.7 for Celje.",
+      "European matches average 2.93 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% European rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.251 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.564,
+      "fair_odds": "≈4/5"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.564,
+       "fair_odds": "≈4/5"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.436,
+       "fair_odds": "≈5/4"
+      }
+     ],
+     "model_p": 0.6776,
+     "league_p": 0.5153,
+     "explanation": [
+      "Both teams scored in 52% of European matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% European rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "A",
+     "label": "Celje win",
+     "p": 0.5262,
+     "credible_p": 0.5038,
+     "n": 172,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Europa League model, 172 backtest matches (2024-25)",
+     "lower_bound": 0.4411
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "EL-2627-besiktas-v-union-saint-gilloise": {
+   "match_id": "EL-2627-besiktas-v-union-saint-gilloise",
+   "record_id": "PUB-EL-2627-besiktas-v-union-saint-gilloise#r1",
+   "published_at": "2026-12-31T18:08:04.783670+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "EL",
+    "season": "2627",
+    "home": "Besiktas",
+    "away": "Union Saint-Gilloise",
+    "kickoff_utc": "2027-01-21T17:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 172 Europa League main-draw matches (2024-25): Brier 0.608 against 0.631 for the European average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Besiktas win",
+      "p": 0.4063,
+      "fair_odds": "≈6/4"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Besiktas win",
+       "p": 0.4063,
+       "fair_odds": "≈6/4"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.207,
+       "fair_odds": "≈4/1"
+      },
+      {
+       "key": "A",
+       "label": "Union Saint-Gilloise win",
+       "p": 0.3867,
+       "fair_odds": "≈13/8"
+      }
+     ],
+     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 60% model, 40% European average, because one club has only 6 recent matches",
+     "training_matches": 3103,
+     "form": {
+      "home": [
+       {
+        "date": "2025-08-14",
+        "opponent": "St Patricks Athletic",
+        "gf": 3,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2025-08-28",
+        "opponent": "Lausanne Sport",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-17",
+        "opponent": "Marseille",
+        "gf": 4,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-22",
+        "opponent": "Crystal Palace",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-26",
+        "opponent": "Hapoel Beer Sheva",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2025-11-25",
+        "opponent": "Galatasaray",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-01-21",
+        "opponent": "Bayern Munich",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-17",
+        "opponent": "Viktoria Plzen",
+        "gf": 3,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Celta Vigo",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Lyon",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 17,
+      "away": 23
+     },
+     "league_p": [
+      0.4811,
+      0.2072,
+      0.3116
+     ],
+     "pooled_matches": {
+      "home": 6,
+      "away": 9
+     },
+     "model_weight": 0.6,
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.253 against 0.247 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.6067,
+      "fair_odds": "≈4/6",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8069,
+        "fair_odds": "≈1/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1931,
+        "fair_odds": "≈4/1"
+       },
+       "model_p": 0.8878,
+       "league_p": 0.7722
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6067,
+        "fair_odds": "≈4/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3933,
+        "fair_odds": "≈6/4"
+       },
+       "model_p": 0.7275,
+       "league_p": 0.5549
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3939,
+        "fair_odds": "≈6/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6061,
+        "fair_odds": "≈4/6"
+       },
+       "model_p": 0.5219,
+       "league_p": 0.339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.93,
+      "expected_goals": [
+       1.79,
+       1.99
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.8 goals for Besiktas and 2.0 for Union Saint-Gilloise.",
+      "European matches average 2.93 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% European rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.251 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5755,
+      "fair_odds": "≈8/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5755,
+       "fair_odds": "≈8/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4245,
+       "fair_odds": "≈11/8"
+      }
+     ],
+     "model_p": 0.716,
+     "league_p": 0.5153,
+     "explanation": [
+      "Both teams scored in 52% of European matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% European rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "Besiktas win",
+     "p": 0.4063,
+     "credible_p": 0.4141,
+     "n": 172,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Europa League model, 172 backtest matches (2024-25)",
+     "lower_bound": 0.3523
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "EL-2627-ferencvaros-v-juventus": {
+   "match_id": "EL-2627-ferencvaros-v-juventus",
+   "record_id": "PUB-EL-2627-ferencvaros-v-juventus#r1",
+   "published_at": "2026-12-31T18:08:04.783670+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "EL",
+    "season": "2627",
+    "home": "Ferencvaros",
+    "away": "Juventus",
+    "kickoff_utc": "2027-01-21T17:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 172 Europa League main-draw matches (2024-25): Brier 0.608 against 0.631 for the European average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Juventus win",
+      "p": 0.4489,
+      "fair_odds": "≈5/4"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Ferencvaros win",
+       "p": 0.3346,
+       "fair_odds": "≈2/1"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2164,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "A",
+       "label": "Juventus win",
+       "p": 0.4489,
+       "fair_odds": "≈5/4"
+      }
+     ],
+     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 60% model, 40% European average, because one club has only 6 recent matches",
+     "training_matches": 3103,
+     "form": {
+      "home": [
+       {
+        "date": "2025-08-12",
+        "opponent": "Pfc Ludogorets Razgrad",
+        "gf": 3,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2025-08-19",
+        "opponent": "Qarabag",
+        "gf": 1,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-15",
+        "opponent": "Viktoria Plzen",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-22",
+        "opponent": "Torreense",
+        "gf": 4,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-26",
+        "opponent": "Celje",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-01-28",
+        "opponent": "Monaco",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-02-17",
+        "opponent": "Galatasaray",
+        "gf": 2,
+        "ga": 5,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-15",
+        "opponent": "Celta Vigo",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "AZ Alkmaar",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Hapoel Beer Sheva",
+        "gf": 5,
+        "ga": 1,
+        "res": "W"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 25,
+      "away": 24
+     },
+     "league_p": [
+      0.4811,
+      0.2072,
+      0.3116
+     ],
+     "pooled_matches": {
+      "home": 6,
+      "away": 11
+     },
+     "model_weight": 0.6,
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.253 against 0.247 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.557,
+      "fair_odds": "≈4/5",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7766,
+        "fair_odds": "≈2/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2234,
+        "fair_odds": "≈7/2"
+       },
+       "model_p": 0.787,
+       "league_p": 0.7722
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.557,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.443,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.5618,
+       "league_p": 0.5549
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3387,
+        "fair_odds": "≈2/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6613,
+        "fair_odds": "≈1/2"
+       },
+       "model_p": 0.338,
+       "league_p": 0.339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.93,
+      "expected_goals": [
+       1.12,
+       1.82
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.1 goals for Ferencvaros and 1.8 for Juventus.",
+      "European matches average 2.93 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% European rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.251 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5287,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5287,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4713,
+       "fair_odds": "≈11/10"
+      }
+     ],
+     "model_p": 0.5599,
+     "league_p": 0.5153,
+     "explanation": [
+      "Both teams scored in 52% of European matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% European rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "A",
+     "label": "Juventus win",
+     "p": 0.4489,
+     "credible_p": 0.4346,
+     "n": 172,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Europa League model, 172 backtest matches (2024-25)",
+     "lower_bound": 0.3724
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "EL-2627-jagiellonia-v-lyon": {
+   "match_id": "EL-2627-jagiellonia-v-lyon",
+   "record_id": "PUB-EL-2627-jagiellonia-v-lyon#r1",
+   "published_at": "2026-12-31T18:08:04.783670+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "EL",
+    "season": "2627",
+    "home": "Jagiellonia",
+    "away": "Lyon",
+    "kickoff_utc": "2027-01-21T17:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 172 Europa League main-draw matches (2024-25): Brier 0.608 against 0.631 for the European average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Lyon win",
+      "p": 0.4484,
+      "fair_odds": "≈5/4"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Jagiellonia win",
+       "p": 0.3296,
+       "fair_odds": "≈2/1"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.222,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "A",
+       "label": "Lyon win",
+       "p": 0.4484,
+       "fair_odds": "≈5/4"
+      }
+     ],
+     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 60% model, 40% European average, because one club has only 6 recent matches",
+     "training_matches": 3103,
+     "form": {
+      "home": [
+       {
+        "date": "2025-08-14",
+        "opponent": "Silkeborg If",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2025-08-21",
+        "opponent": "Dinamo City",
+        "gf": 3,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-15",
+        "opponent": "Ararat-Armenia",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-22",
+        "opponent": "Anderlecht",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Crystal Palace",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       }
+      ],
+      "away": [
+       {
+        "date": "2025-03-06",
+        "opponent": "Fcsb",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2025-04-17",
+        "opponent": "Man United",
+        "gf": 2,
+        "ga": 2,
+        "res": "D"
+       },
+       {
+        "date": "2026-09-16",
+        "opponent": "Anderlecht",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-22",
+        "opponent": "Hoffenheim",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Real Sociedad",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 15,
+      "away": 14
+     },
+     "league_p": [
+      0.4811,
+      0.2072,
+      0.3116
+     ],
+     "pooled_matches": {
+      "home": 6,
+      "away": 6
+     },
+     "model_weight": 0.6,
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.253 against 0.247 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5417,
+      "fair_odds": "≈5/6",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7657,
+        "fair_odds": "≈3/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2343,
+        "fair_odds": "≈100/30"
+       },
+       "model_p": 0.7507,
+       "league_p": 0.7722
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5417,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4583,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.5109,
+       "league_p": 0.5549
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3243,
+        "fair_odds": "≈2/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6757,
+        "fair_odds": "≈1/2"
+       },
+       "model_p": 0.29,
+       "league_p": 0.339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.93,
+      "expected_goals": [
+       1.01,
+       1.7
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.0 goals for Jagiellonia and 1.7 for Lyon.",
+      "European matches average 2.93 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% European rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.251 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5159,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5159,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4841,
+       "fair_odds": "≈11/10"
+      }
+     ],
+     "model_p": 0.5173,
+     "league_p": 0.5153,
+     "explanation": [
+      "Both teams scored in 52% of European matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% European rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "A",
+     "label": "Lyon win",
+     "p": 0.4484,
+     "credible_p": 0.4342,
+     "n": 172,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Europa League model, 172 backtest matches (2024-25)",
+     "lower_bound": 0.372
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "EL-2627-lillestrom-v-bournemouth": {
+   "match_id": "EL-2627-lillestrom-v-bournemouth",
+   "record_id": "PUB-EL-2627-lillestrom-v-bournemouth#r1",
+   "published_at": "2026-12-31T18:08:04.783670+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "EL",
+    "season": "2627",
+    "home": "Lillestrom",
+    "away": "Bournemouth",
+    "kickoff_utc": "2027-01-21T17:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 172 Europa League main-draw matches (2024-25): Brier 0.608 against 0.631 for the European average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Bournemouth win",
+      "p": 0.6644,
+      "fair_odds": "≈1/2"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Lillestrom win",
+       "p": 0.212,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.1236,
+       "fair_odds": "≈7/1"
+      },
+      {
+       "key": "A",
+       "label": "Bournemouth win",
+       "p": 0.6644,
+       "fair_odds": "≈1/2"
+      }
+     ],
+     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 60% model, 40% European average, because one club has only 6 recent matches",
+     "training_matches": 3103,
+     "form": {
+      "home": [
+       {
+        "date": "2026-09-17",
+        "opponent": "Torreense",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-22",
+        "opponent": "Real Sociedad",
+        "gf": 0,
+        "ga": 6,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Viktoria Plzen",
+        "gf": 0,
+        "ga": 1,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-09-17",
+        "opponent": "Real Sociedad",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Sparta Prague",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-26",
+        "opponent": "Celta Vigo",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 3,
+      "away": 3
+     },
+     "league_p": [
+      0.4811,
+      0.2072,
+      0.3116
+     ],
+     "pooled_matches": {
+      "home": 6,
+      "away": 6
+     },
+     "model_weight": 0.6,
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.253 against 0.247 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.6305,
+      "fair_odds": "≈4/7",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8192,
+        "fair_odds": "≈2/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1808,
+        "fair_odds": "≈9/2"
+       },
+       "model_p": 0.929,
+       "league_p": 0.7722
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6305,
+        "fair_odds": "≈4/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3695,
+        "fair_odds": "≈7/4"
+       },
+       "model_p": 0.8069,
+       "league_p": 0.5549
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.426,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.574,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.629,
+       "league_p": 0.339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.93,
+      "expected_goals": [
+       0.66,
+       3.68
+      ]
+     },
+     "explanation": [
+      "The score model expects about 0.7 goals for Lillestrom and 3.7 for Bournemouth.",
+      "European matches average 2.93 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% European rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.251 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5014,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5014,
+       "fair_odds": "≈Evens"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4986,
+       "fair_odds": "≈Evens"
+      }
+     ],
+     "model_p": 0.4689,
+     "league_p": 0.5153,
+     "explanation": [
+      "Both teams scored in 52% of European matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% European rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "A",
+     "label": "Bournemouth win",
+     "p": 0.6644,
+     "credible_p": 0.6276,
+     "n": 172,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Europa League model, 172 backtest matches (2024-25)",
+     "lower_bound": 0.567
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "EL-2627-nec-nijmegen-v-benfica": {
+   "match_id": "EL-2627-nec-nijmegen-v-benfica",
+   "record_id": "PUB-EL-2627-nec-nijmegen-v-benfica#r1",
+   "published_at": "2026-12-31T18:08:04.783670+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "EL",
+    "season": "2627",
+    "home": "NEC Nijmegen",
+    "away": "Benfica",
+    "kickoff_utc": "2027-01-21T17:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 172 Europa League main-draw matches (2024-25): Brier 0.608 against 0.631 for the European average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "A",
+      "label": "Benfica win",
+      "p": 0.4888,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "NEC Nijmegen win",
+       "p": 0.3233,
+       "fair_odds": "≈2/1"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.1879,
+       "fair_odds": "≈9/2"
+      },
+      {
+       "key": "A",
+       "label": "Benfica win",
+       "p": 0.4888,
+       "fair_odds": "≈Evens"
+      }
+     ],
+     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 60% model, 40% European average, because one club has only 6 recent matches",
+     "training_matches": 3103,
+     "form": {
+      "home": [
+       {
+        "date": "2026-10-15",
+        "opponent": "Levski Sofia",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Omonia Nicosia",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-26",
+        "opponent": "Rennes",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-01-21",
+        "opponent": "Juventus",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-02-25",
+        "opponent": "Real Madrid",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-16",
+        "opponent": "AC Milan",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-22",
+        "opponent": "Omonia Nicosia",
+        "gf": 4,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-26",
+        "opponent": "Viktoria Plzen",
+        "gf": 0,
+        "ga": 4,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 3,
+      "away": 32
+     },
+     "league_p": [
+      0.4811,
+      0.2072,
+      0.3116
+     ],
+     "pooled_matches": {
+      "home": 6,
+      "away": 11
+     },
+     "model_weight": 0.6,
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.253 against 0.247 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.6242,
+      "fair_odds": "≈8/13",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.8159,
+        "fair_odds": "≈2/9"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.1841,
+        "fair_odds": "≈9/2"
+       },
+       "model_p": 0.918,
+       "league_p": 0.7722
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.6242,
+        "fair_odds": "≈8/13"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.3758,
+        "fair_odds": "≈13/8"
+       },
+       "model_p": 0.7859,
+       "league_p": 0.5549
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.4171,
+        "fair_odds": "≈11/8"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.5829,
+        "fair_odds": "≈8/11"
+       },
+       "model_p": 0.5992,
+       "league_p": 0.339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.93,
+      "expected_goals": [
+       1.55,
+       2.62
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.6 goals for NEC Nijmegen and 2.6 for Benfica.",
+      "European matches average 2.93 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% European rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.251 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5793,
+      "fair_odds": "≈8/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5793,
+       "fair_odds": "≈8/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4207,
+       "fair_odds": "≈11/8"
+      }
+     ],
+     "model_p": 0.7287,
+     "league_p": 0.5153,
+     "explanation": [
+      "Both teams scored in 52% of European matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% European rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "A",
+     "label": "Benfica win",
+     "p": 0.4888,
+     "credible_p": 0.4703,
+     "n": 172,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Europa League model, 172 backtest matches (2024-25)",
+     "lower_bound": 0.4077
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "EL-2627-olympiacos-v-hoffenheim": {
+   "match_id": "EL-2627-olympiacos-v-hoffenheim",
+   "record_id": "PUB-EL-2627-olympiacos-v-hoffenheim#r1",
+   "published_at": "2026-12-31T18:08:04.783670+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "EL",
+    "season": "2627",
+    "home": "Olympiacos",
+    "away": "Hoffenheim",
+    "kickoff_utc": "2027-01-21T17:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 172 Europa League main-draw matches (2024-25): Brier 0.608 against 0.631 for the European average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Olympiacos win",
+      "p": 0.442,
+      "fair_odds": "≈5/4"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Olympiacos win",
+       "p": 0.442,
+       "fair_odds": "≈5/4"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2327,
+       "fair_odds": "≈100/30"
+      },
+      {
+       "key": "A",
+       "label": "Hoffenheim win",
+       "p": 0.3253,
+       "fair_odds": "≈2/1"
+      }
+     ],
+     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 60% model, 40% European average, because one club has only 6 recent matches",
+     "training_matches": 3103,
+     "form": {
+      "home": [
+       {
+        "date": "2026-01-20",
+        "opponent": "Leverkusen",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-02-18",
+        "opponent": "Leverkusen",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-09-16",
+        "opponent": "Jagiellonia",
+        "gf": 2,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2026-10-22",
+        "opponent": "Sparta Prague",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-26",
+        "opponent": "AC Milan",
+        "gf": 2,
+        "ga": 4,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2024-11-28",
+        "opponent": "SC Braga",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2025-01-30",
+        "opponent": "Anderlecht",
+        "gf": 4,
+        "ga": 3,
+        "res": "W"
+       },
+       {
+        "date": "2026-09-17",
+        "opponent": "OFI Crete",
+        "gf": 0,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Crystal Palace",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Anderlecht",
+        "gf": 4,
+        "ga": 1,
+        "res": "W"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 27,
+      "away": 7
+     },
+     "league_p": [
+      0.4811,
+      0.2072,
+      0.3116
+     ],
+     "pooled_matches": {
+      "home": 12,
+      "away": 6
+     },
+     "model_weight": 0.6,
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.253 against 0.247 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5387,
+      "fair_odds": "≈5/6",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7634,
+        "fair_odds": "≈3/10"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2366,
+        "fair_odds": "≈100/30"
+       },
+       "model_p": 0.7429,
+       "league_p": 0.7722
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5387,
+        "fair_odds": "≈5/6"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4613,
+        "fair_odds": "≈6/5"
+       },
+       "model_p": 0.5008,
+       "league_p": 0.5549
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3216,
+        "fair_odds": "≈2/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6784,
+        "fair_odds": "≈1/2"
+       },
+       "model_p": 0.2809,
+       "league_p": 0.339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.93,
+      "expected_goals": [
+       1.43,
+       1.25
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.4 goals for Olympiacos and 1.2 for Hoffenheim.",
+      "European matches average 2.93 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% European rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.251 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5221,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5221,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4779,
+       "fair_odds": "≈11/10"
+      }
+     ],
+     "model_p": 0.538,
+     "league_p": 0.5153,
+     "explanation": [
+      "Both teams scored in 52% of European matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% European rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "Olympiacos win",
+     "p": 0.442,
+     "credible_p": 0.4461,
+     "n": 172,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Europa League model, 172 backtest matches (2024-25)",
+     "lower_bound": 0.3838
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "EL-2627-real-sociedad-v-viktoria-plzen": {
+   "match_id": "EL-2627-real-sociedad-v-viktoria-plzen",
+   "record_id": "PUB-EL-2627-real-sociedad-v-viktoria-plzen#r1",
+   "published_at": "2026-12-31T18:08:04.783670+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "EL",
+    "season": "2627",
+    "home": "Real Sociedad",
+    "away": "Viktoria Plzen",
+    "kickoff_utc": "2027-01-21T17:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 172 Europa League main-draw matches (2024-25): Brier 0.608 against 0.631 for the European average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Real Sociedad win",
+      "p": 0.5257,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Real Sociedad win",
+       "p": 0.5257,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2151,
+       "fair_odds": "≈7/2"
+      },
+      {
+       "key": "A",
+       "label": "Viktoria Plzen win",
+       "p": 0.2592,
+       "fair_odds": "≈11/4"
+      }
+     ],
+     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 60% model, 40% European average, because one club has only 6 recent matches",
+     "training_matches": 3103,
+     "form": {
+      "home": [
+       {
+        "date": "2025-02-20",
+        "opponent": "Midtjylland",
+        "gf": 5,
+        "ga": 2,
+        "res": "W"
+       },
+       {
+        "date": "2025-03-06",
+        "opponent": "Man United",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-09-17",
+        "opponent": "Bournemouth",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Lyon",
+        "gf": 1,
+        "ga": 1,
+        "res": "D"
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Torreense",
+        "gf": 3,
+        "ga": 2,
+        "res": "W"
+       }
+      ],
+      "away": [
+       {
+        "date": "2025-07-30",
+        "opponent": "Servette",
+        "gf": 3,
+        "ga": 1,
+        "res": "W"
+       },
+       {
+        "date": "2025-08-05",
+        "opponent": "Rangers",
+        "gf": 0,
+        "ga": 3,
+        "res": "L"
+       },
+       {
+        "date": "2026-10-15",
+        "opponent": "Ferencvaros",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Lillestrom",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Bournemouth",
+        "gf": 3,
+        "ga": 2,
+        "res": "W"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 21,
+      "away": 20
+     },
+     "league_p": [
+      0.4811,
+      0.2072,
+      0.3116
+     ],
+     "pooled_matches": {
+      "home": 6,
+      "away": 6
+     },
+     "model_weight": 0.6,
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.253 against 0.247 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5556,
+      "fair_odds": "≈4/5",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7756,
+        "fair_odds": "≈2/7"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2244,
+        "fair_odds": "≈7/2"
+       },
+       "model_p": 0.7837,
+       "league_p": 0.7722
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5556,
+        "fair_odds": "≈4/5"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4444,
+        "fair_odds": "≈5/4"
+       },
+       "model_p": 0.557,
+       "league_p": 0.5549
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.3373,
+        "fair_odds": "≈2/1"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.6627,
+        "fair_odds": "≈1/2"
+       },
+       "model_p": 0.3333,
+       "league_p": 0.339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.93,
+      "expected_goals": [
+       1.84,
+       1.08
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.8 goals for Real Sociedad and 1.1 for Viktoria Plzen.",
+      "European matches average 2.93 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% European rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.251 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5258,
+      "fair_odds": "≈10/11"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5258,
+       "fair_odds": "≈10/11"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4742,
+       "fair_odds": "≈11/10"
+      }
+     ],
+     "model_p": 0.5503,
+     "league_p": 0.5153,
+     "explanation": [
+      "Both teams scored in 52% of European matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% European rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "Real Sociedad win",
+     "p": 0.5257,
+     "credible_p": 0.5211,
+     "n": 172,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Europa League model, 172 backtest matches (2024-25)",
+     "lower_bound": 0.4584
+    },
+    "best_value": {
+     "decision": "no_bet",
+     "reason": "No bookmaker price is available to compare. Enter a price you have seen to test it for value."
+    },
+    "rule": "rank by lower 90% bound; value needs a real price, a validated model and +5% expected value"
+   }
+  },
+  "EL-2627-sk-puntigamer-sturm-graz-v-ofi-crete": {
+   "match_id": "EL-2627-sk-puntigamer-sturm-graz-v-ofi-crete",
+   "record_id": "PUB-EL-2627-sk-puntigamer-sturm-graz-v-ofi-crete#r1",
+   "published_at": "2026-12-31T18:08:04.783670+00:00",
+   "derivation": "public-derived",
+   "fixture": {
+    "competition": "EL",
+    "season": "2627",
+    "home": "Sk Puntigamer Sturm Graz",
+    "away": "OFI Crete",
+    "kickoff_utc": "2027-01-21T17:45:00Z",
+    "status": "SCHEDULED",
+    "kickoff_history": []
+   },
+   "promoted": [],
+   "markets": {
+    "result": {
+     "market": "result",
+     "name": "Match result",
+     "tier": "L1",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "moderate",
+      "summary": "Backtest on 172 Europa League main-draw matches (2024-25): Brier 0.608 against 0.631 for the European average. A single-season test with no forward record yet, so provisional."
+     },
+     "pick": {
+      "key": "H",
+      "label": "Sk Puntigamer Sturm Graz win",
+      "p": 0.4338,
+      "fair_odds": "≈5/4"
+     },
+     "selections": [
+      {
+       "key": "H",
+       "label": "Sk Puntigamer Sturm Graz win",
+       "p": 0.4338,
+       "fair_odds": "≈5/4"
+      },
+      {
+       "key": "D",
+       "label": "Draw",
+       "p": 0.2457,
+       "fair_odds": "≈3/1"
+      },
+      {
+       "key": "A",
+       "label": "OFI Crete win",
+       "p": 0.3205,
+       "fair_odds": "≈9/4"
+      }
+     ],
+     "method": "Dixon-Coles fitted on every Champions League, Europa League and Conference League match since 2021-22, qualifiers included; 60% model, 40% European average, because one club has only 6 recent matches",
+     "training_matches": 3103,
+     "form": {
+      "home": [
+       {
+        "date": "2026-09-16",
+        "opponent": "Rennes",
+        "gf": 0,
+        "ga": 0,
+        "res": "D"
+       },
+       {
+        "date": "2026-10-22",
+        "opponent": "Marseille",
+        "gf": 1,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Celje",
+        "gf": 2,
+        "ga": 3,
+        "res": "L"
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-10-15",
+        "opponent": "Rennes",
+        "gf": 1,
+        "ga": 2,
+        "res": "L"
+       },
+       {
+        "date": "2026-11-05",
+        "opponent": "Hapoel Beer Sheva",
+        "gf": 2,
+        "ga": 0,
+        "res": "W"
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Benfica",
+        "gf": 1,
+        "ga": 6,
+        "res": "L"
+       }
+      ]
+     },
+     "venue_games": {
+      "home": 3,
+      "away": 3
+     },
+     "league_p": [
+      0.4811,
+      0.2072,
+      0.3116
+     ],
+     "pooled_matches": {
+      "home": 6,
+      "away": 6
+     },
+     "model_weight": 0.6,
+     "derivation": "public-derived"
+    },
+    "goals": {
+     "market": "goals",
+     "name": "Total goals",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.253 against 0.247 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "over",
+      "label": "Over 2.5",
+      "p": 0.5119,
+      "fair_odds": "≈Evens",
+      "line": 2.5
+     },
+     "lines": [
+      {
+       "line": 1.5,
+       "over": {
+        "key": "over",
+        "label": "Over 1.5",
+        "p": 0.7418,
+        "fair_odds": "≈1/3"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 1.5",
+        "p": 0.2582,
+        "fair_odds": "≈3/1"
+       },
+       "model_p": 0.671,
+       "league_p": 0.7722
+      },
+      {
+       "line": 2.5,
+       "over": {
+        "key": "over",
+        "label": "Over 2.5",
+        "p": 0.5119,
+        "fair_odds": "≈Evens"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 2.5",
+        "p": 0.4881,
+        "fair_odds": "≈Evens"
+       },
+       "model_p": 0.4114,
+       "league_p": 0.5549
+      },
+      {
+       "line": 3.5,
+       "over": {
+        "key": "over",
+        "label": "Over 3.5",
+        "p": 0.2992,
+        "fair_odds": "≈9/4"
+       },
+       "under": {
+        "key": "under",
+        "label": "Under 3.5",
+        "p": 0.7008,
+        "fair_odds": "≈4/9"
+       },
+       "model_p": 0.2064,
+       "league_p": 0.339
+      }
+     ],
+     "inputs": {
+      "league_mean_goals": 2.93,
+      "expected_goals": [
+       1.24,
+       1.09
+      ]
+     },
+     "explanation": [
+      "The score model expects about 1.2 goals for Sk Puntigamer Sturm Graz and 1.1 for OFI Crete.",
+      "European matches average 2.93 goals; 55% go over 2.5."
+     ],
+     "method": "30% score-model probability + 70% European rate for each line",
+     "derivation": "public-derived"
+    },
+    "btts": {
+     "market": "btts",
+     "name": "Both teams to score",
+     "model_version": "dc-public-v1",
+     "evidence": {
+      "status": "provisional",
+      "strength": "none",
+      "summary": "European backtest (189 matches, 2024-25): Brier 0.251 against 0.250 for the league average. No better than the league average, so this is shown as the league rate."
+     },
+     "pick": {
+      "key": "yes",
+      "label": "Yes",
+      "p": 0.5007,
+      "fair_odds": "≈Evens"
+     },
+     "selections": [
+      {
+       "key": "yes",
+       "label": "Yes",
+       "p": 0.5007,
+       "fair_odds": "≈Evens"
+      },
+      {
+       "key": "no",
+       "label": "No",
+       "p": 0.4993,
+       "fair_odds": "≈Evens"
+      }
+     ],
+     "model_p": 0.4666,
+     "league_p": 0.5153,
+     "explanation": [
+      "Both teams scored in 52% of European matches in the training data."
+     ],
+     "method": "30% score-model probability + 70% European rate",
+     "derivation": "public-derived"
+    }
+   },
+   "recommendations": {
+    "most_likely": {
+     "decision": "most_likely",
+     "market": "result",
+     "key": "H",
+     "label": "Sk Puntigamer Sturm Graz win",
+     "p": 0.4338,
+     "credible_p": 0.4387,
+     "n": 172,
+     "status": "provisional",
+     "strength": "moderate",
+     "basis": "Europa League model, 172 backtest matches (2024-25)",
+     "lower_bound": 0.3765
     },
     "best_value": {
      "decision": "no_bet",
