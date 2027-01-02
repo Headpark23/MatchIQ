@@ -1,19 +1,19 @@
 {
- "attempted_at": "2027-01-02T07:03:32.494559+00:00",
+ "attempted_at": "2027-01-02T15:49:04.066603+00:00",
  "season": "2627",
  "sources": {
   "football-data.org": {
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 380,
-   "results": 181,
+   "results": 182,
    "note": null
   },
   "openligadb": {
    "ok": true,
    "label": "OpenLigaDB (ODbL 1.0, © OpenLigaDB contributors)",
    "matches": 380,
-   "results": 181,
+   "results": 182,
    "note": null
   },
   "openfootball": {
@@ -76,7 +76,7 @@
    "ok": true,
    "label": "football-data.org (free tier)",
    "matches": 380,
-   "results": 160,
+   "results": 161,
    "note": null
   },
   "SA:openfootball": {
@@ -247,26 +247,26 @@
   "the-odds-api": {
    "ok": true,
    "label": "The Odds API (free plan, UK bookmakers; Match Result and Total Goals only)",
-   "matches": 89,
+   "matches": 78,
    "notes": {
-    "PL": "skipped: polled 23.4 h ago (minimum 36 h)",
+    "PL": "skipped: polled 32.2 h ago (minimum 36 h)",
     "ELC": "skipped: no Championship match in the next 96 h",
     "CL": "skipped: no Champions League match in the next 96 h",
     "EL": "skipped: no Europa League match in the next 96 h",
     "ECL": "skipped: no Conference League match in the next 96 h",
     "BL1": "skipped: no Bundesliga match in the next 96 h",
-    "PD": "skipped: polled 6.9 h ago (minimum 36 h)",
-    "SA": "skipped: polled 6.9 h ago (minimum 36 h)",
-    "FL1": "skipped: polled 6.9 h ago (minimum 36 h)",
+    "PD": "skipped: polled 15.7 h ago (minimum 36 h)",
+    "SA": "skipped: polled 15.7 h ago (minimum 36 h)",
+    "FL1": "skipped: polled 15.7 h ago (minimum 36 h)",
     "E2": "skipped: no League One match in the next 96 h",
     "E3": "skipped: no League Two match in the next 96 h",
     "N1": "skipped: no Eredivisie match in the next 96 h",
-    "P1": "skipped: polled 66.8 h ago (minimum 72 h)",
+    "P1": "ok: 3 of 4 events matched, 2 credits",
     "B1": "skipped: no Belgian Pro League match in the next 96 h",
     "NLA": "skipped: no Nations League A match in the next 96 h"
    },
-   "credits_used_this_month": 10,
-   "credits_remaining_reported": 486
+   "credits_used_this_month": 12,
+   "credits_remaining_reported": 484
   }
  },
  "warnings": [
@@ -274,14 +274,14 @@
  ],
  "errors": [],
  "ok": true,
- "last_success": "2027-01-02T07:03:32.494559+00:00",
+ "last_success": "2027-01-02T15:49:04.066603+00:00",
  "fixtures": 3574,
- "upcoming_predicted": 160,
- "published_revisions": 13,
+ "upcoming_predicted": 167,
+ "published_revisions": 79,
  "imported_frozen_records": 0,
- "settlement_updates": 668,
- "training_results": 2019,
- "results_latest": "2027-01-01",
+ "settlement_updates": 559,
+ "training_results": 2020,
+ "results_latest": "2027-01-02",
  "model_versions": {
   "T1": "dixon-coles-v1-forward-frozen",
   "T2": "dc-pooled-shrunk50-v1",
@@ -292,8 +292,8 @@
  "attribution": "Fixtures and results: football-data.org, OpenLigaDB contributors (ODbL 1.0), openfootball (CC0, including openfootball/champions-league for European club history), martj42/international_results (CC0). Bookmaker prices: The Odds API. Research-only statistics (private): football-data.co.uk.",
  "public": {
   "model_version": "dc-public-v1",
-  "predictions": 236,
-  "records": 22156,
+  "predictions": 245,
+  "records": 22401,
   "validated": true
  }
 }
