@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-01T07:37:27.290226+00:00",
+ "generated_at": "2027-01-02T00:06:39.106037+00:00",
  "min_report_n": 20,
  "markets": {
   "result": {
-   "n": 115,
-   "hits": 58,
-   "brier": 0.5922,
-   "logloss": 0.9888,
-   "pick_hit_rate": 0.5043,
-   "mean_pick_p": 0.486,
+   "n": 116,
+   "hits": 59,
+   "brier": 0.5911,
+   "logloss": 0.9872,
+   "pick_hit_rate": 0.5086,
+   "mean_pick_p": 0.4857,
    "sufficient_sample": true
   },
   "corners": {
@@ -21,12 +21,12 @@
    "sufficient_sample": false
   },
   "goals": {
-   "n": 100,
+   "n": 101,
    "hits": 48,
    "brier": 0.2498,
    "logloss": 0.6927,
-   "pick_hit_rate": 0.48,
-   "mean_pick_p": 0.5417,
+   "pick_hit_rate": 0.4752,
+   "mean_pick_p": 0.5413,
    "sufficient_sample": true
   },
   "cards": {
@@ -48,23 +48,23 @@
    "sufficient_sample": false
   },
   "btts": {
-   "n": 100,
-   "hits": 54,
-   "brier": 0.2522,
-   "logloss": 0.6976,
-   "pick_hit_rate": 0.54,
-   "mean_pick_p": 0.5534,
+   "n": 101,
+   "hits": 55,
+   "brier": 0.2519,
+   "logloss": 0.6971,
+   "pick_hit_rate": 0.5446,
+   "mean_pick_p": 0.5531,
    "sufficient_sample": true
   }
  },
  "bands": {
   "result": {
    "40-50%": {
-    "n": 49,
-    "hits": 27,
-    "brier": 0.6186,
-    "logloss": 1.0296,
-    "pick_hit_rate": 0.551,
+    "n": 50,
+    "hits": 28,
+    "brier": 0.6154,
+    "logloss": 1.0251,
+    "pick_hit_rate": 0.56,
     "mean_pick_p": 0.446,
     "sufficient_sample": true
    },
@@ -145,12 +145,12 @@
   },
   "goals": {
    "50-60%": {
-    "n": 100,
+    "n": 101,
     "hits": 48,
     "brier": 0.2498,
     "logloss": 0.6927,
-    "pick_hit_rate": 0.48,
-    "mean_pick_p": 0.5417,
+    "pick_hit_rate": 0.4752,
+    "mean_pick_p": 0.5413,
     "sufficient_sample": true
    }
   },
@@ -178,12 +178,12 @@
   },
   "btts": {
    "50-60%": {
-    "n": 100,
-    "hits": 54,
-    "brier": 0.2522,
-    "logloss": 0.6976,
-    "pick_hit_rate": 0.54,
-    "mean_pick_p": 0.5534,
+    "n": 101,
+    "hits": 55,
+    "brier": 0.2519,
+    "logloss": 0.6971,
+    "pick_hit_rate": 0.5446,
+    "mean_pick_p": 0.5531,
     "sufficient_sample": true
    }
   }
@@ -191,12 +191,12 @@
  "versions": {
   "result": {
    "dixon-coles-v1-forward-frozen": {
-    "n": 111,
-    "hits": 55,
-    "brier": 0.596,
-    "logloss": 0.9935,
-    "pick_hit_rate": 0.4955,
-    "mean_pick_p": 0.4862,
+    "n": 112,
+    "hits": 56,
+    "brier": 0.5947,
+    "logloss": 0.9918,
+    "pick_hit_rate": 0.5,
+    "mean_pick_p": 0.4859,
     "sufficient_sample": true
    },
    "dc-pooled-shrunk50-v1": {
@@ -231,12 +231,12 @@
   },
   "goals": {
    "blend30-league-v1": {
-    "n": 100,
+    "n": 101,
     "hits": 48,
     "brier": 0.2498,
     "logloss": 0.6927,
-    "pick_hit_rate": 0.48,
-    "mean_pick_p": 0.5417,
+    "pick_hit_rate": 0.4752,
+    "mean_pick_p": 0.5413,
     "sufficient_sample": true
    }
   },
@@ -264,24 +264,24 @@
   },
   "btts": {
    "blend30-league-v1": {
-    "n": 100,
-    "hits": 54,
-    "brier": 0.2522,
-    "logloss": 0.6976,
-    "pick_hit_rate": 0.54,
-    "mean_pick_p": 0.5534,
+    "n": 101,
+    "hits": 55,
+    "brier": 0.2519,
+    "logloss": 0.6971,
+    "pick_hit_rate": 0.5446,
+    "mean_pick_p": 0.5531,
     "sufficient_sample": true
    }
   }
  },
  "tiers": {
   "T1": {
-   "n": 111,
-   "hits": 55,
-   "brier": 0.596,
-   "logloss": 0.9935,
-   "pick_hit_rate": 0.4955,
-   "mean_pick_p": 0.4862,
+   "n": 112,
+   "hits": 56,
+   "brier": 0.5947,
+   "logloss": 0.9918,
+   "pick_hit_rate": 0.5,
+   "mean_pick_p": 0.4859,
    "sufficient_sample": true
   },
   "T2": {
@@ -386,12 +386,12 @@
    "sufficient_sample": false
   },
   "Leeds": {
-   "n": 12,
-   "hits": 7,
-   "brier": 0.572,
-   "logloss": 0.9696,
-   "pick_hit_rate": 0.5833,
-   "mean_pick_p": 0.4795,
+   "n": 13,
+   "hits": 8,
+   "brier": 0.5633,
+   "logloss": 0.9567,
+   "pick_hit_rate": 0.6154,
+   "mean_pick_p": 0.4771,
    "sufficient_sample": false
   },
   "Man United": {
@@ -422,12 +422,12 @@
    "sufficient_sample": false
   },
   "Everton": {
-   "n": 11,
-   "hits": 6,
-   "brier": 0.5865,
-   "logloss": 0.9836,
-   "pick_hit_rate": 0.5455,
-   "mean_pick_p": 0.4665,
+   "n": 12,
+   "hits": 7,
+   "brier": 0.5759,
+   "logloss": 0.9685,
+   "pick_hit_rate": 0.5833,
+   "mean_pick_p": 0.465,
    "sufficient_sample": false
   },
   "Chelsea": {
@@ -1051,6 +1051,11 @@
    "kickoff_utc": "2026-12-30T20:15:00Z",
    "won": true,
    "brier": 0.17537
+  },
+  {
+   "kickoff_utc": "2027-01-01T20:00:00Z",
+   "won": true,
+   "brier": 0.4588
   }
  ],
  "most_likely": {
@@ -1101,11 +1106,11 @@
   }
  },
  "decisions": {
-  "most_likely:most_likely": 100,
-  "best_value:no_bet": 100
+  "most_likely:most_likely": 101,
+  "best_value:no_bet": 101
  },
- "evaluated_matches": 115,
- "published_records": 1272,
+ "evaluated_matches": 116,
+ "published_records": 1301,
  "by_competition": {
   "BL1": {
    "min_report_n": 20,
@@ -1816,7 +1821,7 @@
     "most_likely:most_likely": 54
    },
    "evaluated_matches": 63,
-   "published_records": 499
+   "published_records": 500
   },
   "ELC": {
    "min_report_n": 20,
@@ -2940,7 +2945,7 @@
     "best_value:no_bet": 144
    },
    "evaluated_matches": 144,
-   "published_records": 1598
+   "published_records": 1599
   },
   "FL1": {
    "min_report_n": 20,
@@ -3593,7 +3598,7 @@
     "most_likely:no_bet": 3
    },
    "evaluated_matches": 55,
-   "published_records": 471
+   "published_records": 472
   },
   "PD": {
    "min_report_n": 20,
@@ -5172,19 +5177,19 @@
     "best_value:no_bet": 80
    },
    "evaluated_matches": 80,
-   "published_records": 846
+   "published_records": 847
   }
  },
  "challenger": {
   "challenger": "dc-decay-epl-v1-shadow",
   "production": "dixon-coles-v1-forward-frozen",
-  "n": 96,
+  "n": 97,
   "min_n_for_promotion": 150,
-  "delta_brier": 0.00123,
+  "delta_brier": 0.00048,
   "delta_brier_ci95": [
-   -0.00552,
-   0.00762
+   -0.00661,
+   0.00717
   ],
-  "recommendation": "Collecting evidence: 96 of 150 settled matches needed before any recommendation."
+  "recommendation": "Collecting evidence: 97 of 150 settled matches needed before any recommendation."
  }
 }
